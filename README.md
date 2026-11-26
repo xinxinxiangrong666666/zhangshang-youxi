@@ -173,6 +173,7 @@ npm test              # 112 项单元/集成测试（含剧情、卡牌保底、
 npm run build         # → dist/index.html 单文件
 npm run verify        # 合规自检：单文件 / 零外链 / 6曲24谱 / 68 资产
 npm run build-web     # → web/ 分文件版（GitHub Pages 用）
+npm run deploy-pages  # 构建并发布 web/ 到 gh-pages 分支（线上站点更新）
 npm run pack          # 纯 Node 打包 → release/pack-<stamp>/
 npm run verify-archive   # 回读 zip：CRC / 根层级 / 内嵌字节 / 音频与文档齐全
 npm run ship          # 以上串联
