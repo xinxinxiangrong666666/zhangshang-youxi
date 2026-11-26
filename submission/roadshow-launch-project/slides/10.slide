@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`我们把同台、搭戏、榜单先做成能玩的本地模拟，让评审看到完整交互和规则边界。我要明确说：这不是联机，也不代表真实在线排名，账号和服务器仍是下一步。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>09 / 社交边界</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>同台与榜单已能展示，但边界很清楚</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, left: 64, width: 520, padding: 24, background: '#FFFFFF', borderRadius: 12, border: '1px solid #E2D2B6' }}>
+    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#24150F' }}>排行榜</Text>
+    <Text style={{ fontSize: 14, color: '#8D6B4F', marginTop: 8 }}>本机真实最佳 · 好友/全服为本地演示</Text>
+    {[
+      ['01', '你（本机）', '1,000,000'],
+      ['02', '同福班·小满', '986,420'],
+      ['03', '春和班·阿绫', '973,110'],
+    ].map((row, idx) => (
+      <Box key={idx} style={{ height: 56, flexDirection: 'row', alignItems: 'center', gap: 14, borderBottom: idx === 2 ? 'none' : '1px solid #EDE2CE' }}>
+        <Text style={{ fontSize: 16, color: '#A8322B', fontFamily: 'Georgia', width: 34 }}>{row[0]}</Text>
+        <Text style={{ fontSize: 16, color: '#24150F', flex: 1 }}>{row[1]}</Text>
+        <Text style={{ fontSize: 14, color: '#7A644F' }}>{row[2]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, right: 64, width: 520, gap: 18 }}>
+    <Box style={{ padding: 22, background: '#24150F', borderRadius: 12 }}>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFF4DC' }}>同台对擂</Text>
+      <Text style={{ fontSize: 14, color: '#D9C7A6', marginTop: 8 }}>同一谱面 + 模拟对手比分 + 胜负结算</Text>
+    </Box>
+    <Box style={{ padding: 22, background: '#E9DCC3', borderRadius: 12 }}>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#24150F' }}>双人搭戏</Text>
+      <Text style={{ fontSize: 14, color: '#7A644F', marginTop: 8 }}>模拟搭档逐句接句，累计合势分</Text>
+    </Box>
+    <Box style={{ padding: 22, background: '#FFFFFF', borderRadius: 12, border: '1px solid #E2D2B6' }}>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#24150F' }}>离线戏帖</Text>
+      <Text style={{ fontSize: 14, color: '#7A644F', marginTop: 8 }}>好友同规则挑战，结算逐项对比</Text>
+    </Box>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 28, left: 64, fontSize: 14, color: '#A8322B' }}>本地模拟 · 不联网 · 不上传成绩 · 实时联机待后续接入</Text>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>10 / 12</Text>
+</Slide>

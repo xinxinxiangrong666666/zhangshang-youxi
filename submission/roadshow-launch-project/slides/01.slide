@@ -1,0 +1,16 @@
+<Slide style={{ width: 1280, height: 720, background: '#160D08', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`大家好，我是 Vincent。今天我想讲的不是给节奏游戏换一张戏台皮，而是把戏曲的一整句动作，变成玩家能亲手完成的一段演出。先看这个作品的名字：掌上有戏，最后一张戏单。`}>
+  <Image src="assets/cover.jpg" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(22,13,8,0.94) 0%, rgba(22,13,8,0.52) 54%, rgba(22,13,8,0.24) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 92, left: 76, width: 620, gap: 18 }}>
+    <Text style={{ fontSize: 16, color: '#C89B5A', letterSpacing: 3 }}>图灵方舟 · 戏剧交互创新赛</Text>
+    <Text style={{ fontSize: 68, fontWeight: 'bold', color: '#FFF4DC', lineHeight: 1.1 }}>掌上有戏</Text>
+    <Text style={{ fontSize: 32, color: '#F0D9A8', letterSpacing: 6 }}>最后一张戏单</Text>
+    <Box style={{ width: 92, height: 4, background: '#C89B5A', marginTop: 8 }} />
+    <Text style={{ fontSize: 22, color: '#F7EEDD', marginTop: 12 }}>一袖起，一句成戏</Text>
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 58, left: 76, flexDirection: 'row', alignItems: 'center', gap: 16 }}>
+    <Text style={{ fontSize: 14, color: '#D9C7A6' }}>手机竖屏戏曲节奏演出</Text>
+    <Box style={{ width: 1, height: 16, background: '#7A5C3C' }} />
+    <Text style={{ fontSize: 14, color: '#D9C7A6' }}>Vincent</Text>
+  </Box>
+</Slide>

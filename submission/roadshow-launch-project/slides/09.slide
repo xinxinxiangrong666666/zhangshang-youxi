@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`这一页不是宣传数字，是本次可玩版本的边界。歌曲、谱面、难度、卡牌、结局和线索都已经接进同一套引擎，分支和舞台会一起变化。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>08 / 可玩证据</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>已跑通的不是概念图，是一套完整原型</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 170, left: 64, width: 1152, flexDirection: 'row', gap: 20 }}>
+    {[
+      ['6', '首本地戏单'], ['24', '套难度谱面'], ['4', '档难度'], ['7', '张构筑卡'], ['4', '种谢幕'], ['3', '件后台线索'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, height: 180, padding: 18, background: idx % 2 === 0 ? '#FFFFFF' : '#E9DCC3', borderRadius: 12, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 54, fontFamily: 'Georgia', fontWeight: 'bold', color: idx % 2 === 0 ? '#A8322B' : '#24150F' }}>{item[0]}</Text>
+        <Text style={{ fontSize: 15, color: '#7A644F', marginTop: 10 }}>{item[1]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 78, left: 64, width: 1152, height: 142, padding: 24, background: '#24150F', borderRadius: 12, flexDirection: 'row', alignItems: 'center', gap: 28 }}>
+    <Image src="assets/stage.webp" style={{ width: 330, height: 94, objectFit: 'cover', borderRadius: 8 }} />
+    <Box style={{ flex: 1 }}>
+      <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFF4DC' }}>同一套引擎串起输入、角色、剧情与结算</Text>
+      <Text style={{ fontSize: 15, color: '#D9C7A6', marginTop: 10 }}>分支改变站位与灯光；线索改变压轴选项；回放保留真实输入</Text>
+    </Box>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>09 / 12</Text>
+</Slide>

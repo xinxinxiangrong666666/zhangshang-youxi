@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, background: '#160D08', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`我们把同台、搭戏、榜单先做成能玩的本地模拟，让评审看到完整交互和规则边界。这里必须讲清楚：它不是联机，也不代表真实在线排名。`}>
+  <Image src="assets/play_side.png" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(22,13,8,0.95) 0%, rgba(22,13,8,0.79) 62%, rgba(22,13,8,0.45) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 72, left: 76, width: 1128 }}>
+    <Text style={{ fontSize: 15, color: '#C89B5A', letterSpacing: 4 }}>06 / 社交边界</Text>
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#FFF4DC', marginTop: 12 }}>同台与榜单已能展示，但边界很清楚</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 198, left: 76, width: 1110, flexDirection: 'row', gap: 20 }}>
+    {[
+      ['排行榜', '本机真实最佳；好友/全服为本地演示'],
+      ['同台对擂', '同一谱面 + 模拟对手比分 + 胜负结算'],
+      ['双人搭戏', '模拟搭档逐句接句，累计合势分'],
+      ['离线戏帖', '好友同规则挑战，结算逐项对比'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, height: 210, padding: 20, background: 'rgba(247,238,221,0.12)', borderRadius: 12, border: '1px solid rgba(200,155,90,0.42)' }}>
+        <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#FFF4DC' }}>{item[0]}</Text>
+        <Text style={{ fontSize: 14, color: '#D9C7A6', lineHeight: 1.5, marginTop: 14 }}>{item[1]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 68, left: 76, width: 1110, padding: 22, background: 'rgba(168,50,43,0.34)', borderRadius: 10, border: '1px solid #C89B5A' }}>
+    <Text style={{ fontSize: 17, color: '#FFF4DC' }}>本地模拟 · 不联网 · 不上传成绩 · 实时联机待后续接入</Text>
+  </Box>
+</Slide>

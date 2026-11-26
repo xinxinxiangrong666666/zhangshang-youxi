@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>锣鼓经判定引擎 · 降级自检</title>
+<style>
+  html,body{margin:0;background:#11100e;color:#e8dcc0;font-family:"Noto Serif SC",serif}
+  #stage{position:relative;width:960px;height:360px;margin:0 auto;overflow:hidden}
+  canvas{display:block;width:960px;height:360px}
+  #hud{width:960px;margin:8px auto;font:13px/1.7 monospace;opacity:.85;white-space:pre-wrap}
+  #big{position:absolute;inset:0;display:grid;place-items:center;font-size:64px;letter-spacing:.3em;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cv" width="960" height="360"></canvas>
+  <div id="big"></div>
+</div>
+<div id="hud"></div>
+<script>
+/* ============================================================
+   锣鼓经判定引擎 —— 核心验证目标：
+   1) 时钟只用 performance.now()，绝不依赖 AudioContext.currentTime
+   2) 音频仅作装饰层；suspended 时自动进入无声模式，游戏完整可玩
+   3) 判定三档：完美 ±60ms / 抢板 ±120ms / 塌板
+   4) 谱面为静态数据，可离线、可机读（luogujing.json 结构）
+   ============================================================ */
+
+// ---------- 1. 谱面：锣鼓经（来源：京剧武场通用字谱，需真司鼓复核） ----------
+const LANE = { '大':0, '台':1, '仓':2, '七':3 };       // 4 个键位
+const INST = { '大':'板鼓右手', '台':'小锣', '仓':'大锣', '七':'铙钹' };
+
+const CHART = {
+  name: '四击头',
+  source: '京剧武场·通用',
+  bpm: 96,
+  meter: [2,4],
+  // 每小节 2 拍；一拍 = 60/bpm 秒
+  // position 以「拍」为单位，相对第 0 小节第 0 拍
+  events: [
+    { pos: 0.0, ch:'大' }, { pos: 0.5, ch:'台' },
+    { pos: 1.0, ch:'仓' }, { pos: 2.0, ch:'仓' }, { pos: 2.5, ch:'七' },
+    { pos: 3.0, ch:'仓' }, { pos: 3.5, ch:'七' },
+    { pos: 4.0, ch:'仓' },
+    // 再来一遍（游戏内循环用）
+    { pos: 5.0, ch:'大' }, { pos: 5.5, ch:'台' },
+    { pos: 6.0, ch:'仓' }, { pos: 7.0, ch:'仓' }, { pos: 7.5, ch:'七' },
+    { pos: 8.0, ch:'仓' }, { pos: 8.5, ch:'七' },
+    { pos: 9.0, ch:'仓' },
+  ]
+};
+
+const BEAT = 60 / CHART.bpm;
+const SEC_PER_BAR = BEAT * CHART.meter[0];
+
+function posToMs(pos) { return pos * BEAT * 1000; }
+
+// ---------- 2. 环境探测：音频可用性 ----------
+const probe = {
+  ua: navigator.userAgent.match(/HeadlessChrome|Chrome/)?.[0] || 'unknown',
+  audioState: 'none',
+  audioTimeAdvances: false,
+  rafOk: false,
+  clock: 'performance.now'
+};
+
+let actx = null, audioUsable = false;
+try {
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (AC) {
+    actx = new AC();
+    probe.audioState = actx.state;
+    actx.resume && actx.resume();
+    const t0 = actx.currentTime;
+    setTimeout(() => {
+      probe.audioState = actx.state;
+      probe.audioTimeAdvances = (actx.currentTime - t0) > 0.001;
+      audioUsable = (actx.state === 'running' && probe.audioTimeAdvances);
+    }, 600);
+  }
+} catch (e) { probe.audioState = 'error:' + e.message; }
+
+// rAF 探测
+let rafCount = 0;
+(function rq(){ rafCount++; requestAnimationFrame(rq); })();
+setTimeout(() => { probe.rafOk = rafCount > 20; }, 500);
+
+// ---------- 3. 判定引擎：纯 performance.now 时钟 ----------
+const JUDGE = { perfect: 60, sloppy: 120 };   // ms
+
+class DrumJudge {
+  constructor(chart) {
+    this.chart = chart;
+    this.events = chart.events.map((e, i) => ({
+      ...e, idx: i, ms: posToMs(e.pos), judged: null, hit: null
+    })).sort((a, b) => a.ms - b.ms);
+    this.startAt = null;
+    this.playMs = 0;
+    this.stats = { perfect: 0, sloppy: 0, miss: 0 };
+    this.log = [];
+    this.offsets = [];
+    this.collapse = [];   // 塌板记录：{atPos, ch, offset}
+  }
+
+  start(nowMs) { this.startAt = nowMs; this.playMs = 0; }
+
+  // 外部输入：lane 为 0..3 或 字
+  input(lane, nowMs) {
+    const t = nowMs - this.startAt;
+    // 找最近的未判定事件（同 lane）
+    let best = null, bestDelta = Infinity;
+    for (const ev of this.events) {
+      if (ev.judged) continue;
+      const laneOf = LANE[ev.ch];
+      if (laneOf !== lane) continue;
+      const d = Math.abs(t - ev.ms);
+      if (d < bestDelta) { bestDelta = d; best = ev; }
+    }
+    if (!best) return { result: 'noSuchEvent' };
+
+    if (bestDelta <= JUDGE.perfect) {
+      best.judged = 'perfect'; this.stats.perfect++;
+      this.offsets.push(t - best.ms);
+      this.log.push(`[完美] ${best.ch} @${best.ms.toFixed(0)}ms offset=${(t-best.ms).toFixed(0)}ms`);
+      return { result: 'perfect', offset: t - best.ms, ch: best.ch };
+    }
+    if (bestDelta <= JUDGE.sloppy) {
+      best.judged = 'sloppy'; this.stats.sloppy++;
+      this.offsets.push(t - best.ms);
+      this.log.push(`[抢板] ${best.ch} @${best.ms.toFixed(0)}ms offset=${(t-best.ms).toFixed(0)}ms`);
+      return { result: 'sloppy', offset: t - best.ms, ch: best.ch };
+    }
+    return { result: 'outOfWindow' };
+  }
+
+  // 每帧推进：把超过容差的未判定事件标记为塌板
+  tick(nowMs) {
+    const t = nowMs - this.startAt;
+    for (const ev of this.events) {
+      if (ev.judged) continue;
+      if (t > ev.ms + JUDGE.sloppy) {
+        ev.judged = 'miss'; this.stats.miss++;
+        this.collapse.push({ pos: ev.pos, ch: ev.ch });
+        this.log.push(`[塌板] ${ev.ch} @${ev.ms.toFixed(0)}ms`);
+      }
+    }
+    // 连续 3 完美 → 叫好
+    this._streak = this._streak || 0;
+    return t;
+  }
+
+  get total() { return this.events.length; }
+  get done() { return this.events.filter(e => e.judged).length; }
+  // 结局由「塌板次数 + 位置」决定，而不是选项：
+  //   全程不塌           → 一鼓定音
+  //   塌了但最后一击打成  → 借命（她把最后一段药方换全村）
+  //   最后一击塌了        → 散场（仪式失败）
+  ending() {
+    const n = this.collapse.length;
+    if (n === 0) return '一鼓定音（河神退，仙姑未归）';
+    const lastPos = Math.max(...this.events.map(e => e.pos));
+    const lastCollapsed = this.collapse.some(c => Math.abs(c.pos - lastPos) < 0.01);
+    if (lastCollapsed) return '散场（仪式失败，村子改迁）';
+    return '借命（她用最后一段药方换全村）';
+  }
+}
+
+// ---------- 4. 渲染：2D Canvas 戏台（无资源依赖） ----------
+const cv = document.getElementById('cv');
+const ctx = cv.getContext('2d');
+const big = document.getElementById('big');
+
+function draw(j, t) {
+  const W = 960, H = 360;
+  ctx.clearRect(0,0,W,H);
+  // 背景：戏台
+  const g = ctx.createLinearGradient(0,0,0,H);
+  g.addColorStop(0,'#1a1512'); g.addColorStop(1,'#0a0a09');
+  ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
+
+  // 台口
+  ctx.strokeStyle = '#3a2f24'; ctx.lineWidth = 2;
+  ctx.strokeRect(40, 36, W-80, H-72);
+
+  // 判定线
+  const lineY = 250;
+  ctx.strokeStyle = '#8a6b3f'; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(40,lineY); ctx.lineTo(W-40,lineY); ctx.stroke();
+
+  // 四条轨道 + 字
+  const lanes = Object.entries(LANE);
+  lanes.forEach(([ch, i]) => {
+    const x = 120 + i * 240;
+    ctx.strokeStyle = '#2a231d'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(x, 40); ctx.lineTo(x, lineY); ctx.stroke();
+    ctx.fillStyle = '#4a3f33'; ctx.font = '15px monospace'; ctx.textAlign='center';
+    ctx.fillText(ch, x, lineY + 26);
+    ctx.fillStyle = '#3b332b'; ctx.font = '11px monospace';
+    ctx.fillText(INST[ch], x, lineY + 42);
+  });
+
+  // 拍点网格
+  const t0 = posToMs(0);
+  for (let b = 0; b <= 10; b++) {
+    const ms = b * BEAT * 1000;
+    const y = lineY - ((ms - t) / 1000) * 120;
+    if (y < 40 || y > lineY) continue;
+    ctx.strokeStyle = '#231d18';
+    ctx.beginPath(); ctx.moveTo(60, y); ctx.lineTo(W-60, y); ctx.stroke();
+  }
+
+  // 音符：字块下落
+  for (const ev of j.events) {
+    const y = lineY - ((ev.ms - t) / 1000) * 120;
+    if (y < 30 || y > lineY + 10) continue;
+    const x = 120 + LANE[ev.ch] * 240;
+    let fill = '#c9a961';
+    if (ev.judged === 'perfect') fill = '#6fbf73';
+    else if (ev.judged === 'sloppy') fill = '#d9a441';
+    else if (ev.judged === 'miss') fill = '#8c3b34';
+    else if (Math.abs(ev.ms - t) < JUDGE.perfect) fill = '#f0d68a';
+    ctx.fillStyle = fill;
+    ctx.beginPath();
+    ctx.arc(x, y, 20, 0, Math.PI*2); ctx.fill();
+    ctx.fillStyle = '#14110d'; ctx.font = 'bold 18px serif'; ctx.textAlign='center'; ctx.textBaseline='middle';
+    ctx.fillText(ev.ch, x, y+1);
+  }
+
+  // 大提示：当前该打的字
+  let nextCh = null;
+  for (const ev of j.events) {
+    if (!ev.judged) { nextCh = ev.ch; break; }
+  }
+  big.textContent = nextCh || '';
+
+  // 塌板震屏
+  if (j._shake > 0) {
+    ctx.fillStyle = `rgba(160,40,30,${j._shake})`;
+    ctx.fillRect(0,0,W,H);
+    j._shake = Math.max(0, j._shake - 0.06);
+  }
+}
+
+// ---------- 5. 主循环 ----------
+const judge = new DrumJudge(CHART);
+const hud = document.getElementById('hud');
+let started = false;
+let autoMode = false;
+
+function frame() {
+  const now = performance.now();   // ★ 唯一时钟源
+  if (!started) { judge.start(now); started = true; }
+  const t = judge.tick(now);
+  draw(judge, t);
+  if (autoMode) autoPlay(now, t);
+  hud.textContent =
+    `时钟=performance.now  |  音频状态=${probe.audioState} 音频时钟推进=${probe.audioTimeAdvances} → 无声模式=${!audioUsable}\n` +
+    `谱面=${CHART.name} BPM=${CHART.bpm} 拍号=${CHART.meter.join('/')} 事件=${judge.total} 已判定=${judge.done}\n` +
+    `完美=${judge.stats.perfect} 抢板=${judge.stats.sloppy} 塌板=${judge.stats.miss}  偏移均值=${
+      judge.offsets.length ? (judge.offsets.reduce((a,b)=>a+b,0)/judge.offsets.length).toFixed(1) : '-'}ms\n` +
+    `结局=${judge.done === judge.total ? judge.ending() : '（进行中）'}`;
+  requestAnimationFrame(frame);
+}
+
+// 自动演奏：用于 headless 验证（模拟 ±10ms 抖动的人类手感）
+let autoIdx = 0;
+function autoPlay(now, t) {
+  while (autoIdx < judge.events.length) {
+    const ev = judge.events[autoIdx];
+    if (t >= ev.ms - 10) {
+      const jitter = (Math.random() - 0.5) * 20;   // ±10ms 抖动
+      const r = judge.input(LANE[ev.ch], judge.startAt + ev.ms + jitter);
+      if (r.result === 'outOfWindow' || r.result === 'noSuchEvent') { autoIdx++; continue; }
+      autoIdx++;
+    } else break;
+  }
+}
+
+// 手动输入
+addEventListener('keydown', (e) => {
+  const map = { 'a':0, 's':1, 'd':2, 'f':3 };
+  if (map[e.key] !== undefined && !autoMode) {
+    judge.input(map[e.key], performance.now());
+  }
+});
+
+// 暴露给外部探测（headless 用）
+window.__selftest = {
+  chart: CHART,
+  probe,
+  startAuto() { autoMode = true; judge.start(performance.now()); judge.events.forEach(e=>{e.judged=null}); judge.stats={perfect:0,sloppy:0,miss:0}; judge.offsets=[]; judge.collapse=[]; judge.log=[]; autoIdx=0; },
+  // 只打前半段：把 autoPlay 停止点设在指定的 pos 之后，其余全部沦为塌板
+  startPartial(cutPos) {
+    autoMode = false;
+    judge.start(performance.now());
+    judge.events.forEach(e=>{e.judged=null});
+    judge.stats={perfect:0,sloppy:0,miss:0}; judge.offsets=[]; judge.collapse=[]; judge.log=[];
+    autoIdx = 0;
+    // 手动打前半段（模拟完美）
+    judge.events.forEach(ev => { if (ev.pos < cutPos) { ev.judged='perfect'; judge.stats.perfect++; judge.offsets.push(0); } });
+    // 把 startAt 前移，让剩余事件立刻超出容差 → tick 会判塌板
+    const rest = judge.events.filter(e=>!e.judged);
+    if (rest.length) {
+      const maxMs = Math.max(...rest.map(e=>e.ms));
+      judge.startAt = performance.now() - (maxMs + JUDGE.sloppy + 50);
+    }
+    return rest.length;
+  },
+  // 精确控制哪一段塌板：[a, b) 区间之外的事件算完美演奏
+  startSkip(a, b) {
+    autoMode = false;
+    judge.start(performance.now());
+    judge.events.forEach(e=>{e.judged=null});
+    judge.stats={perfect:0,sloppy:0,miss:0}; judge.offsets=[]; judge.collapse=[]; judge.log=[];
+    autoIdx = 0;
+    judge.events.forEach(ev => {
+      if (!(ev.pos >= a && ev.pos < b)) { ev.judged='perfect'; judge.stats.perfect++; judge.offsets.push(0); }
+    });
+    const rest = judge.events.filter(e=>!e.judged);
+    if (rest.length) {
+      const maxMs = Math.max(...rest.map(e=>e.ms));
+      judge.startAt = performance.now() - (maxMs + JUDGE.sloppy + 50);
+    }
+    return rest.map(e=>e.pos);
+  },
+  result() { return {
+    done: judge.done, total: judge.total, stats: { ...judge.stats },
+    offsetMean: judge.offsets.length ? judge.offsets.reduce((a,b)=>a+b,0)/judge.offsets.length : null,
+    collapse: judge.collapse, ending: judge.ending(),
+    audioUsable, probe
+  }; },
+  // 验证「抢板」档位：每个事件都在 ms+delta 处输入，delta 决定完美/抢板
+  startWithOffset(deltaMs) {
+    autoMode = false;
+    judge.events.forEach(e=>{e.judged=null});
+    judge.stats={perfect:0,sloppy:0,miss:0}; judge.offsets=[]; judge.collapse=[]; judge.log=[];
+    judge.startAt = 0;
+    const hits = [];
+    judge.events.forEach(ev => {
+      const r = judge.input(LANE[ev.ch], ev.ms + deltaMs);   // 直接打 judged 标记
+      hits.push({ pos: ev.pos, r: r.result, off: r.offset });
+    });
+    return hits;
+  }
+};
+
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`我们把这句戏拆成四个动作：点击是起势，长按是展袖，松手是收袖，句尾重拍才是亮相。你看画面右侧的实机截图，左侧的文字不是装饰，而是对应每一次输入。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>02 / 产品定义</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>把戏曲拆成四轨上的演出语法</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, left: 64, width: 620, gap: 18 }}>
+    {[
+      ['01', '点击 · 起势', '接住动作起点'],
+      ['02', '长按 · 展袖', '角色随输入展开水袖'],
+      ['03', '松手 · 收袖', '尾端到线，动作收住'],
+      ['04', '重拍 · 亮相', '接住句尾，完成整句'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ height: 92, flexDirection: 'row', alignItems: 'center', gap: 18, padding: 16, background: idx === 3 ? '#24150F' : '#FFFFFF', borderRadius: 10, border: idx === 3 ? '1px solid #C89B5A' : '1px solid #E2D2B6' }}>
+        <Text style={{ fontSize: 26, fontFamily: 'Georgia', color: idx === 3 ? '#C89B5A' : '#A8322B', width: 54 }}>{item[0]}</Text>
+        <Box style={{ flex: 1 }}>
+          <Text style={{ fontSize: 20, fontWeight: 'bold', color: idx === 3 ? '#FFF4DC' : '#24150F' }}>{item[1]}</Text>
+          <Text style={{ fontSize: 14, color: idx === 3 ? '#D9C7A6' : '#7A644F', marginTop: 4 }}>{item[2]}</Text>
+        </Box>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, right: 64, width: 430, height: 432, padding: 20, background: '#24150F', borderRadius: 14 }}>
+    <Image src="assets/play_hold.png" style={{ width: '100%', height: '100%', objectFit: 'contain', borderRadius: 8 }} />
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 28, left: 64, fontSize: 14, color: '#8D6B4F' }}>成势不增加新按键，只把已有输入组织成有意义的结尾</Text>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>03 / 12</Text>
+</Slide>

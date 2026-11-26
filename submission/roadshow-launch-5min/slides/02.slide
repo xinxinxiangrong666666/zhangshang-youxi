@@ -1,0 +1,19 @@
+<Slide style={{ width: 1280, height: 720, background: '#160D08', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`很多音游把戏曲做成皮肤。我们的起点相反：方块不是终点，完成动作才是。这个区别决定了后面的整个设计。`}>
+  <Image src="assets/launch_cover.jpg" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(22,13,8,0.96) 0%, rgba(22,13,8,0.78) 62%, rgba(22,13,8,0.42) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 80, left: 76, width: 1100 }}>
+    <Text style={{ fontSize: 15, color: '#C89B5A', letterSpacing: 4 }}>01 / 反直觉起点</Text>
+    <Text style={{ fontSize: 42, fontWeight: 'bold', color: '#FFF4DC', marginTop: 14 }}>不是给节奏游戏换一张戏台皮</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 224, left: 76, width: 500, height: 290, padding: 28, background: 'rgba(247,238,221,0.12)', borderRadius: 12, border: '1px solid rgba(200,155,90,0.5)' }}>
+    <Text style={{ fontSize: 15, color: '#D9C7A6', letterSpacing: 2 }}>如果只做换皮</Text>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#F7EEDD', marginTop: 22 }}>点中 = 反馈</Text>
+    <Text style={{ fontSize: 16, color: '#D9C7A6', lineHeight: 1.6, marginTop: 20 }}>角色是背景，戏曲是标签，玩家只记得分数</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 224, right: 76, width: 500, height: 290, padding: 28, background: 'rgba(168,50,43,0.28)', borderRadius: 12, border: '1px solid #C89B5A' }}>
+    <Text style={{ fontSize: 15, color: '#F0D9A8', letterSpacing: 2 }}>掌上有戏的答案</Text>
+    <Text style={{ fontSize: 30, fontWeight: 'bold', color: '#FFF4DC', marginTop: 22 }}>完成 = 演出</Text>
+    <Text style={{ fontSize: 16, color: '#F7EEDD', lineHeight: 1.6, marginTop: 20 }}>起势、展袖、收势、亮相，连成一句可完成的戏</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 44, left: 76, fontSize: 16, color: '#C89B5A' }}>玩家记住的不是点中多少，而是“这一袖，是我打出来的”</Text>
+</Slide>

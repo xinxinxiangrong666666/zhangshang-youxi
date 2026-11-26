@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`这一页回答“每种玩法为什么存在”。学戏负责练，登台负责拼技术，今日挑战锁住全部条件，社交入口负责把一局的结果带去和别人比较。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>07 / 模式设计</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>四种模式，让每种玩法都有清楚目的</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, left: 64, width: 1152, flexDirection: 'row', gap: 24 }}>
+    {[
+      ['学戏', '分段 / 逐句 / 薄弱句重练', '#5D9C86'],
+      ['登台', '固定曲目与谱面，冲技术分', '#A8322B'],
+      ['今日戏单', '同曲同谱同候选，可比较', '#C89B5A'],
+      ['同台与榜单', '本地模拟对擂 / 搭戏 / 排名', '#24150F'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, padding: 22, background: idx === 3 ? '#24150F' : '#FFFFFF', borderRadius: 12, border: idx === 3 ? '1px solid #C89B5A' : '1px solid #E2D2B6' }}>
+        <Text style={{ fontSize: 15, fontFamily: 'Georgia', color: idx === 3 ? '#C89B5A' : '#A8322B' }}>0{idx + 1}</Text>
+        <Text style={{ fontSize: 22, fontWeight: 'bold', color: idx === 3 ? '#FFF4DC' : '#24150F', marginTop: 12 }}>{item[0]}</Text>
+        <Text style={{ fontSize: 15, color: idx === 3 ? '#D9C7A6' : '#7A644F', lineHeight: 1.55, marginTop: 10 }}>{item[1]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 82, left: 64, width: 1152, padding: 22, background: '#E9DCC3', borderRadius: 12 }}>
+    <Text style={{ fontSize: 17, color: '#24150F' }}>评分底线：技术分与构筑奖励分开；救场保留体验，不抹掉真实 Miss</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>08 / 12</Text>
+</Slide>

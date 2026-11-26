@@ -1,0 +1,13 @@
+# --- regenerated build outputs (game-v5/web IS committed: it is what GitHub Pages serves) ---
+game-v5/release/
+game-v5/.tmp-cmp/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# --- node ---
+node_modules/
+npm-debug.log*

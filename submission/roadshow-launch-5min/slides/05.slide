@@ -1,0 +1,29 @@
+<Slide style={{ width: 1280, height: 720, background: '#160D08', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`三选一不是抽强卡，而是选下一段怎么演。后台三件线索改变关系，压轴选择改变站位、灯光和谢幕。构建和故事在这里合流。`}>
+  <Image src="assets/ending_duet.webp" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(22,13,8,0.94) 0%, rgba(22,13,8,0.76) 62%, rgba(22,13,8,0.4) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 72, left: 76, width: 1128 }}>
+    <Text style={{ fontSize: 15, color: '#C89B5A', letterSpacing: 4 }}>04 / 构筑与剧情</Text>
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#FFF4DC', marginTop: 12 }}>三选一选打法，三件线索改写谢幕</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 196, left: 76, width: 1110, flexDirection: 'row', gap: 20 }}>
+    {[
+      ['成句流', '完整乐句 → 演出印记'],
+      ['水袖流', '长按首尾精准 → 水袖印记'],
+      ['压轴流', '段末消耗印记 → 收势挑战'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, height: 150, padding: 22, background: 'rgba(247,238,221,0.12)', borderRadius: 12, borderTop: `5px solid ${idx === 0 ? '#5D9C86' : idx === 1 ? '#A8322B' : '#C89B5A'}` }}>
+        <Text style={{ fontSize: 21, fontWeight: 'bold', color: '#FFF4DC' }}>{item[0]}</Text>
+        <Text style={{ fontSize: 14, color: '#D9C7A6', lineHeight: 1.5, marginTop: 12 }}>{item[1]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 72, left: 76, width: 1110, padding: 24, background: 'rgba(22,13,8,0.74)', borderRadius: 12, flexDirection: 'row', gap: 20 }}>
+    <Image src="assets/clue_cuff.webp" style={{ width: 64, height: 64, objectFit: 'contain' }} />
+    <Image src="assets/clue_bill.webp" style={{ width: 64, height: 64, objectFit: 'contain' }} />
+    <Image src="assets/clue_tag.webp" style={{ width: 64, height: 64, objectFit: 'contain' }} />
+    <Box style={{ flex: 1, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 17, color: '#F7EEDD' }}>袖口针脚 · 戏单背面 · 侧幕锣签 → 四种谢幕</Text>
+      <Text style={{ fontSize: 14, color: '#D9C7A6', marginTop: 8 }}>辅助卡明示，不悄悄改写技术成绩</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,24 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`三选一最容易做成抽卡。我们把它改成“下一段怎么演”：成句、水袖、压轴三条路线各自围绕印记组合，辅助卡会明示，不会偷偷改技术分。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>05 / 构筑系统</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>三选一选的是打法，不是运气</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, left: 64, width: 1152, flexDirection: 'row', gap: 24 }}>
+    {[
+      ['成句流', '完整乐句 → 演出印记', '#5D9C86', 'assets/vfx_bloom.webp'],
+      ['水袖流', '长按首尾精准 → 水袖印记', '#A8322B', 'assets/vfx_star.webp'],
+      ['压轴流', '段末消耗印记 → 收势挑战', '#C89B5A', 'assets/vfx_ring.webp'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, padding: 24, background: '#FFFFFF', borderRadius: 14, borderTop: `6px solid ${item[2]}` }}>
+        <Image src={item[3]} style={{ width: 96, height: 72, objectFit: 'contain', alignSelf: 'center' }} />
+        <Text style={{ fontSize: 24, fontWeight: 'bold', color: '#24150F', marginTop: 18 }}>{item[0]}</Text>
+        <Text style={{ fontSize: 16, color: '#7A644F', lineHeight: 1.55, marginTop: 12 }}>{item[1]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 82, left: 64, width: 1152, padding: 22, background: '#24150F', borderRadius: 12, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+    <Text style={{ fontSize: 17, color: '#FFF4DC' }}>印记组合 · 辅助明示 · 技术分与构筑奖励分开</Text>
+    <Text style={{ fontSize: 15, color: '#C89B5A' }}>不随机改谱 · 不偷偷改分</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>06 / 12</Text>
+</Slide>

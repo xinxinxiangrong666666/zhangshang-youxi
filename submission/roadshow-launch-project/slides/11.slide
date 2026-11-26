@@ -1,0 +1,26 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`最后说路线图。我们不会先堆联机功能，而是先把曲目授权、内容审校和真实可比较的成绩做扎实，再把本地演示接到真实玩家。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>10 / 下一步</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>先把内容做扎实，再把本地演示接到真实玩家</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 196, left: 72, width: 1136, height: 4, background: '#D8C7A8' }} />
+  {[
+    ['01', '曲目与授权', '正式音乐、音画校准'],
+    ['02', '内容包', '唱词、来源、文化审校'],
+    ['03', '异步好友榜', '账号、云端成绩'],
+    ['04', '实时对擂', '房间、同步、校验'],
+    ['05', '双人搭戏', '接句、合势、救场'],
+  ].map((item, idx) => (
+    <Box key={idx} style={{ position: 'absolute', top: 176, left: 64 + idx * 224, width: 200, alignItems: 'center' }}>
+      <Box style={{ width: 48, height: 48, borderRadius: 24, background: idx === 0 ? '#A8322B' : '#24150F', alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontSize: 16, color: '#FFF4DC', fontWeight: 'bold' }}>{item[0]}</Text>
+      </Box>
+      <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#24150F', marginTop: 18 }}>{item[1]}</Text>
+      <Text style={{ fontSize: 13, color: '#7A644F', marginTop: 8, textAlign: 'center' }}>{item[2]}</Text>
+    </Box>
+  ))}
+  <Box style={{ position: 'absolute', bottom: 78, left: 64, width: 1152, padding: 24, background: '#E9DCC3', borderRadius: 12 }}>
+    <Text style={{ fontSize: 18, color: '#24150F' }}>先做个人最佳，再做好友挑战，最后才是全服排名</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>11 / 12</Text>
+</Slide>

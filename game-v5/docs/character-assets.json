@@ -1,0 +1,446 @@
+{
+  "generated_at": "2026-11-22T08:17:09Z",
+  "style_reference": "assets/pose0.webp",
+  "source": {
+    "type": "API AI generation",
+    "provider": "Agnes AI",
+    "model": "agnes-image-2.1-flash",
+    "endpoint": "https://apihub.agnes-ai.com/v1/images/generations",
+    "requested_sizes": [
+      "1536x1024",
+      "1024x1024"
+    ],
+    "background": "Generated magenta chroma-key field, removed by border-connected color masking with a soft anti-aliased fringe pass."
+  },
+  "processing": {
+    "output_cell": [
+      480,
+      520
+    ],
+    "output_sheet": [
+      1440,
+      1040
+    ],
+    "footline_y_in_cell": 500,
+    "alpha": "RGBA source extraction, transparent output WebP, per-actor uniform scale, common bottom footline.",
+    "script": "scripts/prepare_actors.py"
+  },
+  "characters": [
+    {
+      "id": "chiyan",
+      "name": "陆照川",
+      "role": "武生 / 行剑",
+      "asset": "assets/actor-wusheng.webp",
+      "sheet": {
+        "asset": "actor-wusheng",
+        "dimensions": [
+          1440,
+          1040
+        ],
+        "cell_dimensions": [
+          480,
+          520
+        ],
+        "footline_y_in_cell": 500,
+        "normalization_scale": 0.49422,
+        "poses": [
+          {
+            "index": 0,
+            "name": "neutral",
+            "crop": [
+              0,
+              0,
+              480,
+              520
+            ],
+            "source_label": "wusheng-neutral",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              162,
+              6,
+              356,
+              416
+            ],
+            "foreground_pixels": 42461,
+            "normalization_scale": 0.49422,
+            "normalized_bbox": [
+              192,
+              297,
+              288,
+              500
+            ]
+          },
+          {
+            "index": 1,
+            "name": "left-step",
+            "crop": [
+              480,
+              0,
+              480,
+              520
+            ],
+            "source_label": "wusheng-left-step",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              31,
+              20,
+              416,
+              403
+            ],
+            "foreground_pixels": 45805,
+            "normalization_scale": 0.49422,
+            "normalized_bbox": [
+              625,
+              311,
+              815,
+              500
+            ]
+          },
+          {
+            "index": 2,
+            "name": "extended-gesture",
+            "crop": [
+              960,
+              0,
+              480,
+              520
+            ],
+            "source_label": "wusheng-extended-replacement",
+            "source_size": [
+              1024,
+              1024
+            ],
+            "source_bbox": [
+              123,
+              71,
+              844,
+              973
+            ],
+            "foreground_pixels": 228314,
+            "normalization_scale": 0.49422,
+            "normalized_bbox": [
+              1022,
+              54,
+              1378,
+              500
+            ]
+          },
+          {
+            "index": 3,
+            "name": "finale-flourish",
+            "crop": [
+              0,
+              520,
+              480,
+              520
+            ],
+            "source_label": "wusheng-flourish-replacement",
+            "source_size": [
+              1024,
+              1024
+            ],
+            "source_bbox": [
+              181,
+              53,
+              805,
+              1004
+            ],
+            "foreground_pixels": 229841,
+            "normalization_scale": 0.49422,
+            "normalized_bbox": [
+              86,
+              550,
+              394,
+              1020
+            ]
+          },
+          {
+            "index": 4,
+            "name": "ready-rise",
+            "crop": [
+              480,
+              520,
+              480,
+              520
+            ],
+            "source_label": "wusheng-ready-rise",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              40,
+              9,
+              333,
+              407
+            ],
+            "foreground_pixels": 50362,
+            "normalization_scale": 0.49422,
+            "normalized_bbox": [
+              647,
+              823,
+              792,
+              1020
+            ]
+          },
+          {
+            "index": 5,
+            "name": "bowed-close",
+            "crop": [
+              960,
+              520,
+              480,
+              520
+            ],
+            "source_label": "wusheng-bowed-close",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              88,
+              0,
+              333,
+              409
+            ],
+            "foreground_pixels": 36958,
+            "normalization_scale": 0.49422,
+            "normalized_bbox": [
+              1139,
+              818,
+              1260,
+              1020
+            ]
+          }
+        ]
+      },
+      "pose_descriptions": [
+        "Neutral upright stance with the sheathed ceremonial sword at the side.",
+        "Controlled left step with a leading open-hand gesture.",
+        "Extended arm gesture with a short ceremonial sword angled outward.",
+        "Finale flourish with raised arm, feather plume, and flowing ribbons.",
+        "Ready/rise athletic stance with the sword hand prepared.",
+        "Respectful bowed close with the sword lowered near the body."
+      ],
+      "limitations": [
+        "The actor and poses are AI-generated raster illustrations, so fine facial and hand details can vary between cells.",
+        "The short ceremonial sword and feather plume are stylized props and should be treated as painted sprite details.",
+        "Magenta chroma removal can slightly soften anti-aliased costume edges, especially near pale sleeves or feathers."
+      ]
+    },
+    {
+      "id": "jinyao",
+      "name": "苏锦瑶",
+      "role": "花旦 / 扇舞",
+      "asset": "assets/actor-huadan.webp",
+      "sheet": {
+        "asset": "actor-huadan",
+        "dimensions": [
+          1440,
+          1040
+        ],
+        "cell_dimensions": [
+          480,
+          520
+        ],
+        "footline_y_in_cell": 500,
+        "normalization_scale": 0.51535,
+        "poses": [
+          {
+            "index": 0,
+            "name": "neutral",
+            "crop": [
+              0,
+              0,
+              480,
+              520
+            ],
+            "source_label": "huadan-neutral",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              122,
+              11,
+              302,
+              410
+            ],
+            "foreground_pixels": 39440,
+            "normalization_scale": 0.51535,
+            "normalized_bbox": [
+              193,
+              294,
+              286,
+              500
+            ]
+          },
+          {
+            "index": 1,
+            "name": "left-step",
+            "crop": [
+              480,
+              0,
+              480,
+              520
+            ],
+            "source_label": "huadan-left-step-replacement",
+            "source_size": [
+              1024,
+              1024
+            ],
+            "source_bbox": [
+              235,
+              56,
+              807,
+              968
+            ],
+            "foreground_pixels": 202802,
+            "normalization_scale": 0.51535,
+            "normalized_bbox": [
+              572,
+              30,
+              867,
+              500
+            ]
+          },
+          {
+            "index": 2,
+            "name": "extended-gesture",
+            "crop": [
+              960,
+              0,
+              480,
+              520
+            ],
+            "source_label": "huadan-extended-fan",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              42,
+              17,
+              296,
+              410
+            ],
+            "foreground_pixels": 44620,
+            "normalization_scale": 0.51535,
+            "normalized_bbox": [
+              1134,
+              297,
+              1265,
+              500
+            ]
+          },
+          {
+            "index": 3,
+            "name": "finale-flourish",
+            "crop": [
+              0,
+              520,
+              480,
+              520
+            ],
+            "source_label": "huadan-flourish",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              119,
+              7,
+              333,
+              389
+            ],
+            "foreground_pixels": 40274,
+            "normalization_scale": 0.51535,
+            "normalized_bbox": [
+              185,
+              823,
+              295,
+              1020
+            ]
+          },
+          {
+            "index": 4,
+            "name": "ready-rise",
+            "crop": [
+              480,
+              520,
+              480,
+              520
+            ],
+            "source_label": "huadan-ready-rise",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              59,
+              6,
+              279,
+              387
+            ],
+            "foreground_pixels": 41290,
+            "normalization_scale": 0.51535,
+            "normalized_bbox": [
+              663,
+              824,
+              776,
+              1020
+            ]
+          },
+          {
+            "index": 5,
+            "name": "bowed-close",
+            "crop": [
+              960,
+              520,
+              480,
+              520
+            ],
+            "source_label": "huadan-bowed-close",
+            "source_size": [
+              416,
+              416
+            ],
+            "source_bbox": [
+              81,
+              18,
+              240,
+              390
+            ],
+            "foreground_pixels": 33880,
+            "normalization_scale": 0.51535,
+            "normalized_bbox": [
+              1159,
+              828,
+              1241,
+              1020
+            ]
+          }
+        ]
+      },
+      "pose_descriptions": [
+        "Neutral upright stance with the closed round fan at the side.",
+        "Graceful left step with the closed round fan leading forward.",
+        "Extended sleeve gesture with the round fan opened at shoulder height.",
+        "Finale flourish with raised open fan and flowing sleeves.",
+        "Ready/rise lifted step with the fan held forward.",
+        "Gentle bowed close with the round fan held near the chest."
+      ],
+      "limitations": [
+        "The actor and poses are AI-generated raster illustrations, so fine facial and hand details can vary between cells.",
+        "The round folding fan is a painted prop and may not preserve identical rib detail at sprite scale.",
+        "Magenta chroma removal can slightly soften anti-aliased costume edges, especially near pale sleeves or fan edges."
+      ]
+    }
+  ]
+}

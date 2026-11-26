@@ -1,0 +1,26 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`这一页是完整的跟打流程。左边四张都是浏览器实拍。我们刻意让示范与跟打并存，先看清动作，再亲手完成，降低第一次上手的门槛。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>03 / 核心体验</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>先看一遍，再亲手把这句戏接回来</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 170, left: 64, width: 1152, flexDirection: 'row', gap: 24 }}>
+    {[
+      ['01', '自动示范', 'assets/play_hold.png', '先看收袖'],
+      ['02', '跟打短句', 'assets/play_finale.png', 'D / F / J / K'],
+      ['03', '后台证据', 'assets/play_clue.png', '三件线索'],
+      ['04', '两种压轴', 'assets/play_side.png', '独挑 / 接锣'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, padding: 14, background: '#FFFFFF', borderRadius: 12, border: '1px solid #E2D2B6' }}>
+        <Box style={{ height: 266, background: '#24150F', borderRadius: 8, overflow: 'hidden' }}>
+          <Image src={item[2]} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        </Box>
+        <Text style={{ fontSize: 14, color: '#A8322B', fontFamily: 'Georgia', marginTop: 14 }}>{item[0]}</Text>
+        <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#24150F', marginTop: 4 }}>{item[1]}</Text>
+        <Text style={{ fontSize: 14, color: '#7A644F', marginTop: 4 }}>{item[3]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 48, left: 64, width: 1152, height: 3, background: '#C89B5A' }} />
+  <Text style={{ position: 'absolute', bottom: 26, left: 64, fontSize: 14, color: '#8D6B4F' }}>提前松手会简化收尾，但接住下一拍仍可把演出接回来</Text>
+  <Text style={{ position: 'absolute', bottom: 26, right: 64, fontSize: 12, color: '#A8322B' }}>04 / 12</Text>
+</Slide>

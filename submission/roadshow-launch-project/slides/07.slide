@@ -1,0 +1,25 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`故事不是四段文字。后台三件线索改变关系值，压轴的选择改变站位、灯光和同台的人，所以四个结局在画面上也不一样。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>06 / 剧情与结局</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>三件后台线索，改写四种谢幕</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 164, left: 64, width: 1152, flexDirection: 'row', gap: 18 }}>
+    {[
+      ['assets/clue_cuff.webp', '补线袖口', 'assets/ending_truth.webp', '把秘密说开', '同台谢幕'],
+      ['assets/clue_bill.webp', '戏单背面', 'assets/ending_duet.webp', '并肩接锣', '并肩谢幕'],
+      ['assets/clue_tag.webp', '侧幕锣签', 'assets/ending_solo.webp', '独挑压轴', '独挑压轴'],
+      ['assets/clue_tag.webp', '锣位接拍', 'assets/ending_side.webp', '侧幕帮衬', '侧幕帮衬'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, padding: 12, background: '#FFFFFF', borderRadius: 12, border: '1px solid #E2D2B6' }}>
+        <Box style={{ height: 270, background: '#24150F', borderRadius: 8, overflow: 'hidden' }}>
+          <Image src={item[2]} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        </Box>
+        <Text style={{ fontSize: 17, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>{item[3]}</Text>
+        <Text style={{ fontSize: 13, color: '#A8322B', marginTop: 4 }}>{item[4]}</Text>
+        <Text style={{ fontSize: 12, color: '#8D6B4F', marginTop: 8 }}>{item[1]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 28, left: 64, fontSize: 14, color: '#8D6B4F' }}>调查可选，不查也能通关；线索与信任共同决定哪条路能走</Text>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>07 / 12</Text>
+</Slide>

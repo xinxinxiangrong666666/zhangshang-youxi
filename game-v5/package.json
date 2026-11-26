@@ -1,0 +1,16 @@
+{
+  "name": "zhangshang-youxi-music-stage",
+  "version": "5.1.0",
+  "private": true,
+  "type": "module",
+  "description": "掌上有戏音乐舞台版，六首本地BGM与四档节奏谱面",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "node --test",
+    "pack": "node scripts/pack.mjs",
+    "verify-archive": "node scripts/verify-archive.mjs",
+    "ship": "npm test && npm run build && npm run verify && npm run pack && npm run verify-archive",
+    "build-web": "node scripts/build-web.mjs"
+  }
+}

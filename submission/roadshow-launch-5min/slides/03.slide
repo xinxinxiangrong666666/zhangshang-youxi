@@ -1,0 +1,22 @@
+<Slide style={{ width: 1280, height: 720, background: '#160D08', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`我们把这句戏拆成四个动作：点击起势、长按展袖、松手收袖、句尾重拍亮相。成势不增加按键，只重新组织已有输入。`}>
+  <Image src="assets/stage.webp" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(22,13,8,0.93) 0%, rgba(22,13,8,0.73) 60%, rgba(22,13,8,0.48) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 70, left: 76, width: 1128 }}>
+    <Text style={{ fontSize: 15, color: '#C89B5A', letterSpacing: 4 }}>02 / 核心玩法</Text>
+    <Text style={{ fontSize: 40, fontWeight: 'bold', color: '#FFF4DC', marginTop: 12 }}>四轨输入，被组织成一套演出语法</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 190, left: 76, width: 1110, flexDirection: 'row', gap: 18 }}>
+    {[
+      ['01', '点击', '起势'], ['02', '长按', '展袖'], ['03', '松手', '收袖'], ['04', '重拍', '亮相'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ flex: 1, height: 210, padding: 22, background: 'rgba(247,238,221,0.10)', borderRadius: 12, border: '1px solid rgba(200,155,90,0.45)' }}>
+        <Text style={{ fontSize: 15, fontFamily: 'Georgia', color: '#C89B5A' }}>{item[0]}</Text>
+        <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#FFF4DC', marginTop: 28 }}>{item[1]}</Text>
+        <Text style={{ fontSize: 20, color: '#A7DFC4', marginTop: 14 }}>{item[2]}</Text>
+      </Box>
+    ))}
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 68, left: 76, width: 1110, padding: 22, background: 'rgba(22,13,8,0.72)', borderRadius: 10 }}>
+    <Text style={{ fontSize: 17, color: '#F7EEDD' }}>先看自动示范，再跟打一小句；提前松手会简化收尾，下一拍仍可接回来</Text>
+  </Box>
+</Slide>

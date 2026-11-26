@@ -1,0 +1,22 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`很多人第一眼会把这类作品理解成“戏曲皮肤的音游”。但我们想做的刚好相反：方块只是入口，真正要留下来的，是一句戏被完成的瞬间。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>01 / 一个反直觉的起点</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>不是给节奏游戏换一张戏台皮</Text>
+    <Text style={{ fontSize: 18, color: '#6D5947', marginTop: 8 }}>我们想让玩家完成一句戏，而不是点中一串方块</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 184, left: 64, width: 520, height: 396, padding: 28, background: '#E9DCC3', borderRadius: 12 }}>
+    <Text style={{ fontSize: 15, color: '#8D6B4F', letterSpacing: 2 }}>如果只做换皮</Text>
+    <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#6D5947', marginTop: 14 }}>点中 = 反馈</Text>
+    <Image src="assets/play_hold.png" style={{ width: 220, height: 244, objectFit: 'cover', borderRadius: 8, marginTop: 20, alignSelf: 'center' }} />
+    <Text style={{ fontSize: 16, color: '#6D5947', marginTop: 18 }}>角色只是背景，戏曲只是标签</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 184, right: 64, width: 520, height: 396, padding: 28, background: '#24150F', borderRadius: 12 }}>
+    <Text style={{ fontSize: 15, color: '#C89B5A', letterSpacing: 2 }}>掌上有戏的答案</Text>
+    <Text style={{ fontSize: 28, fontWeight: 'bold', color: '#FFF4DC', marginTop: 14 }}>完成 = 演出</Text>
+    <Image src="assets/ending_truth.webp" style={{ width: 220, height: 244, objectFit: 'cover', borderRadius: 8, marginTop: 20, alignSelf: 'center' }} />
+    <Text style={{ fontSize: 16, color: '#F0D9A8', marginTop: 18 }}>起势、展袖、收势、亮相连成一句</Text>
+  </Box>
+  <Box style={{ position: 'absolute', bottom: 50, left: 64, width: 1152, height: 3, background: '#C89B5A' }} />
+  <Text style={{ position: 'absolute', bottom: 28, left: 64, fontSize: 14, color: '#8D6B4F' }}>玩家记住的不是“点中多少”，而是“这一袖，是我打出来的”</Text>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>02 / 12</Text>
+</Slide>

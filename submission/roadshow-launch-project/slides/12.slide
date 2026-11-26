@@ -1,0 +1,10 @@
+<Slide style={{ width: 1280, height: 720, background: '#160D08', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`我想用一句话收尾：玩家最后记住的，不是点中了多少个方块，而是那一袖，是我打出来的。这就是“掌上有戏”。谢谢。`}>
+  <Image src="assets/ending_side.webp" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(22,13,8,0.96) 0%, rgba(22,13,8,0.74) 58%, rgba(22,13,8,0.32) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 220, left: 90, width: 820 }}>
+    <Text style={{ fontSize: 16, color: '#C89B5A', letterSpacing: 4 }}>掌上有戏 · 最后一张戏单</Text>
+    <Text style={{ fontSize: 54, fontWeight: 'bold', color: '#FFF4DC', lineHeight: 1.2, marginTop: 28 }}>那一袖，是我打出来的</Text>
+    <Box style={{ width: 120, height: 4, background: '#C89B5A', marginTop: 30 }} />
+    <Text style={{ fontSize: 20, color: '#F0D9A8', marginTop: 24 }}>谢谢观看 · Vincent</Text>
+  </Box>
+</Slide>

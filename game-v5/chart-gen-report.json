@@ -1,0 +1,84 @@
+[
+  {
+    "id": "track03",
+    "title": "青衣",
+    "bpm": 139.53,
+    "length": 55.89,
+    "beats": 131,
+    "onsets": 135,
+    "snap_ratio": 0.977,
+    "notes": {
+      "easy": 70,
+      "normal": 104,
+      "hard": 120,
+      "challenge": 141
+    },
+    "sections": [
+      {
+        "start": 0.0,
+        "end": 11.18,
+        "label": "起势",
+        "energy": 0.714
+      },
+      {
+        "start": 11.18,
+        "end": 30.74,
+        "label": "入戏",
+        "energy": 0.826
+      },
+      {
+        "start": 30.74,
+        "end": 44.71,
+        "label": "高潮",
+        "energy": 0.823
+      },
+      {
+        "start": 44.71,
+        "end": 55.89,
+        "label": "收势",
+        "energy": 0.798
+      }
+    ]
+  },
+  {
+    "id": "track05",
+    "title": "命途齐天",
+    "bpm": 122.5,
+    "length": 137.613,
+    "beats": 280,
+    "onsets": 325,
+    "snap_ratio": 0.279,
+    "notes": {
+      "easy": 85,
+      "normal": 110,
+      "hard": 119,
+      "challenge": 150
+    },
+    "sections": [
+      {
+        "start": 0.0,
+        "end": 27.52,
+        "label": "起势",
+        "energy": 0.689
+      },
+      {
+        "start": 27.52,
+        "end": 75.69,
+        "label": "入戏",
+        "energy": 0.78
+      },
+      {
+        "start": 75.69,
+        "end": 110.09,
+        "label": "高潮",
+        "energy": 0.661
+      },
+      {
+        "start": 110.09,
+        "end": 137.61,
+        "label": "收势",
+        "energy": 0.652
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+<Slide style={{ width: 1280, height: 720, background: '#160D08', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`大家好，我是 Vincent。五分钟里，我只讲一件事：我们如何让节奏游戏里的每一次输入，真正变成一句戏。`}>
+  <Image src="assets/cover.jpg" style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, objectFit: 'cover' }} />
+  <Box style={{ position: 'absolute', top: 0, left: 0, width: 1280, height: 720, background: 'linear-gradient(90deg, rgba(22,13,8,0.95) 0%, rgba(22,13,8,0.72) 52%, rgba(22,13,8,0.3) 100%)' }} />
+  <Box style={{ position: 'absolute', top: 132, left: 82, width: 700, gap: 18 }}>
+    <Text style={{ fontSize: 15, color: '#C89B5A', letterSpacing: 4 }}>掌上有戏 · 最后一张戏单</Text>
+    <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#FFF4DC', lineHeight: 1.12 }}>把一句戏，交给玩家</Text>
+    <Box style={{ width: 110, height: 4, background: '#C89B5A', marginTop: 6 }} />
+    <Text style={{ fontSize: 22, color: '#F0D9A8', marginTop: 16 }}>一袖起，一句成戏</Text>
+  </Box>
+  <Text style={{ position: 'absolute', bottom: 52, left: 82, fontSize: 14, color: '#D9C7A6' }}>手机竖屏戏曲节奏演出 · Vincent</Text>
+</Slide>

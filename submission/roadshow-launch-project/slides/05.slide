@@ -1,0 +1,32 @@
+<Slide style={{ width: 1280, height: 720, background: '#F7EEDD', padding: 0, fontFamily: 'Microsoft YaHei' }} notes={`角色一定会遇到一个问题：玩家忙着读谱，就看不见他。我们把演出拆成三层，基础层负责不断，交互层负责回应，舞台层负责气氛，再用热度和救场让失误之后还能接回来。`}>
+  <Box style={{ position: 'absolute', top: 56, left: 64, width: 1152 }}>
+    <Text style={{ fontSize: 15, color: '#A8322B', letterSpacing: 3 }}>04 / 角色系统</Text>
+    <Text style={{ fontSize: 38, fontWeight: 'bold', color: '#24150F', marginTop: 12 }}>角色不是背景，而是能感知的搭档</Text>
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, left: 64, width: 640, gap: 16 }}>
+    {[
+      ['基础层', '唱段、身段、情绪连续', '#5D9C86'],
+      ['交互层', '水袖完成度与收势质量', '#A8322B'],
+      ['舞台层', '灯光、观众与压轴氛围', '#C89B5A'],
+    ].map((item, idx) => (
+      <Box key={idx} style={{ height: 100, flexDirection: 'row', alignItems: 'center', gap: 20, padding: 20, background: '#FFFFFF', borderRadius: 10, borderLeft: `6px solid ${item[2]}` }}>
+        <Box style={{ width: 48, height: 48, borderRadius: 24, background: item[2], alignItems: 'center', justifyContent: 'center' }}>
+          <Text style={{ fontSize: 18, color: '#FFF4DC', fontWeight: 'bold' }}>{idx + 1}</Text>
+        </Box>
+        <Box>
+          <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#24150F' }}>{item[0]}</Text>
+          <Text style={{ fontSize: 15, color: '#7A644F', marginTop: 4 }}>{item[1]}</Text>
+        </Box>
+      </Box>
+    ))}
+    <Box style={{ marginTop: 8, padding: 18, background: '#24150F', borderRadius: 10 }}>
+      <Text style={{ fontSize: 16, color: '#FFF4DC' }}>演出热度与准确率分开：失误后可通过救场短句恢复舞台状态</Text>
+    </Box>
+  </Box>
+  <Box style={{ position: 'absolute', top: 168, right: 64, width: 392, height: 430, background: '#24150F', borderRadius: 14 }}>
+    <Image src="assets/actor_pose.webp" style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+  </Box>
+  <Image src="assets/vfx_spotlight.webp" style={{ position: 'absolute', top: 150, right: 52, width: 210, height: 300, objectFit: 'contain', opacity: 0.45 }} />
+  <Text style={{ position: 'absolute', bottom: 28, left: 64, fontSize: 14, color: '#8D6B4F' }}>角色高光不放在最难读谱的瞬间；结算后可只看演出回放</Text>
+  <Text style={{ position: 'absolute', bottom: 28, right: 64, fontSize: 12, color: '#A8322B' }}>05 / 12</Text>
+</Slide>
