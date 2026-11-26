@@ -202,7 +202,7 @@ python -B tests/probe_focus.py dist/index.html      # 定场按钮几何与亮�
 | 内嵌素材 | 68 个内嵌资源与磁盘源文件 **sha256 全一致** |
 | 合规自检 | `songs 6 / charts 24 / assets 68 / tracks 6 / external 0` |
 
-完整验收记录：[`game-v5/FINAL-QA-REPORT.md`](game-v5/FINAL-QA-REPORT.md)　产品文档：[`game-v5/PRODUCT.md`](game-v5/PRODUCT.md)
+完整验收记录：[`game-v5/FINAL-QA-REPORT.md`](game-v5/FINAL-QA-REPORT.md)　产品文档：[`game-v5/PRODUCT.md`](game-v5/PRODUCT.md)　在线版构建与发布：[`game-v5/docs/web-deploy.md`](game-v5/docs/web-deploy.md)
 
 ---
 
