@@ -64,9 +64,10 @@
 
 <table>
 <tr>
-<td width="33%" align="center"><b>把秘密说开</b><br/><code>truth</code><br/><img src="screenshots/09-ending.png" width="100%"/></td>
-<td width="33%" align="center"><b>并肩谢幕</b><br/><code>partner</code></td>
-<td width="33%" align="center"><b>侧幕余光</b><br/><code>side</code></td>
+<td width="25%" align="center"><b>把秘密说开</b><br/><code>truth</code><br/>同台谢幕<br/><img src="screenshots/10-ending-truth.webp" width="100%"/></td>
+<td width="25%" align="center"><b>并肩谢幕</b><br/><code>partner</code><br/>并肩谢幕<br/><img src="screenshots/11-ending-partner.webp" width="100%"/></td>
+<td width="25%" align="center"><b>独挑一折</b><br/><code>solo</code><br/>独挑压轴<br/><img src="screenshots/12-ending-solo.webp" width="100%"/></td>
+<td width="25%" align="center"><b>侧幕余光</b><br/><code>side</code><br/>侧幕帮衬<br/><img src="screenshots/13-ending-side.webp" width="100%"/></td>
 </tr>
 </table>
 
