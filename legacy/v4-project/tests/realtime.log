@@ -1,1 +1,0 @@
-{"expected": 111, "technical": {"score": 1000000, "accuracy": 100}, "audio": {"state": "running", "time": 63.962267573696145}, "elapsedSeconds": 66.99, "medianFrameMs": 16.7, "p95FrameMs": 50, "errors": []}

@@ -11,3 +11,6 @@ desktop.ini
 # --- node ---
 node_modules/
 npm-debug.log*
+
+# --- legacy 工程留下的运行日志 ---
+*.log
