@@ -11,6 +11,7 @@
     "pack": "node scripts/pack.mjs",
     "verify-archive": "node scripts/verify-archive.mjs",
     "ship": "npm test && npm run build && npm run verify && npm run pack && npm run verify-archive",
-    "build-web": "node scripts/build-web.mjs"
+    "build-web": "node scripts/build-web.mjs",
+    "deploy-pages": "node scripts/deploy-pages.mjs"
   }
 }
