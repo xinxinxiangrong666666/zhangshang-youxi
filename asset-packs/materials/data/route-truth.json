@@ -1,0 +1,70 @@
+{
+  "name": "把秘密说开",
+  "task": "保留琴弓落下的一拍空位，再完成接句。",
+  "scene": "desk",
+  "ending": "truth",
+  "focus": "ensemble",
+  "difference": "rest",
+  "version": "1.0",
+  "audio": "audio/practice/p11.wav",
+  "durationMs": 4444,
+  "notes": [
+    {
+      "id": "p11-0",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 1111,
+      "endMs": 1111,
+      "phrase": "p11"
+    },
+    {
+      "id": "p11-1",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 1389,
+      "endMs": 1389,
+      "phrase": "p11"
+    },
+    {
+      "id": "p11-3",
+      "lane": 1,
+      "kind": "phrase",
+      "atMs": 3333,
+      "endMs": 3333,
+      "phrase": "p11"
+    }
+  ],
+  "cues": [
+    {
+      "atMs": 933,
+      "event": "prepare"
+    },
+    {
+      "atMs": 1667,
+      "event": "open"
+    },
+    {
+      "atMs": 1861,
+      "event": "hold"
+    },
+    {
+      "atMs": 2622,
+      "event": "pre_release"
+    },
+    {
+      "atMs": 2778,
+      "event": "release"
+    },
+    {
+      "atMs": 3333,
+      "event": "finale"
+    }
+  ],
+  "stageLayers": [
+    "background",
+    "actors",
+    "foreground",
+    "ui"
+  ],
+  "art": "visual/truth.webp"
+}

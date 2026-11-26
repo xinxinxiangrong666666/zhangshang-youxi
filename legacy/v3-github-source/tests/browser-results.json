@@ -1,0 +1,228 @@
+[
+  {
+    "name": "layout 320x568",
+    "result": true
+  },
+  {
+    "name": "layout 375x667",
+    "result": true
+  },
+  {
+    "name": "layout 390x844",
+    "result": true
+  },
+  {
+    "name": "layout 430x932",
+    "result": true
+  },
+  {
+    "name": "layout 768x1024",
+    "result": true
+  },
+  {
+    "name": "layout 1280x720",
+    "result": true
+  },
+  {
+    "name": "36 full chart engine runs perfect",
+    "result": true
+  },
+  {
+    "name": "hold early",
+    "result": "miss"
+  },
+  {
+    "name": "hold exact",
+    "result": "perfect"
+  },
+  {
+    "name": "hold never",
+    "result": "miss"
+  },
+  {
+    "name": "hold cancel",
+    "result": "miss"
+  },
+  {
+    "name": "real touch duplicate protection",
+    "result": true
+  },
+  {
+    "name": "two finger chord",
+    "result": true
+  },
+  {
+    "name": "hold and release animation state",
+    "result": true
+  },
+  {
+    "name": "phrase finale pose and effects",
+    "result": {
+      "particles": 0,
+      "rings": 0
+    }
+  },
+  {
+    "name": "full story UI",
+    "result": {
+      "phase": "results",
+      "stats": {
+        "sum": 115,
+        "count": 115,
+        "perfect": 115,
+        "great": 0,
+        "good": 0,
+        "miss": 0,
+        "combo": 115,
+        "maxCombo": 115,
+        "heat": 100,
+        "marks": 0,
+        "build": 4000,
+        "phrases": 12,
+        "offsets": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "expected": 115,
+      "ending": "full"
+    }
+  },
+  {
+    "name": "scorecard PNG download",
+    "result": true
+  },
+  {
+    "name": "ticket import",
+    "result": true
+  },
+  {
+    "name": "replay score and build exact",
+    "result": true
+  },
+  {
+    "name": "pause resume",
+    "result": true
+  },
+  {
+    "name": "settings persist",
+    "result": true
+  },
+  {
+    "name": "corrupt data recovery",
+    "result": true
+  },
+  {
+    "name": "storage blocked startup",
+    "result": true
+  },
+  {
+    "name": "production QA hooks absent",
+    "result": true
+  },
+  {
+    "name": "runtime errors",
+    "result": []
+  }
+]

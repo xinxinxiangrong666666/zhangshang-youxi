@@ -1,0 +1,14 @@
+{
+  "texture": "heavy_slash.png",
+  "columns": 5,
+  "rows": 2,
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "pivot": [
+    0.5,
+    0.5
+  ],
+  "frameCount": 10,
+  "frameMs": 44,
+  "loop": false
+}

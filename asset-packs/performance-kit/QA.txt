@@ -1,0 +1,1 @@
+PASS: PNG/WebP alpha padding and dimensions; six 10-frame VFX resources; WAV headers; Chromium local-file 320px layout, intro autoplay/skip/replay, keyboard hold/release, tap, VFX cleanup, pose sequence, reduced-motion skip. Not a test of V4/V4.1 integration or phone hardware.

@@ -1,0 +1,161 @@
+[
+  {
+    "id": "yunsheng",
+    "name": "柳云笙",
+    "subtitle": "青衣 / 水袖",
+    "accent": "#6fd9c5",
+    "style": "sleeve",
+    "poses": [
+      {
+        "asset": "pose0"
+      },
+      {
+        "asset": "pose1"
+      },
+      {
+        "asset": "pose2"
+      },
+      {
+        "asset": "pose3"
+      },
+      {
+        "asset": "pose4"
+      },
+      {
+        "asset": "pose5"
+      },
+      {
+        "asset": "pose6"
+      },
+      {
+        "asset": "pose7"
+      }
+    ]
+  },
+  {
+    "id": "chiyan",
+    "name": "陆照川",
+    "subtitle": "武生 / 行剑",
+    "accent": "#ef9a65",
+    "style": "blade",
+    "poses": [
+      {
+        "asset": "actor-wusheng",
+        "crop": [
+          0,
+          0,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-wusheng",
+        "crop": [
+          480,
+          0,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-wusheng",
+        "crop": [
+          960,
+          0,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-wusheng",
+        "crop": [
+          0,
+          520,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-wusheng",
+        "crop": [
+          480,
+          520,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-wusheng",
+        "crop": [
+          960,
+          520,
+          480,
+          520
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jinyao",
+    "name": "苏锦瑶",
+    "subtitle": "花旦 / 扇舞",
+    "accent": "#e9a7bc",
+    "style": "fan",
+    "poses": [
+      {
+        "asset": "actor-huadan",
+        "crop": [
+          0,
+          0,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-huadan",
+        "crop": [
+          480,
+          0,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-huadan",
+        "crop": [
+          960,
+          0,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-huadan",
+        "crop": [
+          0,
+          520,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-huadan",
+        "crop": [
+          480,
+          520,
+          480,
+          520
+        ]
+      },
+      {
+        "asset": "actor-huadan",
+        "crop": [
+          960,
+          520,
+          480,
+          520
+        ]
+      }
+    ]
+  }
+]

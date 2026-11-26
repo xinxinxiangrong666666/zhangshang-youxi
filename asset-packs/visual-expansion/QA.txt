@@ -1,0 +1,1 @@
+PASS: alpha padding, 320px layout, correct/early/missed tail and recovery, elapsed pause/resume, last-run replay, three evidence hotspots, side mallet, opening error/retry/skip.

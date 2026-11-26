@@ -1,0 +1,24 @@
+{
+  "name": "zhangshang-youxi",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "《掌上有戏》—— 竖屏戏曲节奏演出游戏 · 戏剧季 AI 黑客松 赛题 77",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
+    "preview": "vite preview --port 4180 --strictPort",
+    "verify": "node scripts/verify-dist.mjs",
+    "pack": "node scripts/pack.mjs",
+    "ship": "npm run build && npm run verify && npm run pack",
+    "sim": "esbuild src/dev/sim.ts --bundle --format=esm --platform=node --outfile=.tmp/sim.mjs --log-level=error && node .tmp/sim.mjs",
+    "test": "npm run sim"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

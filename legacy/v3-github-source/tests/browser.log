@@ -1,0 +1,25 @@
+layout 320x568 True
+layout 375x667 True
+layout 390x844 True
+layout 430x932 True
+layout 768x1024 True
+layout 1280x720 True
+36 full chart engine runs perfect True
+hold early miss
+hold exact perfect
+hold never miss
+hold cancel miss
+real touch duplicate protection True
+two finger chord True
+hold and release animation state True
+phrase finale pose and effects {'particles': 0, 'rings': 0}
+full story UI {'phase': 'results', 'stats': {'sum': 115, 'count': 115, 'perfect': 115, 'great': 0, 'good': 0, 'miss': 0, 'combo': 115, 'maxCombo': 115, 'heat': 100, 'marks': 0, 'build'
+scorecard PNG download True
+ticket import True
+replay score and build exact True
+pause resume True
+settings persist True
+corrupt data recovery True
+storage blocked startup True
+production QA hooks absent True
+runtime errors []

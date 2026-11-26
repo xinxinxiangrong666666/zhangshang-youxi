@@ -1,0 +1,34 @@
+{
+  "solo": {
+    "name": "独挑一折",
+    "task": "在主舞台练双指落点，完成个人亮相。",
+    "scene": "stage",
+    "ending": "solo",
+    "focus": "single_spot",
+    "difference": "chord"
+  },
+  "duet": {
+    "name": "并肩谢幕",
+    "task": "先听师姐提示，再接右侧应答。",
+    "scene": "stage",
+    "ending": "duet",
+    "focus": "split_spot",
+    "difference": "npc_cue"
+  },
+  "truth": {
+    "name": "把秘密说开",
+    "task": "保留琴弓落下的一拍空位，再完成接句。",
+    "scene": "desk",
+    "ending": "truth",
+    "focus": "ensemble",
+    "difference": "rest"
+  },
+  "side": {
+    "name": "侧幕余光",
+    "task": "在侧幕按锣点托戏，不操作远处主演。",
+    "scene": "wings",
+    "ending": "side",
+    "focus": "wing_desk",
+    "difference": "gong"
+  }
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "id": "gather",
+    "category": "poses",
+    "width": 221,
+    "height": 495,
+    "content_px": [
+      197,
+      471
+    ],
+    "png": "poses/gather.png",
+    "webp": "poses/gather.webp",
+    "pivot": [
+      0.5294,
+      0.9717
+    ],
+    "source": "atlases/poses.png"
+  },
+  {
+    "id": "sweep_low",
+    "category": "poses",
+    "width": 346,
+    "height": 496,
+    "content_px": [
+      322,
+      472
+    ],
+    "png": "poses/sweep_low.png",
+    "webp": "poses/sweep_low.webp",
+    "pivot": [
+      0.685,
+      0.9718
+    ],
+    "source": "atlases/poses.png"
+  },
+  {
+    "id": "open_double",
+    "category": "poses",
+    "width": 392,
+    "height": 495,
+    "content_px": [
+      368,
+      471
+    ],
+    "png": "poses/open_double.png",
+    "webp": "poses/open_double.webp",
+    "pivot": [
+      0.5013,
+      0.9717
+    ],
+    "source": "atlases/poses.png"
+  },
+  {
+    "id": "sweep_high",
+    "category": "poses",
+    "width": 330,
+    "height": 530,
+    "content_px": [
+      306,
+      506
+    ],
+    "png": "poses/sweep_high.png",
+    "webp": "poses/sweep_high.webp",
+    "pivot": [
+      0.6061,
+      0.9736
+    ],
+    "source": "atlases/poses.png"
+  },
+  {
+    "id": "turn",
+    "category": "poses",
+    "width": 276,
+    "height": 523,
+    "content_px": [
+      252,
+      499
+    ],
+    "png": "poses/turn.png",
+    "webp": "poses/turn.webp",
+    "pivot": [
+      0.4203,
+      0.9732
+    ],
+    "source": "atlases/poses.png"
+  },
+  {
+    "id": "finale",
+    "category": "poses",
+    "width": 299,
+    "height": 530,
+    "content_px": [
+      275,
+      506
+    ],
+    "png": "poses/finale.png",
+    "webp": "poses/finale.webp",
+    "pivot": [
+      0.505,
+      0.9736
+    ],
+    "source": "atlases/poses.png"
+  },
+  {
+    "id": "tap_star",
+    "category": "vfx",
+    "width": 455,
+    "height": 182,
+    "content_px": [
+      431,
+      158
+    ],
+    "png": "vfx/tap_star.png",
+    "webp": "vfx/tap_star.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/vfx.png"
+  },
+  {
+    "id": "chord_ring",
+    "category": "vfx",
+    "width": 470,
+    "height": 293,
+    "content_px": [
+      446,
+      269
+    ],
+    "png": "vfx/chord_ring.png",
+    "webp": "vfx/chord_ring.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/vfx.png"
+  },
+  {
+    "id": "sleeve_arc",
+    "category": "vfx",
+    "width": 462,
+    "height": 416,
+    "content_px": [
+      438,
+      392
+    ],
+    "png": "vfx/sleeve_arc.png",
+    "webp": "vfx/sleeve_arc.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/vfx.png"
+  },
+  {
+    "id": "heavy_slash",
+    "category": "vfx",
+    "width": 472,
+    "height": 154,
+    "content_px": [
+      448,
+      130
+    ],
+    "png": "vfx/heavy_slash.png",
+    "webp": "vfx/heavy_slash.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/vfx.png"
+  },
+  {
+    "id": "phrase_bloom",
+    "category": "vfx",
+    "width": 493,
+    "height": 439,
+    "content_px": [
+      469,
+      415
+    ],
+    "png": "vfx/phrase_bloom.png",
+    "webp": "vfx/phrase_bloom.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/vfx.png"
+  },
+  {
+    "id": "spotlight",
+    "category": "vfx",
+    "width": 316,
+    "height": 470,
+    "content_px": [
+      292,
+      446
+    ],
+    "png": "vfx/spotlight.png",
+    "webp": "vfx/spotlight.webp",
+    "pivot": [
+      0.5,
+      0.9702
+    ],
+    "source": "atlases/vfx.png"
+  },
+  {
+    "id": "plum_medal",
+    "category": "stickers",
+    "width": 491,
+    "height": 486,
+    "content_px": [
+      467,
+      462
+    ],
+    "png": "stickers/plum_medal.png",
+    "webp": "stickers/plum_medal.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/stickers.png"
+  },
+  {
+    "id": "jade_pendant",
+    "category": "stickers",
+    "width": 437,
+    "height": 524,
+    "content_px": [
+      413,
+      500
+    ],
+    "png": "stickers/jade_pendant.png",
+    "webp": "stickers/jade_pendant.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/stickers.png"
+  },
+  {
+    "id": "wax_seal",
+    "category": "stickers",
+    "width": 408,
+    "height": 414,
+    "content_px": [
+      384,
+      390
+    ],
+    "png": "stickers/wax_seal.png",
+    "webp": "stickers/wax_seal.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/stickers.png"
+  },
+  {
+    "id": "stage_drum",
+    "category": "stickers",
+    "width": 469,
+    "height": 510,
+    "content_px": [
+      445,
+      486
+    ],
+    "png": "stickers/stage_drum.png",
+    "webp": "stickers/stage_drum.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/stickers.png"
+  },
+  {
+    "id": "silk_butterfly",
+    "category": "stickers",
+    "width": 515,
+    "height": 441,
+    "content_px": [
+      491,
+      417
+    ],
+    "png": "stickers/silk_butterfly.png",
+    "webp": "stickers/silk_butterfly.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/stickers.png"
+  },
+  {
+    "id": "blank_ticket",
+    "category": "stickers",
+    "width": 524,
+    "height": 348,
+    "content_px": [
+      500,
+      324
+    ],
+    "png": "stickers/blank_ticket.png",
+    "webp": "stickers/blank_ticket.webp",
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "source": "atlases/stickers.png"
+  }
+]

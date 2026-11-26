@@ -1,0 +1,142 @@
+[
+  {
+    "file": "encore.webp",
+    "bytes": 29554,
+    "sha256": "0419d1818d26b0691e03aae28d2534352669e091249c87e6a8d10464ba630e57"
+  },
+  {
+    "file": "face0.webp",
+    "bytes": 91468,
+    "sha256": "d8dd7e09733adc66266108fe408e6cc8a02076c9bd12a119cf7cf2a405a2b4c1"
+  },
+  {
+    "file": "face1.webp",
+    "bytes": 91812,
+    "sha256": "7b075626eeacb9c163c3ed150603779ad1f2f06dd0f19c9c9100f73bc1368476"
+  },
+  {
+    "file": "face2.webp",
+    "bytes": 92124,
+    "sha256": "2d7395cfb5b5726d63455aebd6a2eb123063cb6dde4feb6ea1d960782179fa45"
+  },
+  {
+    "file": "face3.webp",
+    "bytes": 91342,
+    "sha256": "a341ab323d4457660a8d2b822a89f6b4c73171253b79d61815a73d5ede48414e"
+  },
+  {
+    "file": "finale.webp",
+    "bytes": 27194,
+    "sha256": "b25f63b98979e7e11138b494a6939a35f791082aeb89a7293730184cc7db5556"
+  },
+  {
+    "file": "focus.webp",
+    "bytes": 25350,
+    "sha256": "6ae190490bbda39218819ea79d4d96ef8073193743d21700a826b0219b20301f"
+  },
+  {
+    "file": "music0a.mp3",
+    "bytes": 299407,
+    "sha256": "0f65c41ea418f464eabf474801e41030e8a74227565e54c6647cf9703f66ba4c"
+  },
+  {
+    "file": "music0r.mp3",
+    "bytes": 299407,
+    "sha256": "bc6d21b425fe6eae7f4089fc17c15081761d5f3569035c0cab3eccc7b483fc97"
+  },
+  {
+    "file": "music1a.mp3",
+    "bytes": 255521,
+    "sha256": "01cfabd11e891e287d8fa3c176256d77b5f0647498a12e0260fbcdcfb14f6963"
+  },
+  {
+    "file": "music1r.mp3",
+    "bytes": 255521,
+    "sha256": "b85bda180d5f934bd34fd49075d854f295847fcea6ee2cecd11445cad23844a7"
+  },
+  {
+    "file": "music2a.mp3",
+    "bytes": 216337,
+    "sha256": "37adb35c9eabde76887e4dfd571253fd04dd80448b514cbd640ba0d6a7eb26d6"
+  },
+  {
+    "file": "music2r.mp3",
+    "bytes": 216337,
+    "sha256": "43e17110fc7d61a3b7a841c99512bc75336139d7411194ee8d21912b1d586f88"
+  },
+  {
+    "file": "npc0.webp",
+    "bytes": 72644,
+    "sha256": "ff994df46c2a1147b2022fcf8f83224b625e824ee2c71582d166d0fa9e63e4e4"
+  },
+  {
+    "file": "npc1.webp",
+    "bytes": 38960,
+    "sha256": "9456d82b061bd7ae151782e0ecf4053b62d126038d1c114f5a7f0bab06c77f8c"
+  },
+  {
+    "file": "phrase.webp",
+    "bytes": 25898,
+    "sha256": "dcb1ed87bc95d0243d43ebec83edb6c3fa820af0cae9bf4ef30f879a0df3ac31"
+  },
+  {
+    "file": "pose0.webp",
+    "bytes": 48198,
+    "sha256": "f7e72c16927dade75b54a40c375f5b948a8601597af6e7fd5e6adde20facd9d2"
+  },
+  {
+    "file": "pose1.webp",
+    "bytes": 56162,
+    "sha256": "2d093d7dafaa58d823b19e46ad576bae131797481e36aa569b26adce47f8cf64"
+  },
+  {
+    "file": "pose2.webp",
+    "bytes": 75626,
+    "sha256": "df089d0fedc1c2cffedd42ed7db3f523310f0b550af6325e605af0588152a566"
+  },
+  {
+    "file": "pose3.webp",
+    "bytes": 56102,
+    "sha256": "511fce2785b7f2474b7b21d2cb2aaebfa38bd9b60505b77b7ccb5077b8a15073"
+  },
+  {
+    "file": "pose4.webp",
+    "bytes": 63472,
+    "sha256": "e7e25e7838339548e8ed7a1fcc8c62c2765b39778f38631ebd02803192783b0f"
+  },
+  {
+    "file": "pose5.webp",
+    "bytes": 57786,
+    "sha256": "eb5240f79d4605affce89d7d1513f124e70343e9a30a2726761bcf7764fae2e3"
+  },
+  {
+    "file": "pose6.webp",
+    "bytes": 67420,
+    "sha256": "9ea3bf3fa0aba68a8ed148d2cc53e19d2e9ffa7813229ef00e948de8534225e9"
+  },
+  {
+    "file": "pose7.webp",
+    "bytes": 52052,
+    "sha256": "baea725e77ce6ec1ee45474d74223334d1aa56c31adc81fd3f7bcf72dc3f360e"
+  },
+  {
+    "file": "rescue.webp",
+    "bytes": 28042,
+    "sha256": "9071408b7cd2564d7920a5a5bdec51696db57f1276910fdcf46f0abd58a5a106"
+  },
+  {
+    "file": "sleeve.webp",
+    "bytes": 29304,
+    "sha256": "88dff4897cc9e53b361327922aafc0fc44ee18165129753d6d25f2034967908c"
+  },
+  {
+    "file": "songs.json",
+    "bytes": 5679,
+    "sha256": "9dd1def92d5d8622eb6e56fec43d5e292ecfa4d566cbfbe22fd73521210aa92a"
+  },
+  {
+    "file": "stage.webp",
+    "bytes": 148776,
+    "sha256": "2b5a2abe11b2380bec5953f12f0c0a9bf19752a5cd89ee628bc2b30f31a92912"
+  }
+]

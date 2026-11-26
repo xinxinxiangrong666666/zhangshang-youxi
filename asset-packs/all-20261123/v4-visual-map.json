@@ -1,0 +1,35 @@
+{
+  "note": "Suggested visual mapping only. New canvas is 768x768, not original V4 700x560. Adjust layout and pivots; not an automatic patch.",
+  "themes": {
+    "jade": {
+      "pose0": "themes/jade/characters/poses/00_idle.png",
+      "pose1": "themes/jade/characters/poses/01_prepare.png",
+      "pose2": "themes/jade/characters/poses/02_sleeve_arc.png",
+      "pose3": "themes/jade/characters/poses/03_finale.png",
+      "pose4": "themes/jade/characters/poses/04_open_low.png",
+      "pose5": "themes/jade/characters/poses/05_extend_front.png",
+      "pose6": "themes/jade/characters/poses/06_overhead_alt.png",
+      "pose7": "themes/jade/characters/poses/07_bow.png"
+    },
+    "cinnabar": {
+      "pose0": "themes/cinnabar/characters/poses/00_idle.png",
+      "pose1": "themes/cinnabar/characters/poses/01_prepare.png",
+      "pose2": "themes/cinnabar/characters/poses/02_sleeve_arc.png",
+      "pose3": "themes/cinnabar/characters/poses/03_finale.png",
+      "pose4": "themes/cinnabar/characters/poses/04_open_low.png",
+      "pose5": "themes/cinnabar/characters/poses/05_extend_front.png",
+      "pose6": "themes/cinnabar/characters/poses/06_overhead_alt.png",
+      "pose7": "themes/cinnabar/characters/poses/07_bow.png"
+    },
+    "indigo": {
+      "pose0": "themes/indigo/characters/poses/00_idle.png",
+      "pose1": "themes/indigo/characters/poses/01_prepare.png",
+      "pose2": "themes/indigo/characters/poses/02_sleeve_arc.png",
+      "pose3": "themes/indigo/characters/poses/03_finale.png",
+      "pose4": "themes/indigo/characters/poses/04_open_low.png",
+      "pose5": "themes/indigo/characters/poses/05_extend_front.png",
+      "pose6": "themes/indigo/characters/poses/06_overhead_alt.png",
+      "pose7": "themes/indigo/characters/poses/07_bow.png"
+    }
+  }
+}

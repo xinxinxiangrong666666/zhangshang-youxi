@@ -1,0 +1,12 @@
+{
+  "id": "indigo",
+  "name": "靛蓝月台",
+  "hue": 0.64,
+  "stage": [
+    0.7,
+    0.8,
+    1.02
+  ],
+  "palette_derivative": true,
+  "notes": "Three coordinated palette collections, not three independently drawn casts or locations."
+}

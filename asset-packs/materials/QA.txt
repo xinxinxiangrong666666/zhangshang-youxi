@@ -1,0 +1,1 @@
+PASS: 12 WAV timelines, 36 charts, no >2 overlapping active notes; local Chromium 320/390/760px; normal demo 5/5; keyboard run, ticket/equality preview and replay; 3 evidence interactions; 4 art routes and side stage selection; splash failure/retry/skip/static.

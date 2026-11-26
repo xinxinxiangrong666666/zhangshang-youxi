@@ -1,0 +1,583 @@
+{
+  "version": "zsyx-material-1",
+  "audio": "audio/master.wav",
+  "durationMs": 60632,
+  "noteEvents": [
+    {
+      "id": "p01-0",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 1429,
+      "endMs": 1429,
+      "phrase": "p01"
+    },
+    {
+      "id": "p01-1",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 1786,
+      "endMs": 1786,
+      "phrase": "p01"
+    },
+    {
+      "id": "p01-2",
+      "lane": 3,
+      "kind": "chord",
+      "atMs": 1786,
+      "endMs": 1786,
+      "phrase": "p01"
+    },
+    {
+      "id": "p01-3",
+      "lane": 2,
+      "kind": "hold",
+      "atMs": 2143,
+      "endMs": 3571,
+      "phrase": "p01"
+    },
+    {
+      "id": "p01-4",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 2857,
+      "endMs": 2857,
+      "phrase": "p01"
+    },
+    {
+      "id": "p01-5",
+      "lane": 3,
+      "kind": "phrase",
+      "atMs": 4286,
+      "endMs": 4286,
+      "phrase": "p01"
+    },
+    {
+      "id": "p02-0",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 7143,
+      "endMs": 7143,
+      "phrase": "p02"
+    },
+    {
+      "id": "p02-1",
+      "lane": 0,
+      "kind": "chord",
+      "atMs": 7500,
+      "endMs": 7500,
+      "phrase": "p02"
+    },
+    {
+      "id": "p02-2",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 7500,
+      "endMs": 7500,
+      "phrase": "p02"
+    },
+    {
+      "id": "p02-3",
+      "lane": 3,
+      "kind": "hold",
+      "atMs": 7857,
+      "endMs": 9285,
+      "phrase": "p02"
+    },
+    {
+      "id": "p02-4",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 8571,
+      "endMs": 8571,
+      "phrase": "p02"
+    },
+    {
+      "id": "p02-5",
+      "lane": 0,
+      "kind": "phrase",
+      "atMs": 10000,
+      "endMs": 10000,
+      "phrase": "p02"
+    },
+    {
+      "id": "p03-0",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 12857,
+      "endMs": 12857,
+      "phrase": "p03"
+    },
+    {
+      "id": "p03-1",
+      "lane": 1,
+      "kind": "chord",
+      "atMs": 13214,
+      "endMs": 13214,
+      "phrase": "p03"
+    },
+    {
+      "id": "p03-2",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 13214,
+      "endMs": 13214,
+      "phrase": "p03"
+    },
+    {
+      "id": "p03-3",
+      "lane": 0,
+      "kind": "hold",
+      "atMs": 13571,
+      "endMs": 14999,
+      "phrase": "p03"
+    },
+    {
+      "id": "p03-4",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 14285,
+      "endMs": 14285,
+      "phrase": "p03"
+    },
+    {
+      "id": "p03-5",
+      "lane": 1,
+      "kind": "phrase",
+      "atMs": 15714,
+      "endMs": 15714,
+      "phrase": "p03"
+    },
+    {
+      "id": "p04-0",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 18571,
+      "endMs": 18571,
+      "phrase": "p04"
+    },
+    {
+      "id": "p04-1",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 18928,
+      "endMs": 18928,
+      "phrase": "p04"
+    },
+    {
+      "id": "p04-2",
+      "lane": 2,
+      "kind": "chord",
+      "atMs": 18928,
+      "endMs": 18928,
+      "phrase": "p04"
+    },
+    {
+      "id": "p04-3",
+      "lane": 1,
+      "kind": "hold",
+      "atMs": 19285,
+      "endMs": 20713,
+      "phrase": "p04"
+    },
+    {
+      "id": "p04-4",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 19999,
+      "endMs": 19999,
+      "phrase": "p04"
+    },
+    {
+      "id": "p04-5",
+      "lane": 2,
+      "kind": "phrase",
+      "atMs": 21428,
+      "endMs": 21428,
+      "phrase": "p04"
+    },
+    {
+      "id": "p05-0",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 24106,
+      "endMs": 24106,
+      "phrase": "p05"
+    },
+    {
+      "id": "p05-1",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 24418,
+      "endMs": 24418,
+      "phrase": "p05"
+    },
+    {
+      "id": "p05-2",
+      "lane": 3,
+      "kind": "chord",
+      "atMs": 24418,
+      "endMs": 24418,
+      "phrase": "p05"
+    },
+    {
+      "id": "p05-3",
+      "lane": 2,
+      "kind": "hold",
+      "atMs": 24731,
+      "endMs": 25981,
+      "phrase": "p05"
+    },
+    {
+      "id": "p05-4",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 25356,
+      "endMs": 25356,
+      "phrase": "p05"
+    },
+    {
+      "id": "p05-5",
+      "lane": 3,
+      "kind": "phrase",
+      "atMs": 26606,
+      "endMs": 26606,
+      "phrase": "p05"
+    },
+    {
+      "id": "p06-0",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 29106,
+      "endMs": 29106,
+      "phrase": "p06"
+    },
+    {
+      "id": "p06-1",
+      "lane": 0,
+      "kind": "chord",
+      "atMs": 29418,
+      "endMs": 29418,
+      "phrase": "p06"
+    },
+    {
+      "id": "p06-2",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 29418,
+      "endMs": 29418,
+      "phrase": "p06"
+    },
+    {
+      "id": "p06-3",
+      "lane": 3,
+      "kind": "hold",
+      "atMs": 29731,
+      "endMs": 30981,
+      "phrase": "p06"
+    },
+    {
+      "id": "p06-4",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 30356,
+      "endMs": 30356,
+      "phrase": "p06"
+    },
+    {
+      "id": "p06-5",
+      "lane": 0,
+      "kind": "phrase",
+      "atMs": 31606,
+      "endMs": 31606,
+      "phrase": "p06"
+    },
+    {
+      "id": "p07-0",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 34106,
+      "endMs": 34106,
+      "phrase": "p07"
+    },
+    {
+      "id": "p07-1",
+      "lane": 1,
+      "kind": "chord",
+      "atMs": 34418,
+      "endMs": 34418,
+      "phrase": "p07"
+    },
+    {
+      "id": "p07-2",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 34418,
+      "endMs": 34418,
+      "phrase": "p07"
+    },
+    {
+      "id": "p07-3",
+      "lane": 0,
+      "kind": "hold",
+      "atMs": 34731,
+      "endMs": 35981,
+      "phrase": "p07"
+    },
+    {
+      "id": "p07-4",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 35356,
+      "endMs": 35356,
+      "phrase": "p07"
+    },
+    {
+      "id": "p07-5",
+      "lane": 1,
+      "kind": "phrase",
+      "atMs": 36606,
+      "endMs": 36606,
+      "phrase": "p07"
+    },
+    {
+      "id": "p08-0",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 39106,
+      "endMs": 39106,
+      "phrase": "p08"
+    },
+    {
+      "id": "p08-1",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 39418,
+      "endMs": 39418,
+      "phrase": "p08"
+    },
+    {
+      "id": "p08-2",
+      "lane": 2,
+      "kind": "chord",
+      "atMs": 39418,
+      "endMs": 39418,
+      "phrase": "p08"
+    },
+    {
+      "id": "p08-3",
+      "lane": 1,
+      "kind": "hold",
+      "atMs": 39731,
+      "endMs": 40981,
+      "phrase": "p08"
+    },
+    {
+      "id": "p08-4",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 40356,
+      "endMs": 40356,
+      "phrase": "p08"
+    },
+    {
+      "id": "p08-5",
+      "lane": 2,
+      "kind": "phrase",
+      "atMs": 41606,
+      "endMs": 41606,
+      "phrase": "p08"
+    },
+    {
+      "id": "p09-0",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 43967,
+      "endMs": 43967,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-1",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 44245,
+      "endMs": 44245,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-2",
+      "lane": 3,
+      "kind": "chord",
+      "atMs": 44245,
+      "endMs": 44245,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-3",
+      "lane": 2,
+      "kind": "hold",
+      "atMs": 44523,
+      "endMs": 45634,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-4",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 45078,
+      "endMs": 45078,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-5",
+      "lane": 3,
+      "kind": "phrase",
+      "atMs": 46189,
+      "endMs": 46189,
+      "phrase": "p09"
+    },
+    {
+      "id": "p10-0",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 48411,
+      "endMs": 48411,
+      "phrase": "p10"
+    },
+    {
+      "id": "p10-1",
+      "lane": 0,
+      "kind": "chord",
+      "atMs": 48689,
+      "endMs": 48689,
+      "phrase": "p10"
+    },
+    {
+      "id": "p10-2",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 48689,
+      "endMs": 48689,
+      "phrase": "p10"
+    },
+    {
+      "id": "p10-3",
+      "lane": 3,
+      "kind": "hold",
+      "atMs": 48967,
+      "endMs": 50078,
+      "phrase": "p10"
+    },
+    {
+      "id": "p10-4",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 49522,
+      "endMs": 49522,
+      "phrase": "p10"
+    },
+    {
+      "id": "p10-5",
+      "lane": 0,
+      "kind": "phrase",
+      "atMs": 50633,
+      "endMs": 50633,
+      "phrase": "p10"
+    },
+    {
+      "id": "p11-0",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 52855,
+      "endMs": 52855,
+      "phrase": "p11"
+    },
+    {
+      "id": "p11-1",
+      "lane": 1,
+      "kind": "chord",
+      "atMs": 53133,
+      "endMs": 53133,
+      "phrase": "p11"
+    },
+    {
+      "id": "p11-2",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 53133,
+      "endMs": 53133,
+      "phrase": "p11"
+    },
+    {
+      "id": "p11-3",
+      "lane": 0,
+      "kind": "hold",
+      "atMs": 53411,
+      "endMs": 54522,
+      "phrase": "p11"
+    },
+    {
+      "id": "p11-4",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 53966,
+      "endMs": 53966,
+      "phrase": "p11"
+    },
+    {
+      "id": "p11-5",
+      "lane": 1,
+      "kind": "phrase",
+      "atMs": 55077,
+      "endMs": 55077,
+      "phrase": "p11"
+    },
+    {
+      "id": "p12-0",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 57299,
+      "endMs": 57299,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-1",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 57577,
+      "endMs": 57577,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-2",
+      "lane": 2,
+      "kind": "chord",
+      "atMs": 57577,
+      "endMs": 57577,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-3",
+      "lane": 1,
+      "kind": "hold",
+      "atMs": 57855,
+      "endMs": 58966,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-4",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 58410,
+      "endMs": 58410,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-5",
+      "lane": 2,
+      "kind": "phrase",
+      "atMs": 59521,
+      "endMs": 59521,
+      "phrase": "p12"
+    }
+  ]
+}

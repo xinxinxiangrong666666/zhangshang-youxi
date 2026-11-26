@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tap",
+    "name": "轻拍命中",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/tap.html"
+  },
+  {
+    "id": "heavy",
+    "name": "重拍冲击",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/heavy.html"
+  },
+  {
+    "id": "hold",
+    "name": "长按流光",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/hold.html"
+  },
+  {
+    "id": "release",
+    "name": "收袖落点",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/release.html"
+  },
+  {
+    "id": "cheng",
+    "name": "成势印章",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/cheng.html"
+  },
+  {
+    "id": "combo",
+    "name": "连击提示",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/combo.html"
+  },
+  {
+    "id": "focus",
+    "name": "定场展开",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/focus.html"
+  },
+  {
+    "id": "rescue",
+    "name": "救场回暖",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/rescue.html"
+  },
+  {
+    "id": "phrase",
+    "name": "乐句完成",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/phrase.html"
+  },
+  {
+    "id": "curtain",
+    "name": "开幕过渡",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/curtain.html"
+  },
+  {
+    "id": "softmiss",
+    "name": "轻失误",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/softmiss.html"
+  },
+  {
+    "id": "applause",
+    "name": "谢幕喝彩",
+    "type": "DOM/CSS one-shot effect",
+    "demo": "demos/applause.html"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "zhangshang-youxi-last-playbill",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "verify": "node verify.mjs",
+    "test": "node tests/core.mjs",
+    "pack": "node pack.mjs",
+    "test:server": "node tests/server-test.mjs"
+  }
+}

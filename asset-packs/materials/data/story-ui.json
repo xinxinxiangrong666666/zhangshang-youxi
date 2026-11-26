@@ -1,0 +1,81 @@
+{
+  "chapterCards": [
+    {
+      "id": "setup",
+      "title": "灯下试袖",
+      "image": "visual/dressing.webp",
+      "states": [
+        "未读",
+        "已读"
+      ],
+      "summary": "阿棠临时登台，师姐留了接锣的位置。"
+    },
+    {
+      "id": "evidence",
+      "title": "戏单背后",
+      "image": "visual/desk.webp",
+      "states": [
+        "未读",
+        "证据已发现"
+      ],
+      "summary": "水袖、锣签与戏单说明了各人的选择。"
+    },
+    {
+      "id": "finale",
+      "title": "最后一折",
+      "image": "visual/wings.webp",
+      "states": [
+        "锁定",
+        "已解锁",
+        "已读"
+      ],
+      "summary": "决定哪里有人接、哪里留白、谁去谢幕。"
+    }
+  ],
+  "lockedCopy": {
+    "truth": "找出戏单背面与另一条线索",
+    "duet": "获得师姐信任"
+  },
+  "reactivePortraits": {
+    "atang": [
+      "neutral",
+      "surprise",
+      "resolve",
+      "relief"
+    ],
+    "sister": {
+      "image": "actors/sister.webp",
+      "cues": [
+        "停顿",
+        "解释修袖",
+        "回应搭戏",
+        "准备接锣"
+      ]
+    },
+    "master": {
+      "image": "actors/master.webp",
+      "cues": [
+        "催场",
+        "停顿",
+        "同意改演",
+        "侧幕致意"
+      ]
+    }
+  },
+  "illustrationNote": "NPC cue tags share each NPC base portrait; not separately drawn expression variants.",
+  "interfaceCopy": {
+    "loading": "资源准备中",
+    "offline": "网络不可用，可返回或重试",
+    "saveIncompatible": "旧存档不兼容，未覆盖原存档",
+    "replayInvalid": "规则已更新，无法播放本次回放",
+    "empty": "还没有演出记录",
+    "resume": [
+      "3",
+      "2",
+      "1",
+      "接戏"
+    ],
+    "landscape": "请转回竖屏",
+    "mute": "声音已关闭"
+  }
+}

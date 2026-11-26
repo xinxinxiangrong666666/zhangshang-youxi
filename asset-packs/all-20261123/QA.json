@@ -1,0 +1,219 @@
+{
+  "checks": 510,
+  "image_exports": 177,
+  "logical_image_ids": 93,
+  "audio_assets": 30,
+  "scope": "file integrity, dimensions, transparency edges, audio numerical checks, MIDI headers, MusicXML durations; not cultural approval or listening review",
+  "audio_statistics": [
+    {
+      "path": "audio/music/moon_preparation_acoustic.wav",
+      "duration": 26.7143,
+      "peak": 0.32652,
+      "rms": 0.1012,
+      "dc": 0.0001165
+    },
+    {
+      "path": "audio/music/moon_preparation_rhythm.wav",
+      "duration": 26.7143,
+      "peak": 0.47572,
+      "rms": 0.10737,
+      "dc": 0.0003656
+    },
+    {
+      "path": "audio/music/plum_dialogue_acoustic.wav",
+      "duration": 22.6,
+      "peak": 0.32163,
+      "rms": 0.10014,
+      "dc": 0.0001322
+    },
+    {
+      "path": "audio/music/plum_dialogue_rhythm.wav",
+      "duration": 22.6,
+      "peak": 0.46077,
+      "rms": 0.10743,
+      "dc": 0.0004245
+    },
+    {
+      "path": "audio/music/finale_blossom_acoustic.wav",
+      "duration": 19.6207,
+      "peak": 0.33094,
+      "rms": 0.0991,
+      "dc": 0.000157
+    },
+    {
+      "path": "audio/music/finale_blossom_rhythm.wav",
+      "duration": 19.6207,
+      "peak": 0.48592,
+      "rms": 0.10756,
+      "dc": 0.0004948
+    },
+    {
+      "path": "audio/sfx/tap_soft.wav",
+      "duration": 0.09,
+      "peak": 0.20148,
+      "rms": 0.04566,
+      "dc": -0.0001392
+    },
+    {
+      "path": "audio/sfx/tap_bright.wav",
+      "duration": 0.1,
+      "peak": 0.23511,
+      "rms": 0.04314,
+      "dc": -5.82e-05
+    },
+    {
+      "path": "audio/sfx/heavy_beat.wav",
+      "duration": 0.25,
+      "peak": 0.50899,
+      "rms": 0.11819,
+      "dc": -6.01e-05
+    },
+    {
+      "path": "audio/sfx/hold_start.wav",
+      "duration": 0.28,
+      "peak": 0.24931,
+      "rms": 0.11706,
+      "dc": 2e-07
+    },
+    {
+      "path": "audio/sfx/hold_release.wav",
+      "duration": 0.48,
+      "peak": 0.24931,
+      "rms": 0.11706,
+      "dc": 0.0
+    },
+    {
+      "path": "audio/sfx/phrase_complete.wav",
+      "duration": 0.85,
+      "peak": 0.52504,
+      "rms": 0.08906,
+      "dc": -1.74e-05
+    },
+    {
+      "path": "audio/sfx/focus_ready.wav",
+      "duration": 0.6,
+      "peak": 0.32191,
+      "rms": 0.04885,
+      "dc": 9e-07
+    },
+    {
+      "path": "audio/sfx/focus_activate.wav",
+      "duration": 1.0,
+      "peak": 0.52504,
+      "rms": 0.08232,
+      "dc": -1.49e-05
+    },
+    {
+      "path": "audio/sfx/rescue.wav",
+      "duration": 0.65,
+      "peak": 0.24931,
+      "rms": 0.11706,
+      "dc": 0.0
+    },
+    {
+      "path": "audio/sfx/miss_soft.wav",
+      "duration": 0.14,
+      "peak": 0.10855,
+      "rms": 0.02821,
+      "dc": 6.77e-05
+    },
+    {
+      "path": "audio/sfx/card_hover.wav",
+      "duration": 0.055,
+      "peak": 0.20603,
+      "rms": 0.05794,
+      "dc": -0.0001886
+    },
+    {
+      "path": "audio/sfx/card_select.wav",
+      "duration": 0.35,
+      "peak": 0.32191,
+      "rms": 0.0637,
+      "dc": 1.5e-06
+    },
+    {
+      "path": "audio/sfx/clue_found.wav",
+      "duration": 0.7,
+      "peak": 0.24928,
+      "rms": 0.11706,
+      "dc": -1e-07
+    },
+    {
+      "path": "audio/sfx/menu_confirm.wav",
+      "duration": 0.15,
+      "peak": 0.20313,
+      "rms": 0.03479,
+      "dc": 0.0001274
+    },
+    {
+      "path": "audio/sfx/menu_back.wav",
+      "duration": 0.1,
+      "peak": 0.10855,
+      "rms": 0.03335,
+      "dc": 0.0001003
+    },
+    {
+      "path": "audio/sfx/curtain_open.wav",
+      "duration": 0.9,
+      "peak": 0.30537,
+      "rms": 0.04702,
+      "dc": -0.0009976
+    },
+    {
+      "path": "audio/sfx/seal_stamp.wav",
+      "duration": 0.18,
+      "peak": 0.50899,
+      "rms": 0.13914,
+      "dc": -0.0001816
+    },
+    {
+      "path": "audio/sfx/count_in.wav",
+      "duration": 0.12,
+      "peak": 0.24079,
+      "rms": 0.04888,
+      "dc": -4.83e-05
+    },
+    {
+      "path": "audio/stingers/opening.wav",
+      "duration": 2.5,
+      "peak": 0.16645,
+      "rms": 0.02794,
+      "dc": 4.84e-05
+    },
+    {
+      "path": "audio/stingers/discovery.wav",
+      "duration": 2.5,
+      "peak": 0.1691,
+      "rms": 0.02786,
+      "dc": 3.23e-05
+    },
+    {
+      "path": "audio/stingers/doubt.wav",
+      "duration": 2.5,
+      "peak": 0.15976,
+      "rms": 0.02782,
+      "dc": 7.68e-05
+    },
+    {
+      "path": "audio/stingers/reconciliation.wav",
+      "duration": 2.5,
+      "peak": 0.16816,
+      "rms": 0.03235,
+      "dc": 8.17e-05
+    },
+    {
+      "path": "audio/stingers/solo_finale.wav",
+      "duration": 2.5,
+      "peak": 0.16849,
+      "rms": 0.02784,
+      "dc": 2.58e-05
+    },
+    {
+      "path": "audio/stingers/shared_bow.wav",
+      "duration": 2.5,
+      "peak": 0.16932,
+      "rms": 0.0323,
+      "dc": 5.37e-05
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+[
+  {
+    "id": "head",
+    "category": "actors",
+    "png": "actors/head.png",
+    "webp": "actors/head.webp",
+    "nativeContentPx": [
+      323,
+      488
+    ],
+    "source": "source/actors.png",
+    "sourceCell": [
+      0,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "阿棠头面"
+  },
+  {
+    "id": "torso",
+    "category": "actors",
+    "png": "actors/torso.png",
+    "webp": "actors/torso.webp",
+    "nativeContentPx": [
+      294,
+      377
+    ],
+    "source": "source/actors.png",
+    "sourceCell": [
+      1,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "上衣"
+  },
+  {
+    "id": "skirt_shoes",
+    "category": "actors",
+    "png": "actors/skirt_shoes.png",
+    "webp": "actors/skirt_shoes.webp",
+    "nativeContentPx": [
+      371,
+      488
+    ],
+    "source": "source/actors.png",
+    "sourceCell": [
+      2,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "裙摆与鞋"
+  },
+  {
+    "id": "arm",
+    "category": "actors",
+    "png": "actors/arm.png",
+    "webp": "actors/arm.webp",
+    "nativeContentPx": [
+      305,
+      384
+    ],
+    "source": "source/actors.png",
+    "sourceCell": [
+      0,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "手臂与手"
+  },
+  {
+    "id": "sleeve_drop",
+    "category": "actors",
+    "png": "actors/sleeve_drop.png",
+    "webp": "actors/sleeve_drop.webp",
+    "nativeContentPx": [
+      211,
+      455
+    ],
+    "source": "source/actors.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "垂袖"
+  },
+  {
+    "id": "sleeve_arc",
+    "category": "actors",
+    "png": "actors/sleeve_arc.png",
+    "webp": "actors/sleeve_arc.webp",
+    "nativeContentPx": [
+      390,
+      373
+    ],
+    "source": "source/actors.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "弧形水袖"
+  },
+  {
+    "id": "cuff_loose",
+    "category": "props",
+    "png": "props/cuff_loose.png",
+    "webp": "props/cuff_loose.webp",
+    "nativeContentPx": [
+      428,
+      452
+    ],
+    "source": "source/props.png",
+    "sourceCell": [
+      0,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "脱线袖口"
+  },
+  {
+    "id": "cuff_mended",
+    "category": "props",
+    "png": "props/cuff_mended.png",
+    "webp": "props/cuff_mended.webp",
+    "nativeContentPx": [
+      427,
+      433
+    ],
+    "source": "source/props.png",
+    "sourceCell": [
+      1,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "修好袖口"
+  },
+  {
+    "id": "cue_tag",
+    "category": "props",
+    "png": "props/cue_tag.png",
+    "webp": "props/cue_tag.webp",
+    "nativeContentPx": [
+      264,
+      476
+    ],
+    "source": "source/props.png",
+    "sourceCell": [
+      2,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "锣签与字条"
+  },
+  {
+    "id": "playbill_front",
+    "category": "props",
+    "png": "props/playbill_front.png",
+    "webp": "props/playbill_front.webp",
+    "nativeContentPx": [
+      326,
+      440
+    ],
+    "source": "source/props.png",
+    "sourceCell": [
+      0,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "戏单正面"
+  },
+  {
+    "id": "playbill_turn",
+    "category": "props",
+    "png": "props/playbill_turn.png",
+    "webp": "props/playbill_turn.webp",
+    "nativeContentPx": [
+      325,
+      444
+    ],
+    "source": "source/props.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "戏单翻动"
+  },
+  {
+    "id": "mallet",
+    "category": "props",
+    "png": "props/mallet.png",
+    "webp": "props/mallet.webp",
+    "nativeContentPx": [
+      443,
+      429
+    ],
+    "source": "source/props.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "独立锣槌"
+  },
+  {
+    "id": "sister_mending",
+    "category": "npc",
+    "png": "npc/sister_mending.png",
+    "webp": "npc/sister_mending.webp",
+    "nativeContentPx": [
+      428,
+      491
+    ],
+    "source": "source/npc.png",
+    "sourceCell": [
+      0,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "师姐解释修袖"
+  },
+  {
+    "id": "sister_cue",
+    "category": "npc",
+    "png": "npc/sister_cue.png",
+    "webp": "npc/sister_cue.webp",
+    "nativeContentPx": [
+      490,
+      489
+    ],
+    "source": "source/npc.png",
+    "sourceCell": [
+      1,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "师姐抬手接句"
+  },
+  {
+    "id": "sister_gong",
+    "category": "npc",
+    "png": "npc/sister_gong.png",
+    "webp": "npc/sister_gong.webp",
+    "nativeContentPx": [
+      434,
+      490
+    ],
+    "source": "source/npc.png",
+    "sourceCell": [
+      2,
+      0
+    ],
+    "generatedThisRound": true,
+    "label": "师姐执槌预备"
+  },
+  {
+    "id": "master_call",
+    "category": "npc",
+    "png": "npc/master_call.png",
+    "webp": "npc/master_call.webp",
+    "nativeContentPx": [
+      480,
+      480
+    ],
+    "source": "source/npc.png",
+    "sourceCell": [
+      0,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "班主催场"
+  },
+  {
+    "id": "master_read",
+    "category": "npc",
+    "png": "npc/master_read.png",
+    "webp": "npc/master_read.webp",
+    "nativeContentPx": [
+      505,
+      485
+    ],
+    "source": "source/npc.png",
+    "sourceCell": [
+      1,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "班主看戏单"
+  },
+  {
+    "id": "master_salute",
+    "category": "npc",
+    "png": "npc/master_salute.png",
+    "webp": "npc/master_salute.webp",
+    "nativeContentPx": [
+      454,
+      480
+    ],
+    "source": "source/npc.png",
+    "sourceCell": [
+      2,
+      1
+    ],
+    "generatedThisRound": true,
+    "label": "班主致意"
+  },
+  {
+    "id": "stage",
+    "category": "scene",
+    "webp": "scene/stage.webp",
+    "nativeContentPx": [
+      1536,
+      1024
+    ],
+    "source": "create_a_single_game_ready_f2014a1471.png",
+    "generatedThisRound": false,
+    "label": "主舞台"
+  },
+  {
+    "id": "wings",
+    "category": "scene",
+    "webp": "scene/wings.webp",
+    "nativeContentPx": [
+      1024,
+      1536
+    ],
+    "source": "create_a_single_premium_game_a88a79b17b.png",
+    "generatedThisRound": false,
+    "label": "侧幕锣位"
+  },
+  {
+    "id": "desk",
+    "category": "scene",
+    "webp": "scene/desk.webp",
+    "nativeContentPx": [
+      1024,
+      1536
+    ],
+    "source": "create_a_single_premium_chinese_eec0cf8772.png",
+    "generatedThisRound": false,
+    "label": "戏单桌"
+  },
+  {
+    "id": "solo",
+    "category": "scene",
+    "webp": "scene/solo.webp",
+    "nativeContentPx": [
+      1024,
+      1536
+    ],
+    "source": "create_a_premium_cinematic_gongbi_243aa0ed37.png",
+    "generatedThisRound": false,
+    "label": "独挑结尾"
+  },
+  {
+    "id": "duet",
+    "category": "scene",
+    "webp": "scene/duet.webp",
+    "nativeContentPx": [
+      1024,
+      1536
+    ],
+    "source": "create_a_single_premium_cinematic_2484a2979a.png",
+    "generatedThisRound": false,
+    "label": "并肩结尾"
+  },
+  {
+    "id": "truth",
+    "category": "scene",
+    "webp": "scene/truth.webp",
+    "nativeContentPx": [
+      1024,
+      1536
+    ],
+    "source": "create_a_single_finished_portrait_271de0ef1f.png",
+    "generatedThisRound": false,
+    "label": "公开结尾"
+  },
+  {
+    "id": "side",
+    "category": "scene",
+    "webp": "scene/side.webp",
+    "nativeContentPx": [
+      1024,
+      1536
+    ],
+    "source": "create_a_single_portrait_format_9f0a1dce9d.png",
+    "generatedThisRound": false,
+    "label": "侧幕结尾"
+  },
+  {
+    "id": "dressing",
+    "webp": "scene/dressing.webp",
+    "nativeContentPx": [
+      768,
+      1024
+    ],
+    "generatedThisRound": false,
+    "source": "composite from stage and props",
+    "category": "scene",
+    "label": "梳妆间合成预览"
+  }
+]

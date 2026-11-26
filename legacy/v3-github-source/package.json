@@ -1,0 +1,1 @@
+{"name":"zhangshang-youxi","version":"3.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs","start":"node server.mjs","test":"node tests/core.mjs"},"engines":{"node":">=18"}}

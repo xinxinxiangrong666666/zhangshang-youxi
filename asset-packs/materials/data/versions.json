@@ -1,0 +1,13 @@
+{
+  "package": "1.0.0",
+  "music": "original-synthesis-1",
+  "charts": "zsyx-material-1",
+  "motion": "art-deform-prototype-1",
+  "timingUnit": "milliseconds",
+  "laneIndexBase": 0,
+  "nominalMaxInputs": 2,
+  "vocal": null,
+  "cultureReviewed": false,
+  "originalV4IntegrationTested": false,
+  "commercialUseReviewed": false
+}

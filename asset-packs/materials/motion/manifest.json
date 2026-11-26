@@ -1,0 +1,834 @@
+{
+  "idle": {
+    "texture": "idle.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 12,
+    "frameMs": 65,
+    "loop": true,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "enter": {
+    "texture": "enter.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 12,
+    "frameMs": 42,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "left_tap": {
+    "texture": "left_tap.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 9,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "right_tap": {
+    "texture": "right_tap.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 9,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "step": {
+    "texture": "step.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 10,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "heavy": {
+    "texture": "heavy.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 10,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "prepare": {
+    "texture": "prepare.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 10,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "open": {
+    "texture": "open.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 12,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "hold": {
+    "texture": "hold.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 16,
+    "frameMs": 50,
+    "loop": true,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "pre_release": {
+    "texture": "pre_release.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 10,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "release": {
+    "texture": "release.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 12,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "early": {
+    "texture": "early.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 9,
+    "frameMs": 38,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "recover": {
+    "texture": "recover.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 11,
+    "frameMs": 45,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "turn": {
+    "texture": "turn.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 12,
+    "frameMs": 41,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "finale": {
+    "texture": "finale.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 14,
+    "frameMs": 53,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  },
+  "bow": {
+    "texture": "bow.png",
+    "columns": 4,
+    "frameSize": [
+      224,
+      224
+    ],
+    "frames": 14,
+    "frameMs": 55,
+    "loop": false,
+    "interrupt": [
+      "release",
+      "early",
+      "recover",
+      "finale"
+    ],
+    "anchors": {
+      "feet": [
+        0.5,
+        0.963
+      ],
+      "leftShoulder": [
+        0.43,
+        0.34
+      ],
+      "rightShoulder": [
+        0.57,
+        0.34
+      ],
+      "leftElbow": [
+        0.32,
+        0.41
+      ],
+      "rightElbow": [
+        0.68,
+        0.41
+      ],
+      "leftCuff": [
+        0.25,
+        0.49
+      ],
+      "rightCuff": [
+        0.75,
+        0.49
+      ],
+      "effect": [
+        0.5,
+        0.5
+      ]
+    },
+    "anchorNote": "Approximate normalized authoring guides, not tracked rig joints"
+  }
+}

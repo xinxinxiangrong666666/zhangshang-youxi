@@ -1,0 +1,28 @@
+layout 320x568 True
+layout 375x667 True
+layout 390x844 True
+layout 430x932 True
+layout 768x1024 True
+layout 1280x720 True
+36 full chart engine runs True
+hold early miss
+hold exact perfect
+hold never miss
+hold cancel miss
+touch duplicate protection True
+two finger chord True
+animation states True
+manual focus skill True
+story UI truth {'ending': 'truth', 'nodes': 111, 'build': 1750}
+scorecard PNG download True
+ticket roundtrip True
+replay exact score/build including focus True
+story UI partner {'ending': 'partner', 'nodes': 115, 'build': 7000}
+story UI solo {'ending': 'solo', 'nodes': 123, 'build': 3600}
+story UI yield {'ending': 'side', 'nodes': 111, 'build': 2500}
+audio clock pause/resume True
+settings persistence True
+corrupt storage recovery True
+storage denied startup True
+QA hooks absent in normal entry True
+runtime errors []

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "skip during memory demo",
+    "pass": true
+  },
+  {
+    "name": "paused hold regrab",
+    "pass": true
+  },
+  {
+    "name": "4x CPU throttle observation",
+    "medianFrameMs": 33.3,
+    "p95FrameMs": 50.1
+  },
+  {
+    "name": "visibility-change auto pause",
+    "pass": true
+  },
+  {
+    "name": "small-phone secondary screens no overflow",
+    "pass": true
+  },
+  {
+    "name": "runtime errors",
+    "errors": []
+  }
+]

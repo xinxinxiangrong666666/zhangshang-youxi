@@ -214,17 +214,44 @@ python -B tests/probe_focus.py dist/index.html      # 定场按钮几何与亮�
 │   ├── assets/              6 曲 + 44 图 + 12 音效（原始素材，构建输入）
 │   ├── dist/index.html      单文件离线版（20.79 MB）
 │   ├── web/                 分文件在线版（GitHub Pages 部署源）
-│   ├── scripts/             build / build-web / verify / pack / verify-archive + 谱面生成
+│   ├── scripts/             build / build-web / verify / pack / verify-archive / deploy-pages + 谱面生成
 │   ├── tests/               112 项 node --test + 4 套 Playwright 真实浏览器回归
-│   ├── docs/                BGM 分析与混音审计
+│   ├── docs/                BGM 分析、混音审计、web 部署说明
 │   └── PRODUCT.md · FINAL-QA-REPORT.md
-├── screenshots/             本 README 所用实机截图（390×844）
+├── screenshots/             本 README 所用实机截图（390×844）+ 四张结局原画
 ├── submission/             参赛材料：作品说明、演示视频、路演 PPT、封面与实拍图
 ├── research/               戏曲音乐游戏与非遗融合深度调研、方案配图
 ├── docs/                   平台核查清单、机制设计、非遗方向评估、开发排期、赛题对齐
-├── bgm-masters/            BGM 母带（原始文件，非游戏内裁剪版）
+├── legacy/                 v3 / v4 / 4.0 构建 / TS+Vite 原型（历史存档，含各自 README）
+├── asset-packs/            五个美术动效素材包存档（含各自的 README 与能力边界说明）
+├── bgm-masters/            BGM 母带（游戏内用的是 96 秒裁剪版）
 └── README.md
 ```
+
+---
+
+## 📦 仓库资产完整度
+
+原始工作区 `1812 MB / 540 文件`。入库的是**全部不可再生资产**（源码、素材母带、素材包、文档、参赛材料、截图），排除的仅是**可再生的构建产物与重复副本**，逐项如下：
+
+| 已入库 | 体积 | 说明 |
+|---|---:|---|
+| `game-v5/`（含 `dist` + `web` 两套产物） | 52.9 MB | 正式工程全量 |
+| `asset-packs/` 五个素材包 | 242.1 MB | 只剔除包内 `dist/`，素材本体全在 |
+| `legacy/` 四代历史工程 | 74.7 MB | 只剔除 `release/`（与 `dist/` 重复） |
+| `submission/` 参赛材料 | 34.7 MB | 只剔除 PPT 生成器的逐页渲染中间图 |
+| `bgm-masters/` 5 首母带 | 25.9 MB | 见下方 Release 说明 |
+| `docs/` + `research/` | 44.5 MB | 含全部方案图与研究配图 |
+| `screenshots/` | 2.8 MB | README 用图 + 四张结局原画 |
+
+**未入库的四类（约 1060 MB）**：
+
+1. `game-v5/release/`（437 MB）—— 27 个历史 zip，其中 5 个未标记的作废包；当前正确包已由 `npm run pack` 随时重建。
+2. `game-v5/.tmp-cmp/`（188 MB）—— 调试截图与中间 wav，纯过程产物。
+3. 根目录 12 个重复 zip（约 400 MB）—— 与 `legacy/`、`asset-packs/`、`submission/` 内已入库的目录内容一致。
+4. 两首 **>100 MiB 单文件硬限**的母带（`02_半壶纱-DJ版.mp3` 100.0 MiB、`04_游京.mp3` 102.6 MiB）—— 见下方 Release。
+
+> 超出 GitHub 单文件 100 MiB 硬限的两首母带已上传到 Release [`v1.0.0-masters`](https://github.com/xinxinxiangrong666666/zhangshang-youxi/releases/tag/v1.0.0-masters)（`02-banhusha-DJ.mp3` / `04-youjing-full.mp3`），避免资产丢失。`02_半壶纱` 在 5.0 曲目修订时已从游戏移除，`04_游京` 游戏内用的是 96 秒裁剪版。
 
 ---
 

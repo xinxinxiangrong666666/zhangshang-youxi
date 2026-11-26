@@ -1,0 +1,1157 @@
+[
+  {
+    "file": "QA.txt",
+    "size": 262,
+    "sha256": "63b3b5aa22dc05a67e63882d3e7a65d2d29bfff928a444b61cbe60ab00f1ca6b"
+  },
+  {
+    "file": "README.md",
+    "size": 104,
+    "sha256": "865e621f12a95c6509e73f71e1e1ecf2f1955e81ce1d5352f9ef1aa3a6b89cdf"
+  },
+  {
+    "file": "START-HERE.txt",
+    "size": 3409,
+    "sha256": "850ea09aa9b3ad7b8d5b2eb488e2cb30ab20e76901bc93465ab5f083262728ea"
+  },
+  {
+    "file": "actors/finish.png",
+    "size": 219593,
+    "sha256": "2a78473e72db6369e5ad9bc1a46e63f5215615d1f28b317ea2a3de71bfac8924"
+  },
+  {
+    "file": "actors/finish.webp",
+    "size": 63386,
+    "sha256": "74b0ad966b61ffc40097dcd5381497c496157a16ebcd4a03a1da08e0de0014c3"
+  },
+  {
+    "file": "actors/gather.png",
+    "size": 156522,
+    "sha256": "b26210fbf16069c4b42383940fe1b9c0d665c14f57679ab6416940796c5f00b4"
+  },
+  {
+    "file": "actors/gather.webp",
+    "size": 45406,
+    "sha256": "6bc2f1cde7a1df0abf675c5da79972c4078325335712e678d77003ba45447d47"
+  },
+  {
+    "file": "actors/high.png",
+    "size": 231689,
+    "sha256": "d5f2ade00413309744f0a70fe4689b7a2471ec5656f21f49f8555b3694b7e5ce"
+  },
+  {
+    "file": "actors/high.webp",
+    "size": 67336,
+    "sha256": "2008ff03494046eeecbe8d3511d969c569353402d46ac123ca14f838cc8cae10"
+  },
+  {
+    "file": "actors/master.png",
+    "size": 584570,
+    "sha256": "5d9d64da5974558ba129b7c337472648cfe54f6e6fd8482e29abeb8b035e0015"
+  },
+  {
+    "file": "actors/master.webp",
+    "size": 127722,
+    "sha256": "9d4fd4a805629a036137d2544f764d4c47f44ee152d506b2844be339e9103a2f"
+  },
+  {
+    "file": "actors/neutral.png",
+    "size": 372303,
+    "sha256": "6b55c68eedc5ceb4763a751ae0aefdf84b8682bac69d9594db7996039777bebf"
+  },
+  {
+    "file": "actors/neutral.webp",
+    "size": 106770,
+    "sha256": "c6faf2698fc64e4c46218f6ac79349d67ee86a22304462c72c863c38cb5e01ac"
+  },
+  {
+    "file": "actors/relief.png",
+    "size": 369278,
+    "sha256": "f7032b99769e1c7bdf9a0903abb85d51ddf6c99fc3aa72c7504b194f177a0ada"
+  },
+  {
+    "file": "actors/relief.webp",
+    "size": 106902,
+    "sha256": "b154c0cee3a21551e8fd4386de2107a8aa5d2f6df09e60c02be653f5cf53c265"
+  },
+  {
+    "file": "actors/resolve.png",
+    "size": 368778,
+    "sha256": "eb03b675f47fda7ff9cff8f76f125ef84847aa5909a7f84cadfffaad70557c07"
+  },
+  {
+    "file": "actors/resolve.webp",
+    "size": 106452,
+    "sha256": "0867d13d845facee1c298a8ec343c414941761b27a63a19b901f7b5efab90472"
+  },
+  {
+    "file": "actors/sister.png",
+    "size": 685813,
+    "sha256": "0d5ce66983be3d1bc3f52bc14bb355a2ebe0b33ededf491370231b82860d8a9a"
+  },
+  {
+    "file": "actors/sister.webp",
+    "size": 180198,
+    "sha256": "087759eab21a330f33ba2b231ff73c5497ee211e48def8fea7dc5da390ee637e"
+  },
+  {
+    "file": "actors/spread.png",
+    "size": 239402,
+    "sha256": "d6ce6040e2b87f33668b29a6c86f9f0fcc8cea8a615e5b26f1b59af8582a511b"
+  },
+  {
+    "file": "actors/spread.webp",
+    "size": 71974,
+    "sha256": "dcf79d455b02376ee9b4af9677764d98d1ec0e2c87fc05fb5c04263c92b6ae02"
+  },
+  {
+    "file": "actors/surprise.png",
+    "size": 367110,
+    "sha256": "b23a0434e4f891f8cbbaa071f70ee0c46e4a8bc1af10b154f12bf05db64f6c4a"
+  },
+  {
+    "file": "actors/surprise.webp",
+    "size": 106396,
+    "sha256": "ac0400a6a4c81f377421086871a9dee51c4c931d905f8383d8ca8d617cc1b456"
+  },
+  {
+    "file": "actors/sweep.png",
+    "size": 206378,
+    "sha256": "438c3a1a9e72a1ea9b1db90944f5aac2677432ae1e58b738db7576d2f4fa4c54"
+  },
+  {
+    "file": "actors/sweep.webp",
+    "size": 61514,
+    "sha256": "9ac1fbfee3936a2bda1a090b53bfdd0d5e209705b485d9ed2959df8b37a390f3"
+  },
+  {
+    "file": "actors/turn.png",
+    "size": 191803,
+    "sha256": "c125f95b951f35c6d07970284e5d626fc70d770cb58e33917045caee8fed3510"
+  },
+  {
+    "file": "actors/turn.webp",
+    "size": 57544,
+    "sha256": "3882ea0c2734361146326f88a1e95d177e2ccbac684b982282dc2bba248c9099"
+  },
+  {
+    "file": "audio/chord.wav",
+    "size": 14156,
+    "sha256": "4d7fc257eff701485ab0f843a827719d4944ed205420d2b1daf1232d3bb33000"
+  },
+  {
+    "file": "audio/cue.wav",
+    "size": 4454,
+    "sha256": "99cba7d7b800850a1e58702e5143c2bd32139bb2bbef7a8e21bfed24a4898c35"
+  },
+  {
+    "file": "audio/gong.wav",
+    "size": 37088,
+    "sha256": "6993ad662d7a262767f97f7ea38b357ecdc131e53424424ca876a85824b0b81c"
+  },
+  {
+    "file": "audio/heavy.wav",
+    "size": 12832,
+    "sha256": "577c45d4fc6178013ded14bf100cb187ac4d1e49068fa00f248f542aee70b9f2"
+  },
+  {
+    "file": "audio/hold.wav",
+    "size": 9746,
+    "sha256": "aa2a127c228dbd3afb798d3ea3c1855411b758fb86abea12782be3cefba84994"
+  },
+  {
+    "file": "audio/master.mp3",
+    "size": 850329,
+    "sha256": "851eedc6c7ac4a7c4c1c6b932fa654d18eea6dac812e39f03848ed2f90c683aa"
+  },
+  {
+    "file": "audio/master.wav",
+    "size": 2673916,
+    "sha256": "9ed508c20519d4e412123923f3aa99c04213336d95539aa061d8ec2505a0d901"
+  },
+  {
+    "file": "audio/miss.wav",
+    "size": 6218,
+    "sha256": "3e385bb667f6838cfdccd6266c8bd143503f2d62dd577670a8c3839e98dae30f"
+  },
+  {
+    "file": "audio/opening.wav",
+    "size": 59578,
+    "sha256": "0e7c3496bfa55991bbf78685e7da6ea124146db651049ddd4b24f24e5db32011"
+  },
+  {
+    "file": "audio/phrase.wav",
+    "size": 33560,
+    "sha256": "83ace9904c7fb2bc931154f33f752fabc259eea33565389f37581199a290de01"
+  },
+  {
+    "file": "audio/practice/p01.wav",
+    "size": 252032,
+    "sha256": "c7b773608022f7414abdb539e577c0723a130218d19485233c6af763971eedb3"
+  },
+  {
+    "file": "audio/practice/p02.wav",
+    "size": 252032,
+    "sha256": "788eb79af926d8e25e89b4ac1cc3522a0c1aea7481b6c8a3834ecd12b8bd03c8"
+  },
+  {
+    "file": "audio/practice/p03.wav",
+    "size": 252032,
+    "sha256": "7d1ef108a7ef87e60cc8166c2d4ddd45e39a24703bb5a7d12cbacc4c9dfe472b"
+  },
+  {
+    "file": "audio/practice/p04.wav",
+    "size": 252032,
+    "sha256": "c3bf705cd43909ae0bb1ffc09b7955e3509032c93efe7cd949632ba8fa400ae3"
+  },
+  {
+    "file": "audio/practice/p05.wav",
+    "size": 220544,
+    "sha256": "05475aea2077b27d48fa5427d0aa8c61741b9bfb571c5e769607e33da3336da6"
+  },
+  {
+    "file": "audio/practice/p06.wav",
+    "size": 220544,
+    "sha256": "f01b0c6de11bca4c025cac2393f2442d9d0ce94c676e577494cf41049aa83c68"
+  },
+  {
+    "file": "audio/practice/p07.wav",
+    "size": 220544,
+    "sha256": "bffea7eb14f4e826d993521ed4404f0ee36c18eade8c89e0026258670948ad89"
+  },
+  {
+    "file": "audio/practice/p08.wav",
+    "size": 220544,
+    "sha256": "8ce717df828303d96e9b697e754b2bc85a37d93f24f6dc1165bbd6c520989da4"
+  },
+  {
+    "file": "audio/practice/p09.wav",
+    "size": 196024,
+    "sha256": "9835d9f017f4231887735536bfad883ac0042e310a3b1f280acdf029902f2eb9"
+  },
+  {
+    "file": "audio/practice/p10.wav",
+    "size": 196024,
+    "sha256": "ce917463b1f14429a04bf7ba6495c41b436a08232ef525f7d178f922652870ee"
+  },
+  {
+    "file": "audio/practice/p11.wav",
+    "size": 196024,
+    "sha256": "d645604b5d63f73e74623de68e5d9fc736e3d2563027fe993bedf4ba0df4106a"
+  },
+  {
+    "file": "audio/practice/p12.wav",
+    "size": 196024,
+    "sha256": "eb1017aca80b1e8de62246378c564d4cdb70f87e0a27253aaf90b444e098f763"
+  },
+  {
+    "file": "audio/release.wav",
+    "size": 16360,
+    "sha256": "8cb1c842478eedfe1e1b2d56c4b2e177088d54cde3f446bc51c580f88119d750"
+  },
+  {
+    "file": "audio/rescue.wav",
+    "size": 18566,
+    "sha256": "f40c0d015fec2a8da56ab917141b8a2e7aa4d7a2c4781ee9ca03682eaf9f2878"
+  },
+  {
+    "file": "audio/rhythm.mp3",
+    "size": 850329,
+    "sha256": "eaec77e192a3004a3a6d1d141109928fb8288b785bc44aa347e00b78dbfd62aa"
+  },
+  {
+    "file": "audio/rhythm.wav",
+    "size": 2673916,
+    "sha256": "bd35a599252236693b2dad33d439595fff7c2887d40015a7af12e6b0be61b41d"
+  },
+  {
+    "file": "audio/signature.wav",
+    "size": 1007996,
+    "sha256": "3bb0a0d7155f42e84252d320e5f4fc8cd56540dba30de9f3dd3f60b21e1b5bf1"
+  },
+  {
+    "file": "audio/stem-ambience.wav",
+    "size": 2673916,
+    "sha256": "81d8ea5be682c07663cfa88eabde980cde6ccc1c7570e61b510fc68f81aca9a4"
+  },
+  {
+    "file": "audio/stem-melody.wav",
+    "size": 2673916,
+    "sha256": "911f7bf4fb223560416c6be3d3ee04e984b8fe179627f9fabfefebbbbf700687"
+  },
+  {
+    "file": "audio/stem-percussion.wav",
+    "size": 2673916,
+    "sha256": "2f38574bf007800589fe74eb11e8ab5ffc37352bad320bbca47343910d3efa1e"
+  },
+  {
+    "file": "audio/tap.wav",
+    "size": 3572,
+    "sha256": "a10ef571aa0262028ac870c918d5bfad4735bd9a690302e9eb614ecb779acded"
+  },
+  {
+    "file": "data/build-cards.json",
+    "size": 543,
+    "sha256": "429a1632631e1d779117e3c94f3455a3693a9c626b36f20263bf1e4a257869e4"
+  },
+  {
+    "file": "data/build_content.py",
+    "size": 7670,
+    "sha256": "2be7f80e01e1e7636b3dc1e61e483aba0b1530592a74a07a3c181377f21d1de6"
+  },
+  {
+    "file": "data/build_ui.py",
+    "size": 4778,
+    "sha256": "259c73ee575fa26ecea1ef36fdf1de671f5286d2eb95bb34ae78b180972dd46a"
+  },
+  {
+    "file": "data/challenge.json",
+    "size": 1009,
+    "sha256": "fcf1a973adaa75ac209154c99cf6439e63244061ccdf2577911d815ce9467bd2"
+  },
+  {
+    "file": "data/chart-easy.json",
+    "size": 5080,
+    "sha256": "020bf66405e37a8893f9c71d0b993cf5dfedd5eb48854df5a36c220ef3e6a87d"
+  },
+  {
+    "file": "data/chart-hard.json",
+    "size": 10024,
+    "sha256": "35fb8334d708cbacc5727d61def5253b0cfd7bd8b9faa781e425fcdd4c1dab46"
+  },
+  {
+    "file": "data/chart-normal.json",
+    "size": 6720,
+    "sha256": "f94e4d2641ccd4499c441742acd8db699d4064d5283f87a946ff2cab4449038b"
+  },
+  {
+    "file": "data/chart-rhythm.json",
+    "size": 8428,
+    "sha256": "a5247247ea841e92c4b43a82ca65579605ffd9da6424c2c823005fa2d18d0dd5"
+  },
+  {
+    "file": "data/check.py",
+    "size": 4031,
+    "sha256": "ef5e0736788c90cdc2062e4c4a76aa89345e43600252e3c042cac5d9615331b2"
+  },
+  {
+    "file": "data/content.js",
+    "size": 31267,
+    "sha256": "4c592572fccb1a5956f9aded7d6998b1d66bd95aa4f64da898e1e0de26027d95"
+  },
+  {
+    "file": "data/evidence.json",
+    "size": 1078,
+    "sha256": "9b750a5fd1ba533cfe8afa243e487a750465c309e2ab3686987bd11450fddf94"
+  },
+  {
+    "file": "data/feedback.json",
+    "size": 1713,
+    "sha256": "f39f89aa30d42dafc552db4a306ad3cea2f964fbdb482c62870258f22c61b72e"
+  },
+  {
+    "file": "data/notice.json",
+    "size": 774,
+    "sha256": "263d1a938d804763d6209b545d4d2d7b27c4e8dbbb01c4618b6d6b7e8b1bf5ec"
+  },
+  {
+    "file": "data/phrases.json",
+    "size": 42005,
+    "sha256": "060d39834f373f6b74f8152537768808e2e21c12645ac2defb25eea4fa56fc85"
+  },
+  {
+    "file": "data/route-duet.json",
+    "size": 1207,
+    "sha256": "73d7e000ef302adf98f5256a635f189a9ebfe9c4dbb45ad096c4d2774dee4ccb"
+  },
+  {
+    "file": "data/route-side.json",
+    "size": 811,
+    "sha256": "011648306472ae3567ab2ce2ff295972d5ec59e0f5ec0548ba224c1353257265"
+  },
+  {
+    "file": "data/route-solo.json",
+    "size": 1568,
+    "sha256": "75914840fa8e150d2be8e6285943758efb0d06085128598bffdd1aff305df047"
+  },
+  {
+    "file": "data/route-truth.json",
+    "size": 1163,
+    "sha256": "3d0f3f9634644463e1d67a7eb86d9c1d76e720173cb8bff9d8596ecaa89ba96c"
+  },
+  {
+    "file": "data/routes.json",
+    "size": 834,
+    "sha256": "9dcf967130c64dbec8d0ee7006ce050d70a12edf3d53400792544c84147657f6"
+  },
+  {
+    "file": "data/signature.json",
+    "size": 2432,
+    "sha256": "c2b2dcdd067de0d00f4920fb43486bfcfb53bc58092c894c61da055ad97e3d64"
+  },
+  {
+    "file": "data/splash.json",
+    "size": 476,
+    "sha256": "037566deebef2abb72fa7d3662b396fd025376eb93ca1b177ab904f96507eb13"
+  },
+  {
+    "file": "data/story-ui.json",
+    "size": 1868,
+    "sha256": "93f1fdbb844628337435e57271d9f43859d036e5426c4f00e7a1eb3640194dc0"
+  },
+  {
+    "file": "data/versions.json",
+    "size": 326,
+    "sha256": "4a883a7295370ae28c7849eba1699d6d267ba0d824f97c870095fbf49b657df0"
+  },
+  {
+    "file": "index.html",
+    "size": 4447,
+    "sha256": "3d6ead6833018c1cf33febdc4434b962efcb652f247a660eb08aefb5a582da49"
+  },
+  {
+    "file": "motion/bow.png",
+    "size": 687130,
+    "sha256": "df4dede88667495b5c429d0185c0ff655201021673227810fcdb89358a569939"
+  },
+  {
+    "file": "motion/bow.webp",
+    "size": 226102,
+    "sha256": "3380047b0c277c1d782472ee7721fe8d01deca07ebfe8a8d349f471419d7c01e"
+  },
+  {
+    "file": "motion/early.png",
+    "size": 463719,
+    "sha256": "c349a9c7f7558d3591e6fc66c9e17d981a8783480a3884da5e71fc9ad6ce0b42"
+  },
+  {
+    "file": "motion/early.webp",
+    "size": 153762,
+    "sha256": "199f48e22044c380ca8ca2b81a7556c4eee33829eb9fdb526ae57c5966f9714b"
+  },
+  {
+    "file": "motion/enter.png",
+    "size": 530667,
+    "sha256": "674ab1f565c99535122c814bc6254e7b85f9bfba4e32c2741fb9a0d286c65035"
+  },
+  {
+    "file": "motion/enter.webp",
+    "size": 194276,
+    "sha256": "20fc3a9aa1378ff44ef8fa38b708e8686b92105fea803303e12ccbfdfd39e281"
+  },
+  {
+    "file": "motion/finale.png",
+    "size": 692846,
+    "sha256": "c97f190fdc7e3e33c59638067e938faec1e753b09ec8a665a55dd8f853833344"
+  },
+  {
+    "file": "motion/finale.webp",
+    "size": 232786,
+    "sha256": "4d2c4d3bdf2eb304c65c0c4b162f49949d1674b869b8c987ad20e9e419625e64"
+  },
+  {
+    "file": "motion/heavy.png",
+    "size": 482071,
+    "sha256": "8cb051bc4f63ecb80d9b2b64e820ce90dabb82f2e789e4056af55063b407acbc"
+  },
+  {
+    "file": "motion/heavy.webp",
+    "size": 159136,
+    "sha256": "44c5b84f11455a0fc346cb297b644c54eb2351d0b43804bea49997738925dfb9"
+  },
+  {
+    "file": "motion/hold.png",
+    "size": 818177,
+    "sha256": "38a34bc636b3e31bea567fd21cb9bf1cb7f50947803c5925124afb852f1e763d"
+  },
+  {
+    "file": "motion/hold.webp",
+    "size": 276896,
+    "sha256": "9ad08d1461a789d248dddad58148e317e48685cac9a1672c1a7c9d2c39c38b61"
+  },
+  {
+    "file": "motion/idle.png",
+    "size": 564827,
+    "sha256": "2cbdd80f7538c4a0da8e55846107226080540e223648d0eba159512a3c186327"
+  },
+  {
+    "file": "motion/idle.webp",
+    "size": 206822,
+    "sha256": "1401d1ebfa5d60a2816a1dbfa71d7081c9d6ec05d4a4eeaee579c8f3299f8f40"
+  },
+  {
+    "file": "motion/left_tap.png",
+    "size": 460327,
+    "sha256": "e7e2da1b25e209b21a843b1704f8a92a0321bb23033b81fd3bbf9c3c4b5ac2b6"
+  },
+  {
+    "file": "motion/left_tap.webp",
+    "size": 152890,
+    "sha256": "72f54da02b3b168c7b013903cdc59c7faa772ae27d097060361b852e92a97715"
+  },
+  {
+    "file": "motion/manifest.json",
+    "size": 13095,
+    "sha256": "302ca69282e6e22102b2092f3e3e058a5fff467c7bb7a516629244c34885ba73"
+  },
+  {
+    "file": "motion/open.png",
+    "size": 531591,
+    "sha256": "bb02afb7421b856b925d44ec1861e409ba2523b9b0b627d55b5ccd9f195f2d42"
+  },
+  {
+    "file": "motion/open.webp",
+    "size": 195080,
+    "sha256": "d48be61a32d2f33090230aa2680b31f76825c7f3c13352488e3abbd00140fdc0"
+  },
+  {
+    "file": "motion/pre_release.png",
+    "size": 477321,
+    "sha256": "49008885a53217a4bdec52a8e4131448921e5bd489ffcc433728e9b607233371"
+  },
+  {
+    "file": "motion/pre_release.webp",
+    "size": 156528,
+    "sha256": "82909fb8a87df7ae538630af0784bceb4bf75103236436cdda3290448fa79141"
+  },
+  {
+    "file": "motion/prepare.png",
+    "size": 476192,
+    "sha256": "5e0f383ff839c2709014396bb1bbf1a0d0f04310518a95548b0e000912cbf3b1"
+  },
+  {
+    "file": "motion/prepare.webp",
+    "size": 157798,
+    "sha256": "d24b05721e783b86ce6a2946b080a4bcd6c944c57453997f2df099fa2f86aa1d"
+  },
+  {
+    "file": "motion/recover.png",
+    "size": 515563,
+    "sha256": "6f4b2ce5bbe9e3694ffe881596045739550b6a6c724b74753a6347536f3b6e47"
+  },
+  {
+    "file": "motion/recover.webp",
+    "size": 188584,
+    "sha256": "9aa164bc6a7b2778e8088f75a9033728aab1aaf3236f792def16248ac0dcf5c0"
+  },
+  {
+    "file": "motion/release.png",
+    "size": 509897,
+    "sha256": "798656b783821b064bb8f9815dff8caa7a97df04813d7d6d98b333302b6a1a24"
+  },
+  {
+    "file": "motion/release.webp",
+    "size": 186524,
+    "sha256": "9cd6777c49a297c4df45f5c3395a17186cea3d68b663859087a277b9117fece2"
+  },
+  {
+    "file": "motion/rig.png",
+    "size": 183656,
+    "sha256": "1f83899f12a79d1c4581ab4aaacb15880502c12c10f3e0478d6d667c1cd7e108"
+  },
+  {
+    "file": "motion/right_tap.png",
+    "size": 473248,
+    "sha256": "d9038f6fdc4e4c9e0c143555a4bb24078b4f82781b04e4aa8c7dccce1029967a"
+  },
+  {
+    "file": "motion/right_tap.webp",
+    "size": 156094,
+    "sha256": "4ddb137518520461a9f03b50c6c432cf42752f7e00d8678d0f32415b236effc2"
+  },
+  {
+    "file": "motion/step.png",
+    "size": 475382,
+    "sha256": "aa8168c1cdced32ab07cd76ffe8b6ad741e9886726cbf2d165adf48af363da79"
+  },
+  {
+    "file": "motion/step.webp",
+    "size": 156368,
+    "sha256": "dac33915600252dc5bbd1f62fc7cc90aff3a41f311f2f2b4d0ea3e062bbdec9d"
+  },
+  {
+    "file": "motion/turn.png",
+    "size": 531556,
+    "sha256": "aed8af398139d282aa243157f2c963cc4ffbe11fab55e5e75085fe87c3280946"
+  },
+  {
+    "file": "motion/turn.webp",
+    "size": 194394,
+    "sha256": "b938785a9eca35b9f8909a7eec010720fef2f5cd2883d0a54c9ffed52903ed9f"
+  },
+  {
+    "file": "release/01-rhythm-demo.png",
+    "size": 172739,
+    "sha256": "9f50cb44b39484f56d1918483c45b441e33f5dd23bf43335bf46c8601d161aeb"
+  },
+  {
+    "file": "release/02-evidence.png",
+    "size": 413302,
+    "sha256": "13d805cf373440340d1071ad3531d131abd8f97c644784dd8e0e6040e90caee0"
+  },
+  {
+    "file": "release/03-route.png",
+    "size": 458062,
+    "sha256": "818b6daf666a37f67e25deccd4c6233eb61fe1287b853e9ce0279382d5a2640f"
+  },
+  {
+    "file": "release/04-opening.png",
+    "size": 329757,
+    "sha256": "e4529e3f7b430af31bf0ae3d75797220052b1afdba0e532d273a38dee9752201"
+  },
+  {
+    "file": "release/cover-landscape.jpg",
+    "size": 542888,
+    "sha256": "8189ae8734a1a59ee08af70e2703c94cf3759553b9edd2160d7f53f7c8c4b01d"
+  },
+  {
+    "file": "release/duet-thumbnail.webp",
+    "size": 38846,
+    "sha256": "c7bec7101ef115b8875e4bc89ec6d61b604ec854a7989272d7748bbb6fbed63b"
+  },
+  {
+    "file": "release/first-paint.webp",
+    "size": 17614,
+    "sha256": "be1c02f747a279857b552f509b34c9b9c95196b4da514591b61869e2411d10ad"
+  },
+  {
+    "file": "release/icon.png",
+    "size": 321794,
+    "sha256": "3610c8a3806ead97a899e887cd5df30ea9868426d12a14ea7943bbabae4f02a4"
+  },
+  {
+    "file": "release/share-portrait.jpg",
+    "size": 642759,
+    "sha256": "7e438405950c720ac680ddc8d56902450028917cd38436cf66e1b77294bc2663"
+  },
+  {
+    "file": "release/side-thumbnail.webp",
+    "size": 35878,
+    "sha256": "77aa1b376e9b05f910c9f93603a70d605ffa1e71f5c7f0f9beee61478890f689"
+  },
+  {
+    "file": "release/solo-thumbnail.webp",
+    "size": 34218,
+    "sha256": "adc2da03b6646548cc07385f39fff32cd8fbbaef766eac264ec3a7d7b1eaf28e"
+  },
+  {
+    "file": "release/truth-thumbnail.webp",
+    "size": 39748,
+    "sha256": "f9330d608c86566237fc661ba0f1e0b75e56c49aa4fda39e46cf5f743f9fd83b"
+  },
+  {
+    "file": "ui/butterfly.png",
+    "size": 424383,
+    "sha256": "5192396fb18590e0c0a892467a8edaa1f21dffa7c9c4710ba669b236ae7146c4"
+  },
+  {
+    "file": "ui/butterfly.webp",
+    "size": 123056,
+    "sha256": "29f825c152bd4f5644dcb2f4109716cc86713f8251140b6c7f3defcdc02e20e1"
+  },
+  {
+    "file": "ui/chord.png",
+    "size": 140082,
+    "sha256": "1c4e08d108fe3a4d630583f3965a1f3e8af58303c3efb8946c01d189e4a75d79"
+  },
+  {
+    "file": "ui/chord.webp",
+    "size": 58212,
+    "sha256": "3fd7bf264123ce021e32244a31c163aa568f001e65d4e93e268404e7d5c2694f"
+  },
+  {
+    "file": "ui/drum.png",
+    "size": 427499,
+    "sha256": "7d0e61eea7ef2df30b0b382385e54e1dd59147ca14735fd63be4d236bda0654a"
+  },
+  {
+    "file": "ui/drum.webp",
+    "size": 117638,
+    "sha256": "5f5d216ac03a2a1265bad91fee82d85cec09c0bbf31fa9f6d751d45e4c947a2b"
+  },
+  {
+    "file": "ui/heavy.png",
+    "size": 45631,
+    "sha256": "2907fc3fdbcd1f7d136edccb4f2764bef78633a870d66567e4d1e152fc6aaad6"
+  },
+  {
+    "file": "ui/heavy.webp",
+    "size": 20680,
+    "sha256": "71990b3dcb4592e194f0ed26603f25d5352035ae8d9895e24d222c161e4db610"
+  },
+  {
+    "file": "ui/hold.png",
+    "size": 214550,
+    "sha256": "b5522830585800adcc8f0cfc37f8f7cd90f009cd62c91d623f1a87b5c93bfb1b"
+  },
+  {
+    "file": "ui/hold.webp",
+    "size": 70202,
+    "sha256": "f33bd1f1ceef285cdab4b886f669d0a8d70901561b1e47ede4d0caf2c350e86b"
+  },
+  {
+    "file": "ui/jade.png",
+    "size": 375664,
+    "sha256": "0cfed16ee7e631ff08940d4883ac8b6049e0e0fdfe387dd28d240e1d04b8a308"
+  },
+  {
+    "file": "ui/jade.webp",
+    "size": 101966,
+    "sha256": "550031a53cd625940cc9f82c7df026799f2b2a60a9097239f6be27da27e4ff16"
+  },
+  {
+    "file": "ui/light.png",
+    "size": 144850,
+    "sha256": "fb748d70b7fee64450b66a1c373f1c2e30b7f6ad8e3faf0ce1aee8b11a98af52"
+  },
+  {
+    "file": "ui/light.webp",
+    "size": 44916,
+    "sha256": "02af582b96f5834e71e378925ed2a44ad5c2ba74ba563666a453c77d9146635f"
+  },
+  {
+    "file": "ui/medal.png",
+    "size": 418761,
+    "sha256": "822376b0d74d68bb1a87a270e0029f1bf841b1f999bc8004fa27ebd16aaabb27"
+  },
+  {
+    "file": "ui/medal.webp",
+    "size": 107964,
+    "sha256": "8f4f4da10d0481a843d84641a60b08ad8e41ef85b545c6cfab7822bb9f93aaff"
+  },
+  {
+    "file": "ui/phrase.png",
+    "size": 194697,
+    "sha256": "7e15c432ec3debb1ffcd71cdc970f5956524a163dd1a2850164da5f4a3366fa4"
+  },
+  {
+    "file": "ui/phrase.webp",
+    "size": 80252,
+    "sha256": "3bebd52957f1246c31f376cfd35edd8485a59bfd8f8b30e0d618d73ad4a00691"
+  },
+  {
+    "file": "ui/preview.css",
+    "size": 4618,
+    "sha256": "cbcdbd9f11f5c3f19d07c5b8ac7557c502211ebe796f0b91f949d8adcc41b104"
+  },
+  {
+    "file": "ui/preview.js",
+    "size": 17074,
+    "sha256": "20b430a88f060b4755f9ab8b979748daf9cc05bd45900f097f6daada861683e1"
+  },
+  {
+    "file": "ui/seal.png",
+    "size": 319938,
+    "sha256": "eb916e9692314d3996d3d65e1a412042819b30fd5430856922f11f2ef9fe198b"
+  },
+  {
+    "file": "ui/seal.webp",
+    "size": 82056,
+    "sha256": "2c8bf49db3ca577072e59bcf9ca121fde15db04b8de207ae62f5a4adbbea570b"
+  },
+  {
+    "file": "ui/states/assist.svg",
+    "size": 282,
+    "sha256": "b02d5f7c074a02dd78817f32f9480bc93ced451fe21b530eb85384524e213f90"
+  },
+  {
+    "file": "ui/states/body.svg",
+    "size": 271,
+    "sha256": "aa8d39c26f79362f83845b3d666ad7d20a8c26aa603cfb9705457e660e8a23a1"
+  },
+  {
+    "file": "ui/states/chord.svg",
+    "size": 297,
+    "sha256": "64064028ab860c4aa8d87b2ad09e1810a7fd5c32e2e49b29cd91d988946deedb"
+  },
+  {
+    "file": "ui/states/early.svg",
+    "size": 283,
+    "sha256": "6ad57e544b32b871b1ce403f1d9281ea3b673dca1b96b2e8ca68ccd3f540b309"
+  },
+  {
+    "file": "ui/states/head.svg",
+    "size": 280,
+    "sha256": "144baf3ecc719051a32c99381e798a0cf1fc477cb2e959fb99917594d76c646d"
+  },
+  {
+    "file": "ui/states/heavy.svg",
+    "size": 290,
+    "sha256": "5c2727ec9e08785eedddc40eef748f0402c6dd2416679bd5ad34473ec45b8897"
+  },
+  {
+    "file": "ui/states/held.svg",
+    "size": 290,
+    "sha256": "ed33f9702899bd83f187320463ceb12d7324307a9b0ab211bec1b6c88da029a8"
+  },
+  {
+    "file": "ui/states/hit.svg",
+    "size": 272,
+    "sha256": "c44db3928bfcb5ef9795353d8b52a14ddd1db7a2984e7237adda2b3bee982936"
+  },
+  {
+    "file": "ui/states/incomplete.svg",
+    "size": 280,
+    "sha256": "4941762a57ffa92e22de1492b66c45750c4b75d9a5de540e21b604b8cd113dba"
+  },
+  {
+    "file": "ui/states/key.svg",
+    "size": 280,
+    "sha256": "42ee6a199939cc84daf00c7dc229b7ae238465800deed6a4552a441db03952e0"
+  },
+  {
+    "file": "ui/states/late.svg",
+    "size": 282,
+    "sha256": "39187829cb6d63b9d535356060018e8aa90369116ffab00d5fd9d669820a649f"
+  },
+  {
+    "file": "ui/states/miss.svg",
+    "size": 279,
+    "sha256": "f78a9638701c3fc362ee19928d5d863774731d123a2a81d0d4bc35de2cc8847c"
+  },
+  {
+    "file": "ui/states/near.svg",
+    "size": 281,
+    "sha256": "5dbcc4ccd5f8edbc8fbed33bb522b25ded221d1c10267334d1689e51f812d020"
+  },
+  {
+    "file": "ui/states/perfect.svg",
+    "size": 295,
+    "sha256": "be4d3a4344d6181c3acf7828a38c0c18c309daf9f8cc186a5ea5ea49d509347f"
+  },
+  {
+    "file": "ui/states/phrase.svg",
+    "size": 290,
+    "sha256": "edb75afc7b5f507c1c920a9ac662bd183a484d15a9e0dbe43d05e216b741d6a2"
+  },
+  {
+    "file": "ui/states/pressed.svg",
+    "size": 273,
+    "sha256": "0229f72f6745ae470edd49812948945c3faf8ce8184443ee65019e52a009879c"
+  },
+  {
+    "file": "ui/states/release.svg",
+    "size": 281,
+    "sha256": "49686d93fc413fa869c5fb1e41675ef2715f05bc6c5e8b65b545816d8fdd2f86"
+  },
+  {
+    "file": "ui/states/releaseSoon.svg",
+    "size": 272,
+    "sha256": "76830b50ef8ce86140f75d5c82e4f0f61e2314300173930eb7fc020ff3575baf"
+  },
+  {
+    "file": "ui/states/rescue.svg",
+    "size": 282,
+    "sha256": "1f9507c7d585dff85c467628bcb28c46220dc4765109fb58c75e008684c56342"
+  },
+  {
+    "file": "ui/states/tail.svg",
+    "size": 278,
+    "sha256": "7cfaa48aa882e63f1e0ce3d5c1148db1f5dbb2462ff2141603585244feb9b605"
+  },
+  {
+    "file": "ui/states/tap.svg",
+    "size": 263,
+    "sha256": "2f005baf0b4ad50457aaf71f155ff4df6ed9bb99b87d9272b69ca3928c4c816f"
+  },
+  {
+    "file": "ui/states/touch.svg",
+    "size": 287,
+    "sha256": "67d489625f134428aefde7f91a4d2a0afba96977994a2ac1d45a8b56675f347d"
+  },
+  {
+    "file": "ui/tap.png",
+    "size": 65163,
+    "sha256": "26c649b43c8bef335cbe1910ccba8fc864bfcb1fa63f72c68c178092b38c0964"
+  },
+  {
+    "file": "ui/tap.webp",
+    "size": 28108,
+    "sha256": "bdf0e41db50e3f4e54fa3d3ec17abed31e13ca928583432b1ba3d1bd494e2286"
+  },
+  {
+    "file": "ui/ticket.png",
+    "size": 339529,
+    "sha256": "15afc0ae4a012aaa3017b66aad701cb350145a31c2ab1a84d7121121a0640a89"
+  },
+  {
+    "file": "ui/ticket.webp",
+    "size": 84958,
+    "sha256": "2d256b8a862f8a7350be66c8b77257f91fdff01c8298e5b652fd696906459b76"
+  },
+  {
+    "file": "visual/bow.png",
+    "size": 268182,
+    "sha256": "17284cf0505dd6e13d87ce0b204453a19c67d48392b7035f15e4d2018314c3c4"
+  },
+  {
+    "file": "visual/bow.webp",
+    "size": 76576,
+    "sha256": "317462d82448aed6adb3045e1502a05dceee722df9689ea5f3ce9474c8a72ef3"
+  },
+  {
+    "file": "visual/brooch.png",
+    "size": 312161,
+    "sha256": "8f2d996e6b22d17ecabb72c89be1e9e6bd640c04e97fa795c7543ee064cf2e5a"
+  },
+  {
+    "file": "visual/brooch.webp",
+    "size": 90556,
+    "sha256": "b619e3b739ace6fa149b87f36732caa1e75aafdbd3c81de4a5dddca5bc14cf26"
+  },
+  {
+    "file": "visual/clapper.png",
+    "size": 301399,
+    "sha256": "8ed4a21eb557bd34f1345a95ae102e4614f24dd92a3ac23abcd2413686f75773"
+  },
+  {
+    "file": "visual/clapper.webp",
+    "size": 86774,
+    "sha256": "c9c584376b0c7885998840cad03688d8f236957abe4069ded8dc9d962b05481b"
+  },
+  {
+    "file": "visual/cuff_loose.png",
+    "size": 287749,
+    "sha256": "e3f2bdd0ba7f74b775b91028ced72d19a5dd376058e99d006e546422b446f791"
+  },
+  {
+    "file": "visual/cuff_repaired.png",
+    "size": 287222,
+    "sha256": "777bd5ae990cdb65bd871539781c595f5a69cf5e51b859e66f6103881acf1f81"
+  },
+  {
+    "file": "visual/curtain_right.png",
+    "size": 3094619,
+    "sha256": "ea4b5a301ecdfc8e772591f708f37bcc2d7bb781ee0bf5f6050065b6d39b3e8e"
+  },
+  {
+    "file": "visual/curtain_tie.png",
+    "size": 326196,
+    "sha256": "e26d20f72f1d096d8101567a459cf75ca2d2114c327fa7b32f1e6d5665dedc44"
+  },
+  {
+    "file": "visual/curtain_tie.webp",
+    "size": 87418,
+    "sha256": "a5eee595f9b258da59d34fb550e5c8be79897fa8ffb9c074dea68f3a112ccc84"
+  },
+  {
+    "file": "visual/desk.webp",
+    "size": 489160,
+    "sha256": "22839bc1f6d65971e47de680c8ab03fb9bbdc3521118f88de1295c9c8ab0e1e3"
+  },
+  {
+    "file": "visual/dressing.webp",
+    "size": 397174,
+    "sha256": "a258556bd2f7c985a8260e0fc70c549dac5bfd82396bd0f22018b1b8f4175fc2"
+  },
+  {
+    "file": "visual/duet.webp",
+    "size": 599246,
+    "sha256": "ef3379deeadeb04713ef1c679e930f263e64c203e411ec7e3e0f303b1e578f87"
+  },
+  {
+    "file": "visual/fan.png",
+    "size": 294103,
+    "sha256": "1fc1a5aef7214b9fa793b049f4aeb4d692ded87549aaa00a2342b1be98f4d0d1"
+  },
+  {
+    "file": "visual/fan.webp",
+    "size": 82386,
+    "sha256": "8a5e8938c45068886b552f4acfb4f87a7b6110e7b0f20ebeba6163783afc60d5"
+  },
+  {
+    "file": "visual/gong.png",
+    "size": 402551,
+    "sha256": "ae95591c707f8d74c06647e8ebe86ddefada9685925285f6821f4524d5b2c14f"
+  },
+  {
+    "file": "visual/gong.webp",
+    "size": 117118,
+    "sha256": "e2ddd512992953593d02737b95de90dbae0e8fd7d3dc7bdcbe4c9e2140cd8537"
+  },
+  {
+    "file": "visual/gong_tag.webp",
+    "size": 6618,
+    "sha256": "771485bb41ff963ba9b7a39251150d142e8ffd7bbb5d1f7fb587d40b47370320"
+  },
+  {
+    "file": "visual/headdress.png",
+    "size": 398818,
+    "sha256": "ebdc1a625b35e0a3aaab8f9c7322f1be473c69a7245b689438456e26790c5d4b"
+  },
+  {
+    "file": "visual/headdress.webp",
+    "size": 125520,
+    "sha256": "8abdd2b34eb78c8f5b3b3a22bc7c32451327c7e0ab632af7e3210aa5273ca0bd"
+  },
+  {
+    "file": "visual/lantern.png",
+    "size": 309552,
+    "sha256": "6f60587edf71dd298d1f32e36ae0f075ddcb923aca6c1e0f375770b633baf24b"
+  },
+  {
+    "file": "visual/lantern.webp",
+    "size": 91398,
+    "sha256": "47376b97f348c1e5c6165f87b92378d7c362a184735a1b1b7762523462bfb03c"
+  },
+  {
+    "file": "visual/musician_bow_detail.webp",
+    "size": 46528,
+    "sha256": "bce2e0af2c8e9eede65a6ebb6706bf8fdc75829a5d0fb8668989f35fd21888bb"
+  },
+  {
+    "file": "visual/playbill.png",
+    "size": 338162,
+    "sha256": "c94568972a50576968b0094da80a4aa22aa76cfce3f4cf6ee66bd641803f79fc"
+  },
+  {
+    "file": "visual/playbill.webp",
+    "size": 83430,
+    "sha256": "19be67f453b716e4cb2219c69c0dbfaa57de6f37a7577506d195aed2d40d1616"
+  },
+  {
+    "file": "visual/playbill_back.webp",
+    "size": 82022,
+    "sha256": "1b256b31e3b9cc7e13a170a30431c521dc32294fc1ff6d858069819055e6d573"
+  },
+  {
+    "file": "visual/playbill_flip.webp",
+    "size": 4004,
+    "sha256": "009d89991fb427016204f2513cb23a39189023931e03abf2dfdd74e45dd7e032"
+  },
+  {
+    "file": "visual/playbill_front.webp",
+    "size": 82792,
+    "sha256": "413d7147f90d02af76a7aaf64c6c55c3edfb9c46a40d4392631b700c41de42ae"
+  },
+  {
+    "file": "visual/plum.png",
+    "size": 282550,
+    "sha256": "ded0cd97293c636faa000eb01bdb2022818c704fb9cf146408335101e8ba4b55"
+  },
+  {
+    "file": "visual/plum.webp",
+    "size": 96636,
+    "sha256": "bccc223aecc0bc4fc7d5b3fe90c27b2cac35d5d73c794ddff813b6e5d1109f9e"
+  },
+  {
+    "file": "visual/sewing.png",
+    "size": 296931,
+    "sha256": "43864ed583e994ec7b795dcf29ecff24d8b9f4ab9a146b1489d24c57e5faaec3"
+  },
+  {
+    "file": "visual/sewing.webp",
+    "size": 85746,
+    "sha256": "82d2b1b0d705422dce6d2e747905992973a58fa9179fd546679640533ff4cb3d"
+  },
+  {
+    "file": "visual/side.webp",
+    "size": 558786,
+    "sha256": "41be22556cfb2a0a9c23441c3ad309213f04686b1721336e15eac61e3cd5d16a"
+  },
+  {
+    "file": "visual/sleeves.png",
+    "size": 338250,
+    "sha256": "2f524eb656f5bfb32522d92f0b5246b63d56b70f343080201bb77a8e48947b31"
+  },
+  {
+    "file": "visual/sleeves.webp",
+    "size": 88200,
+    "sha256": "c99cf00e640986b109a2b452e0d9f8e4b857a069d733c81124baa5373994f20e"
+  },
+  {
+    "file": "visual/solo.webp",
+    "size": 512206,
+    "sha256": "f9f05942aba2fb23cdf3e33c475fdf3e91acc4fb69d4a945445f20c3d066d704"
+  },
+  {
+    "file": "visual/source/desk.png",
+    "size": 3128858,
+    "sha256": "dab226df370aff04d661c25a320ed264de89a92ec24ff59910b044c7813f7f81"
+  },
+  {
+    "file": "visual/source/duet.png",
+    "size": 3333832,
+    "sha256": "86e97b570b8c9b1c5045407100f4a9813b0f9cc206a64fb779d34b9efff22558"
+  },
+  {
+    "file": "visual/source/faces.png",
+    "size": 2706443,
+    "sha256": "8a62592d543f19ab8b6b4abaf1f58acaeb832fa8f463193c4ed7b7ab5e6321b5"
+  },
+  {
+    "file": "visual/source/fx.png",
+    "size": 2523056,
+    "sha256": "24fcb0051eac2d22b92728f1d707a3dc9efceae12dd1e81a9b43614993cd4f94"
+  },
+  {
+    "file": "visual/source/medals.png",
+    "size": 3456430,
+    "sha256": "758cffb60ea80a34f504205a73c0b7ed1c1a366bb92938e788c75573bc4b1091"
+  },
+  {
+    "file": "visual/source/npc.png",
+    "size": 2526357,
+    "sha256": "dd7f6004040f18e076710aecf370ab1457e54f8b05267ce069cdc56c4a1874a5"
+  },
+  {
+    "file": "visual/source/ornaments.png",
+    "size": 3197566,
+    "sha256": "2e30d8d05614e555a3e81e0efb6109de9523c336fdad8977a3a3ae4f339e995e"
+  },
+  {
+    "file": "visual/source/poses.png",
+    "size": 2764777,
+    "sha256": "2825dfd1e538fc3273eef6efc378eb0122369adc65fcc996cf659b84d19600a1"
+  },
+  {
+    "file": "visual/source/props.png",
+    "size": 3353004,
+    "sha256": "d2728969a61e95cbda2e2c08776986eacd4f4066f79203c53fb888a6c7ffafce"
+  },
+  {
+    "file": "visual/source/side.png",
+    "size": 3286005,
+    "sha256": "592681b814648f64b38510ed3138297d67bc768be3e2d37e29e547750d181436"
+  },
+  {
+    "file": "visual/source/solo.png",
+    "size": 3191284,
+    "sha256": "61630d2583f2c2568fc6a587c28575c17e236da42feb11e45255ca47eee39e15"
+  },
+  {
+    "file": "visual/source/stage.png",
+    "size": 3315848,
+    "sha256": "d58ac45c1e39dd2e7b5899f41222c394fbb4860bdb83dbcea762fe5194899a19"
+  },
+  {
+    "file": "visual/source/truth.png",
+    "size": 3331374,
+    "sha256": "3e1a1f329752aed9c0ec39c004370e53e35a1a9a5fcda3c75649b0cfef4d22fb"
+  },
+  {
+    "file": "visual/source/wings.png",
+    "size": 3125697,
+    "sha256": "85c5e6a84ef809ed5ddd7f9aaf246da8b071f609442967f093dc2458ae7910fb"
+  },
+  {
+    "file": "visual/stage.webp",
+    "size": 319114,
+    "sha256": "b2420adc39a7fd39ff81dba2a4c8c1a61e164d8a7b77e85eebd7c4d7f847486c"
+  },
+  {
+    "file": "visual/truth.webp",
+    "size": 594038,
+    "sha256": "51326864167b8972d770d51e6c037abf61b9d84719c67a078a08d599cdd992c2"
+  },
+  {
+    "file": "visual/wings.webp",
+    "size": 480642,
+    "sha256": "6e6463f089a4de69220bc42aac5b06a6f81a0eeaa3cf2bdece64757e5cfb3daf"
+  },
+  {
+    "file": "visual/wings_foreground.png",
+    "size": 3098211,
+    "sha256": "08fa0b278f999e022144ce848720cd6fa7d4208c18ee85b0e5c3b3f01485b95d"
+  }
+]

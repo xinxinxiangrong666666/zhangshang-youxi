@@ -1,0 +1,7 @@
+[
+  "Node static server",
+  "AI unconfigured fallback",
+  "malformed JSON fallback",
+  "AI mock success (not live model)",
+  "per-IP rate limit"
+]

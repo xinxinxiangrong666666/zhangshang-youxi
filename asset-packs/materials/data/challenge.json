@@ -1,0 +1,58 @@
+{
+  "id": "fixed-12-v1",
+  "phrase": "p12",
+  "audio": "audio/practice/p12.wav",
+  "difficulty": "hard",
+  "assist": false,
+  "events": [
+    {
+      "id": "p12-0",
+      "lane": 3,
+      "kind": "tap",
+      "atMs": 1111,
+      "endMs": 1111,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-1",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 1389,
+      "endMs": 1389,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-2",
+      "lane": 2,
+      "kind": "chord",
+      "atMs": 1389,
+      "endMs": 1389,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-3",
+      "lane": 1,
+      "kind": "hold",
+      "atMs": 1667,
+      "endMs": 2778,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-4",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 2222,
+      "endMs": 2222,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-5",
+      "lane": 2,
+      "kind": "phrase",
+      "atMs": 3333,
+      "endMs": 3333,
+      "phrase": "p12"
+    }
+  ],
+  "badge": "固定配置 · 108 BPM · 无辅助"
+}

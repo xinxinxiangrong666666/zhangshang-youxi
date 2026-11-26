@@ -1,0 +1,69 @@
+{
+  "events": {
+    "release": {
+      "svg": "ui/symbols/release-ok.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "early_press": {
+      "svg": "ui/symbols/early-head.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "early_release": {
+      "svg": "ui/symbols/early-tail.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "late_release": {
+      "svg": "ui/symbols/late-tail.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "chord_partial": {
+      "svg": "ui/symbols/chord-miss.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "miss": {
+      "svg": "ui/symbols/miss.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "phrase": {
+      "svg": "ui/symbols/finale.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "partial": {
+      "svg": "ui/symbols/partial.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "rescue": {
+      "svg": "ui/symbols/rescue.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    },
+    "pause": {
+      "svg": "ui/symbols/paused.svg",
+      "scope": "track local",
+      "reduced": "static shape; no unsupported flashing"
+    }
+  },
+  "routeTasks": {
+    "solo": "duo taps + sleeve and finale",
+    "side": "gong + mallet recoil",
+    "duet": "NPC cue + right response",
+    "truth": "playbill handoff cue + rest"
+  },
+  "splashStates": [
+    "idle",
+    "loading",
+    "skipped but not ready",
+    "ready",
+    "error",
+    "retry"
+  ],
+  "splashPreviewAsset": "scene/stage.webp"
+}

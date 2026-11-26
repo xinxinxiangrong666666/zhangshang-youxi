@@ -1,0 +1,2162 @@
+[
+  {
+    "id": "p01",
+    "title": "灯下试袖",
+    "bpm": 84,
+    "startMs": 0,
+    "endMs": 5714,
+    "durationMs": 5714,
+    "countInMs": 1429,
+    "lookWindowMs": [
+      4450,
+      5607
+    ],
+    "hint": "留心两拍间隔，第二拍落稳再展袖。",
+    "topicLine": "灯未亮，袖先起。",
+    "audio": "audio/practice/p01.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p01-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-1",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-2",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p01"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p01-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-1",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-2",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-3",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p01"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p01-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-1",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-2",
+          "lane": 3,
+          "kind": "chord",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-3",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-4",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 2857,
+          "endMs": 2857,
+          "phrase": "p01"
+        },
+        {
+          "id": "p01-5",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p01"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1200,
+        "event": "prepare"
+      },
+      {
+        "atMs": 2143,
+        "event": "open"
+      },
+      {
+        "atMs": 2393,
+        "event": "hold"
+      },
+      {
+        "atMs": 3371,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3571,
+        "event": "release"
+      },
+      {
+        "atMs": 4286,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p01-0",
+        "lane": 0,
+        "downMs": 1429,
+        "upMs": 1494
+      },
+      {
+        "id": "p01-1",
+        "lane": 1,
+        "downMs": 1786,
+        "upMs": 1851
+      },
+      {
+        "id": "p01-2",
+        "lane": 2,
+        "downMs": 2143,
+        "upMs": 3571
+      },
+      {
+        "id": "p01-3",
+        "lane": 3,
+        "downMs": 4286,
+        "upMs": 4351
+      }
+    ]
+  },
+  {
+    "id": "p02",
+    "title": "新线旧袖",
+    "bpm": 84,
+    "startMs": 5714,
+    "endMs": 11428,
+    "durationMs": 5714,
+    "countInMs": 1429,
+    "lookWindowMs": [
+      4450,
+      5607
+    ],
+    "hint": "长条首端到线才按下。",
+    "topicLine": "一针一线，有人替你接住。",
+    "audio": "audio/practice/p02.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p02-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-1",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-2",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p02"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p02-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-1",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-2",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-3",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p02"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p02-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-1",
+          "lane": 0,
+          "kind": "chord",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-2",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-3",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-4",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 2857,
+          "endMs": 2857,
+          "phrase": "p02"
+        },
+        {
+          "id": "p02-5",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p02"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1200,
+        "event": "prepare"
+      },
+      {
+        "atMs": 2143,
+        "event": "open"
+      },
+      {
+        "atMs": 2393,
+        "event": "hold"
+      },
+      {
+        "atMs": 3371,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3571,
+        "event": "release"
+      },
+      {
+        "atMs": 4286,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p02-0",
+        "lane": 1,
+        "downMs": 1429,
+        "upMs": 1494
+      },
+      {
+        "id": "p02-1",
+        "lane": 2,
+        "downMs": 1786,
+        "upMs": 1851
+      },
+      {
+        "id": "p02-2",
+        "lane": 3,
+        "downMs": 2143,
+        "upMs": 3571
+      },
+      {
+        "id": "p02-3",
+        "lane": 0,
+        "downMs": 4286,
+        "upMs": 4351
+      }
+    ]
+  },
+  {
+    "id": "p03",
+    "title": "侧幕听锣",
+    "bpm": 84,
+    "startMs": 11428,
+    "endMs": 17142,
+    "durationMs": 5714,
+    "countInMs": 1429,
+    "lookWindowMs": [
+      4450,
+      5607
+    ],
+    "hint": "按住期间保持，不需连点。",
+    "topicLine": "台下听锣，侧幕有回声。",
+    "audio": "audio/practice/p03.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p03-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-1",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-2",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p03"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p03-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-1",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-2",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-3",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p03"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p03-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-1",
+          "lane": 1,
+          "kind": "chord",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-2",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-3",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-4",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 2857,
+          "endMs": 2857,
+          "phrase": "p03"
+        },
+        {
+          "id": "p03-5",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p03"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1200,
+        "event": "prepare"
+      },
+      {
+        "atMs": 2143,
+        "event": "open"
+      },
+      {
+        "atMs": 2393,
+        "event": "hold"
+      },
+      {
+        "atMs": 3371,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3571,
+        "event": "release"
+      },
+      {
+        "atMs": 4286,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p03-0",
+        "lane": 2,
+        "downMs": 1429,
+        "upMs": 1494
+      },
+      {
+        "id": "p03-1",
+        "lane": 3,
+        "downMs": 1786,
+        "upMs": 1851
+      },
+      {
+        "id": "p03-2",
+        "lane": 0,
+        "downMs": 2143,
+        "upMs": 3571
+      },
+      {
+        "id": "p03-3",
+        "lane": 1,
+        "downMs": 4286,
+        "upMs": 4351
+      }
+    ]
+  },
+  {
+    "id": "p04",
+    "title": "第一亮相",
+    "bpm": 84,
+    "startMs": 17142,
+    "endMs": 22856,
+    "durationMs": 5714,
+    "countInMs": 1429,
+    "lookWindowMs": [
+      4450,
+      5607
+    ],
+    "hint": "收势后看一眼舞台，再接末拍。",
+    "topicLine": "稳稳收住，才好抬眼。",
+    "audio": "audio/practice/p04.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p04-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-1",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-2",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p04"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p04-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-1",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-2",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-3",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p04"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p04-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1429,
+          "endMs": 1429,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-1",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-2",
+          "lane": 2,
+          "kind": "chord",
+          "atMs": 1786,
+          "endMs": 1786,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-3",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 2143,
+          "endMs": 3571,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-4",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 2857,
+          "endMs": 2857,
+          "phrase": "p04"
+        },
+        {
+          "id": "p04-5",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 4286,
+          "endMs": 4286,
+          "phrase": "p04"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1200,
+        "event": "prepare"
+      },
+      {
+        "atMs": 2143,
+        "event": "open"
+      },
+      {
+        "atMs": 2393,
+        "event": "hold"
+      },
+      {
+        "atMs": 3371,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3571,
+        "event": "release"
+      },
+      {
+        "atMs": 4286,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p04-0",
+        "lane": 3,
+        "downMs": 1429,
+        "upMs": 1494
+      },
+      {
+        "id": "p04-1",
+        "lane": 0,
+        "downMs": 1786,
+        "upMs": 1851
+      },
+      {
+        "id": "p04-2",
+        "lane": 1,
+        "downMs": 2143,
+        "upMs": 3571
+      },
+      {
+        "id": "p04-3",
+        "lane": 2,
+        "downMs": 4286,
+        "upMs": 4351
+      }
+    ]
+  },
+  {
+    "id": "p05",
+    "title": "戏单翻面",
+    "bpm": 96,
+    "startMs": 22856,
+    "endMs": 27856,
+    "durationMs": 5000,
+    "countInMs": 1250,
+    "lookWindowMs": [
+      3894,
+      4906
+    ],
+    "hint": "提前松手会进入简化收尾。",
+    "topicLine": "白纸翻过，旧约浮出。",
+    "audio": "audio/practice/p05.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p05-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-1",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-2",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p05"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p05-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-1",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-2",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-3",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p05"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p05-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-1",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-2",
+          "lane": 3,
+          "kind": "chord",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-3",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-4",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 2500,
+          "endMs": 2500,
+          "phrase": "p05"
+        },
+        {
+          "id": "p05-5",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p05"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1050,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1875,
+        "event": "open"
+      },
+      {
+        "atMs": 2094,
+        "event": "hold"
+      },
+      {
+        "atMs": 2950,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3125,
+        "event": "release"
+      },
+      {
+        "atMs": 3750,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p05-0",
+        "lane": 0,
+        "downMs": 1250,
+        "upMs": 1315
+      },
+      {
+        "id": "p05-1",
+        "lane": 1,
+        "downMs": 1562,
+        "upMs": 1627
+      },
+      {
+        "id": "p05-2",
+        "lane": 2,
+        "downMs": 1875,
+        "upMs": 3125
+      },
+      {
+        "id": "p05-3",
+        "lane": 3,
+        "downMs": 3750,
+        "upMs": 3815
+      }
+    ]
+  },
+  {
+    "id": "p06",
+    "title": "留一句话",
+    "bpm": 96,
+    "startMs": 27856,
+    "endMs": 32856,
+    "durationMs": 5000,
+    "countInMs": 1250,
+    "lookWindowMs": [
+      3894,
+      4906
+    ],
+    "hint": "尾端到线时再松手。",
+    "topicLine": "有些话不必抢在锣前。",
+    "audio": "audio/practice/p06.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p06-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-1",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-2",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p06"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p06-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-1",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-2",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-3",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p06"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p06-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-1",
+          "lane": 0,
+          "kind": "chord",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-2",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-3",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-4",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 2500,
+          "endMs": 2500,
+          "phrase": "p06"
+        },
+        {
+          "id": "p06-5",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p06"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1050,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1875,
+        "event": "open"
+      },
+      {
+        "atMs": 2094,
+        "event": "hold"
+      },
+      {
+        "atMs": 2950,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3125,
+        "event": "release"
+      },
+      {
+        "atMs": 3750,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p06-0",
+        "lane": 1,
+        "downMs": 1250,
+        "upMs": 1315
+      },
+      {
+        "id": "p06-1",
+        "lane": 2,
+        "downMs": 1562,
+        "upMs": 1627
+      },
+      {
+        "id": "p06-2",
+        "lane": 3,
+        "downMs": 1875,
+        "upMs": 3125
+      },
+      {
+        "id": "p06-3",
+        "lane": 0,
+        "downMs": 3750,
+        "upMs": 3815
+      }
+    ]
+  },
+  {
+    "id": "p07",
+    "title": "两人接拍",
+    "bpm": 96,
+    "startMs": 32856,
+    "endMs": 37856,
+    "durationMs": 5000,
+    "countInMs": 1250,
+    "lookWindowMs": [
+      3894,
+      4906
+    ],
+    "hint": "两轨同时到线，分别触控。",
+    "topicLine": "一句交给你，一句还给她。",
+    "audio": "audio/practice/p07.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p07-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-1",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-2",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p07"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p07-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-1",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-2",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-3",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p07"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p07-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-1",
+          "lane": 1,
+          "kind": "chord",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-2",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-3",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-4",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 2500,
+          "endMs": 2500,
+          "phrase": "p07"
+        },
+        {
+          "id": "p07-5",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p07"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1050,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1875,
+        "event": "open"
+      },
+      {
+        "atMs": 2094,
+        "event": "hold"
+      },
+      {
+        "atMs": 2950,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3125,
+        "event": "release"
+      },
+      {
+        "atMs": 3750,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p07-0",
+        "lane": 2,
+        "downMs": 1250,
+        "upMs": 1315
+      },
+      {
+        "id": "p07-1",
+        "lane": 3,
+        "downMs": 1562,
+        "upMs": 1627
+      },
+      {
+        "id": "p07-2",
+        "lane": 0,
+        "downMs": 1875,
+        "upMs": 3125
+      },
+      {
+        "id": "p07-3",
+        "lane": 1,
+        "downMs": 3750,
+        "upMs": 3815
+      }
+    ]
+  },
+  {
+    "id": "p08",
+    "title": "琴弓稍歇",
+    "bpm": 96,
+    "startMs": 37856,
+    "endMs": 42856,
+    "durationMs": 5000,
+    "countInMs": 1250,
+    "lookWindowMs": [
+      3894,
+      4906
+    ],
+    "hint": "空拍不扣分，留白不是漏键。",
+    "topicLine": "琴弓落下，余韵还在。",
+    "audio": "audio/practice/p08.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p08-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-1",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-2",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p08"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p08-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-1",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-2",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-3",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p08"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p08-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1250,
+          "endMs": 1250,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-1",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-2",
+          "lane": 2,
+          "kind": "chord",
+          "atMs": 1562,
+          "endMs": 1562,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-3",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 1875,
+          "endMs": 3125,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-4",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 2500,
+          "endMs": 2500,
+          "phrase": "p08"
+        },
+        {
+          "id": "p08-5",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 3750,
+          "endMs": 3750,
+          "phrase": "p08"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 1050,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1875,
+        "event": "open"
+      },
+      {
+        "atMs": 2094,
+        "event": "hold"
+      },
+      {
+        "atMs": 2950,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 3125,
+        "event": "release"
+      },
+      {
+        "atMs": 3750,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p08-0",
+        "lane": 3,
+        "downMs": 1250,
+        "upMs": 1315
+      },
+      {
+        "id": "p08-1",
+        "lane": 0,
+        "downMs": 1562,
+        "upMs": 1627
+      },
+      {
+        "id": "p08-2",
+        "lane": 1,
+        "downMs": 1875,
+        "upMs": 3125
+      },
+      {
+        "id": "p08-3",
+        "lane": 2,
+        "downMs": 3750,
+        "upMs": 3815
+      }
+    ]
+  },
+  {
+    "id": "p09",
+    "title": "压轴入场",
+    "bpm": 108,
+    "startMs": 42856,
+    "endMs": 47300,
+    "durationMs": 4444,
+    "countInMs": 1111,
+    "lookWindowMs": [
+      3461,
+      4361
+    ],
+    "hint": "重拍用方形标记，和轻拍区分。",
+    "topicLine": "一个人，也能把这一折托稳。",
+    "audio": "audio/practice/p09.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p09-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-1",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-2",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p09"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p09-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-1",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-2",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-3",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p09"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p09-0",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-1",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-2",
+          "lane": 3,
+          "kind": "chord",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-3",
+          "lane": 2,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-4",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 2222,
+          "endMs": 2222,
+          "phrase": "p09"
+        },
+        {
+          "id": "p09-5",
+          "lane": 3,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p09"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 933,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1667,
+        "event": "open"
+      },
+      {
+        "atMs": 1861,
+        "event": "hold"
+      },
+      {
+        "atMs": 2622,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 2778,
+        "event": "release"
+      },
+      {
+        "atMs": 3333,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p09-0",
+        "lane": 0,
+        "downMs": 1111,
+        "upMs": 1176
+      },
+      {
+        "id": "p09-1",
+        "lane": 1,
+        "downMs": 1389,
+        "upMs": 1454
+      },
+      {
+        "id": "p09-2",
+        "lane": 2,
+        "downMs": 1667,
+        "upMs": 2778
+      },
+      {
+        "id": "p09-3",
+        "lane": 3,
+        "downMs": 3333,
+        "upMs": 3398
+      }
+    ]
+  },
+  {
+    "id": "p10",
+    "title": "同台照应",
+    "bpm": 108,
+    "startMs": 47300,
+    "endMs": 51744,
+    "durationMs": 4444,
+    "countInMs": 1111,
+    "lookWindowMs": [
+      3461,
+      4361
+    ],
+    "hint": "先读轨道，再用角色抬手作辅助。",
+    "topicLine": "并肩不是同声，是彼此照应。",
+    "audio": "audio/practice/p10.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p10-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-1",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-2",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p10"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p10-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-1",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-2",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-3",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p10"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p10-0",
+          "lane": 1,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-1",
+          "lane": 0,
+          "kind": "chord",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-2",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-3",
+          "lane": 3,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-4",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 2222,
+          "endMs": 2222,
+          "phrase": "p10"
+        },
+        {
+          "id": "p10-5",
+          "lane": 0,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p10"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 933,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1667,
+        "event": "open"
+      },
+      {
+        "atMs": 1861,
+        "event": "hold"
+      },
+      {
+        "atMs": 2622,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 2778,
+        "event": "release"
+      },
+      {
+        "atMs": 3333,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p10-0",
+        "lane": 1,
+        "downMs": 1111,
+        "upMs": 1176
+      },
+      {
+        "id": "p10-1",
+        "lane": 2,
+        "downMs": 1389,
+        "upMs": 1454
+      },
+      {
+        "id": "p10-2",
+        "lane": 3,
+        "downMs": 1667,
+        "upMs": 2778
+      },
+      {
+        "id": "p10-3",
+        "lane": 0,
+        "downMs": 3333,
+        "upMs": 3398
+      }
+    ]
+  },
+  {
+    "id": "p11",
+    "title": "幕后托戏",
+    "bpm": 108,
+    "startMs": 51744,
+    "endMs": 56188,
+    "durationMs": 4444,
+    "countInMs": 1111,
+    "lookWindowMs": [
+      3461,
+      4361
+    ],
+    "hint": "接住锣点，不需要操作台上的角色。",
+    "topicLine": "不在灯中，也能托住灯。",
+    "audio": "audio/practice/p11.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p11-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-1",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-2",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p11"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p11-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-1",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-2",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-3",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p11"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p11-0",
+          "lane": 2,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-1",
+          "lane": 1,
+          "kind": "chord",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-2",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-3",
+          "lane": 0,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-4",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 2222,
+          "endMs": 2222,
+          "phrase": "p11"
+        },
+        {
+          "id": "p11-5",
+          "lane": 1,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p11"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 933,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1667,
+        "event": "open"
+      },
+      {
+        "atMs": 1861,
+        "event": "hold"
+      },
+      {
+        "atMs": 2622,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 2778,
+        "event": "release"
+      },
+      {
+        "atMs": 3333,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p11-0",
+        "lane": 2,
+        "downMs": 1111,
+        "upMs": 1176
+      },
+      {
+        "id": "p11-1",
+        "lane": 3,
+        "downMs": 1389,
+        "upMs": 1454
+      },
+      {
+        "id": "p11-2",
+        "lane": 0,
+        "downMs": 1667,
+        "upMs": 2778
+      },
+      {
+        "id": "p11-3",
+        "lane": 1,
+        "downMs": 3333,
+        "upMs": 3398
+      }
+    ]
+  },
+  {
+    "id": "p12",
+    "title": "灯落谢幕",
+    "bpm": 108,
+    "startMs": 56188,
+    "endMs": 60632,
+    "durationMs": 4444,
+    "countInMs": 1111,
+    "lookWindowMs": [
+      3461,
+      4361
+    ],
+    "hint": "最后一拍后留白，别继续误按。",
+    "topicLine": "谢的是一台戏，也是同台的人。",
+    "audio": "audio/practice/p12.wav",
+    "events": {
+      "easy": [
+        {
+          "id": "p12-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-1",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-2",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p12"
+        }
+      ],
+      "normal": [
+        {
+          "id": "p12-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-1",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-2",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-3",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p12"
+        }
+      ],
+      "hard": [
+        {
+          "id": "p12-0",
+          "lane": 3,
+          "kind": "tap",
+          "atMs": 1111,
+          "endMs": 1111,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-1",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-2",
+          "lane": 2,
+          "kind": "chord",
+          "atMs": 1389,
+          "endMs": 1389,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-3",
+          "lane": 1,
+          "kind": "hold",
+          "atMs": 1667,
+          "endMs": 2778,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-4",
+          "lane": 0,
+          "kind": "tap",
+          "atMs": 2222,
+          "endMs": 2222,
+          "phrase": "p12"
+        },
+        {
+          "id": "p12-5",
+          "lane": 2,
+          "kind": "phrase",
+          "atMs": 3333,
+          "endMs": 3333,
+          "phrase": "p12"
+        }
+      ]
+    },
+    "cueTimeline": [
+      {
+        "atMs": 933,
+        "event": "prepare"
+      },
+      {
+        "atMs": 1667,
+        "event": "open"
+      },
+      {
+        "atMs": 1861,
+        "event": "hold"
+      },
+      {
+        "atMs": 2622,
+        "event": "pre_release"
+      },
+      {
+        "atMs": 2778,
+        "event": "release"
+      },
+      {
+        "atMs": 3333,
+        "event": "finale"
+      }
+    ],
+    "demoInput": [
+      {
+        "id": "p12-0",
+        "lane": 3,
+        "downMs": 1111,
+        "upMs": 1176
+      },
+      {
+        "id": "p12-1",
+        "lane": 0,
+        "downMs": 1389,
+        "upMs": 1454
+      },
+      {
+        "id": "p12-2",
+        "lane": 1,
+        "downMs": 1667,
+        "upMs": 2778
+      },
+      {
+        "id": "p12-3",
+        "lane": 2,
+        "downMs": 3333,
+        "upMs": 3398
+      }
+    ]
+  }
+]

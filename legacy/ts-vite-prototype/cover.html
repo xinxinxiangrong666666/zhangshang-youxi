@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden}
+body{
+  background:
+    radial-gradient(circle at 76% 40%, rgba(232,176,75,.18), transparent 46%),
+    radial-gradient(circle at 6% 94%, rgba(200,70,47,.13), transparent 50%),
+    linear-gradient(160deg,#120c0a 0%,#1a110c 42%,#070504 100%);
+  font-family:"Noto Serif SC","Songti SC","SimSun",serif;color:#f2e6d2;
+}
+.left{position:absolute;left:92px;top:112px;width:820px;z-index:3}
+.kicker{font-size:17px;letter-spacing:.4em;color:#e8b04b;border-left:3px solid #b8742a;padding-left:18px;line-height:1.9}
+.kicker span{display:block;color:#8c7a5e;font-size:12px;letter-spacing:.28em;margin-top:5px}
+h1{margin-top:40px;font-size:126px;font-weight:900;letter-spacing:.1em;line-height:1.04;
+   background:linear-gradient(180deg,#fff6df 0%,#f0d79a 44%,#c98f38 78%,#a76d22 100%);
+   -webkit-background-clip:text;background-clip:text;color:transparent;
+   filter:drop-shadow(0 0 26px rgba(232,150,60,.55)) drop-shadow(0 7px 2px rgba(28,10,2,.92))}
+.tag{margin-top:20px;font-size:26px;letter-spacing:.18em;color:#f4e2c2}
+.tag em{font-style:normal;color:#ff9c5c}
+.mech{margin-top:36px;display:flex;flex-direction:column;gap:15px}
+.row{display:flex;align-items:flex-start;gap:16px}
+.badge{flex:0 0 auto;width:46px;height:46px;display:grid;place-items:center;
+   border:1px solid rgba(232,176,75,.5);color:#ffe9a8;font-size:23px;font-weight:700;
+   background:linear-gradient(180deg,rgba(232,176,75,.17),rgba(20,12,7,.6))}
+.row p{font-size:17px;line-height:1.6;color:#cbb999;padding-top:8px}
+.row p b{color:#f6ecdc;font-weight:600}
+.bottom{position:absolute;left:92px;bottom:70px;right:92px;display:flex;justify-content:space-between;align-items:flex-end;z-index:3}
+.chips{display:flex;gap:10px;flex-wrap:wrap;max-width:660px}
+.chip{font-size:12px;letter-spacing:.13em;color:#b6a385;border:1px solid rgba(232,176,75,.22);padding:7px 13px;border-radius:2px}
+.chip.on{color:#8fc4b2;border-color:rgba(94,146,131,.52)}
+.meta{text-align:right;font-size:12px;letter-spacing:.1em;color:#8c7a5e;line-height:1.95}
+.meta b{color:#e8b04b}
+.phone{position:absolute;right:118px;top:104px;width:474px;height:872px;border-radius:30px;overflow:hidden;
+   border:1px solid rgba(232,176,75,.3);background:#0a0706;z-index:2;
+   box-shadow:0 34px 84px rgba(0,0,0,.74), 0 0 0 7px rgba(16,10,7,.92), 0 0 66px rgba(232,150,60,.2)}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.mini{position:absolute;right:512px;bottom:86px;width:250px;height:300px;border-radius:14px;overflow:hidden;
+   border:1px solid rgba(232,176,75,.4);box-shadow:0 20px 50px rgba(0,0,0,.7);background:#0a0706;z-index:4}
+.mini img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:8px 6px 7px;text-align:center;
+   font-size:11px;letter-spacing:.14em;color:#f0dcb6;background:linear-gradient(180deg,transparent,rgba(6,4,3,.92))}
+.vline{position:absolute;right:664px;top:104px;bottom:104px;width:1px;z-index:2;
+   background:linear-gradient(180deg,transparent,rgba(232,176,75,.26),transparent)}
+</style></head>
+<body>
+<div class="left">
+  <div class="kicker">戏剧季 · 赛题一 · 这次由你决定结局
+    <span>图灵方舟 · VIBE CODING 戏剧交互创新赛</span>
+  </div>
+  <h1>掌上有戏</h1>
+  <div class="tag">一指落槌，台上有人 —— <em>你的鼓点，改写这一夜</em></div>
+  <div class="mech">
+    <div class="row"><div class="badge">拍</div><p><b>点拍</b>成一个手势，<b>展袖</b>靠长按，<b>成势</b>落一个亮相。</p></div>
+    <div class="row"><div class="badge">袖</div><p>不是点一下播动画，而是<b>打一整句、成一个身段</b>。</p></div>
+    <div class="row"><div class="badge">戏</div><p>打准了戏按本子走，打偏了她即兴救场，塌了台上就穿帮。</p></div>
+  </div>
+</div>
+
+<div class="vline"></div>
+
+<div class="phone"><img src="cover_play.png" alt="演奏画面"></div>
+
+<div class="mini">
+  <img src="cover_end.png" alt="结局画面">
+  <div class="cap">满堂彩 · 等第「神」</div>
+</div>
+
+<div class="bottom">
+  <div class="chips">
+    <div class="chip">三折戏 · 50 个动作 · 35 句乐句</div>
+    <div class="chip">五种结局</div>
+    <div class="chip on">学戏 / 登台 / 赶场 / 今日戏单</div>
+    <div class="chip">零外部素材 · 纯程序化绘制</div>
+  </div>
+  <div class="meta">
+    Node.js + TypeScript ｜ dist <b>46.7 KB</b><br>
+    评测环境静音亦可通关
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "phrase",
+    "preview": "结尾接住完整乐句",
+    "held": "当前句节点已接住数量",
+    "triggered": "完整成句：+100",
+    "icon": "ui/medal.webp"
+  },
+  {
+    "id": "sleeve",
+    "preview": "观察长按尾部",
+    "held": "已收势 / 目标次数",
+    "triggered": "准确收袖：+100",
+    "icon": "ui/jade.webp"
+  },
+  {
+    "id": "finale",
+    "preview": "提前观察双拍挑战",
+    "held": "压轴目标待完成",
+    "triggered": "压轴末拍成势：+120",
+    "icon": "ui/seal.webp"
+  }
+]

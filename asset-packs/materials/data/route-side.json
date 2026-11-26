@@ -1,0 +1,45 @@
+{
+  "name": "侧幕余光",
+  "task": "在侧幕按锣点托戏，不操作远处主演。",
+  "scene": "wings",
+  "ending": "side",
+  "focus": "wing_desk",
+  "difference": "gong",
+  "version": "1.0",
+  "audio": "audio/practice/p12.wav",
+  "durationMs": 4444,
+  "notes": [
+    {
+      "id": "p12-0",
+      "lane": 1,
+      "kind": "gong",
+      "atMs": 1111,
+      "endMs": 1111,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-1",
+      "lane": 1,
+      "kind": "gong",
+      "atMs": 1389,
+      "endMs": 1389,
+      "phrase": "p12"
+    },
+    {
+      "id": "p12-3",
+      "lane": 1,
+      "kind": "gong",
+      "atMs": 3333,
+      "endMs": 3333,
+      "phrase": "p12"
+    }
+  ],
+  "cues": [],
+  "stageLayers": [
+    "background",
+    "actors",
+    "foreground",
+    "ui"
+  ],
+  "art": "visual/side.webp"
+}

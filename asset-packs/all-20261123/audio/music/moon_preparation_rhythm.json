@@ -1,0 +1,315 @@
+{
+  "id": "moon_preparation_rhythm",
+  "bpm": 84,
+  "seconds_per_beat": 0.7142857142857143,
+  "audio_wav": "moon_preparation_rhythm.wav",
+  "audio_mp3": "moon_preparation_rhythm.mp3",
+  "duration_seconds": 26.714285714285715,
+  "count_in_beats": 2,
+  "phrase_starts_seconds": [
+    1.428571,
+    7.142857,
+    12.857143,
+    18.571429
+  ],
+  "events": [
+    {
+      "beat": 2,
+      "midi": 66,
+      "duration_beats": 1,
+      "phrase": 0,
+      "role": "tap",
+      "time_seconds": 1.428571,
+      "end_seconds": 2.142857
+    },
+    {
+      "beat": 3,
+      "midi": 69,
+      "duration_beats": 0.5,
+      "phrase": 0,
+      "role": "tap",
+      "time_seconds": 2.142857,
+      "end_seconds": 2.5
+    },
+    {
+      "beat": 3.5,
+      "midi": 73,
+      "duration_beats": 0.5,
+      "phrase": 0,
+      "role": "tap",
+      "time_seconds": 2.5,
+      "end_seconds": 2.857143
+    },
+    {
+      "beat": 4,
+      "midi": 71,
+      "duration_beats": 2,
+      "phrase": 0,
+      "role": "hold",
+      "time_seconds": 2.857143,
+      "end_seconds": 4.285714
+    },
+    {
+      "beat": 6,
+      "midi": 69,
+      "duration_beats": 0.5,
+      "phrase": 0,
+      "role": "tap",
+      "time_seconds": 4.285714,
+      "end_seconds": 4.642857
+    },
+    {
+      "beat": 6.5,
+      "midi": 66,
+      "duration_beats": 0.5,
+      "phrase": 0,
+      "role": "tap",
+      "time_seconds": 4.642857,
+      "end_seconds": 5.0
+    },
+    {
+      "beat": 7,
+      "midi": 64,
+      "duration_beats": 1,
+      "phrase": 0,
+      "role": "tap",
+      "time_seconds": 5.0,
+      "end_seconds": 5.714286
+    },
+    {
+      "beat": 8,
+      "midi": 66,
+      "duration_beats": 1,
+      "phrase": 0,
+      "role": "phrase_end",
+      "time_seconds": 5.714286,
+      "end_seconds": 6.428571
+    },
+    {
+      "beat": 10,
+      "midi": 69,
+      "duration_beats": 0.5,
+      "phrase": 1,
+      "role": "tap",
+      "time_seconds": 7.142857,
+      "end_seconds": 7.5
+    },
+    {
+      "beat": 10.5,
+      "midi": 73,
+      "duration_beats": 0.5,
+      "phrase": 1,
+      "role": "tap",
+      "time_seconds": 7.5,
+      "end_seconds": 7.857143
+    },
+    {
+      "beat": 11,
+      "midi": 76,
+      "duration_beats": 1,
+      "phrase": 1,
+      "role": "tap",
+      "time_seconds": 7.857143,
+      "end_seconds": 8.571429
+    },
+    {
+      "beat": 12,
+      "midi": 73,
+      "duration_beats": 2,
+      "phrase": 1,
+      "role": "hold",
+      "time_seconds": 8.571429,
+      "end_seconds": 10.0
+    },
+    {
+      "beat": 14,
+      "midi": 71,
+      "duration_beats": 0.5,
+      "phrase": 1,
+      "role": "tap",
+      "time_seconds": 10.0,
+      "end_seconds": 10.357143
+    },
+    {
+      "beat": 14.5,
+      "midi": 69,
+      "duration_beats": 0.5,
+      "phrase": 1,
+      "role": "tap",
+      "time_seconds": 10.357143,
+      "end_seconds": 10.714286
+    },
+    {
+      "beat": 15,
+      "midi": 71,
+      "duration_beats": 1,
+      "phrase": 1,
+      "role": "tap",
+      "time_seconds": 10.714286,
+      "end_seconds": 11.428571
+    },
+    {
+      "beat": 16,
+      "midi": 69,
+      "duration_beats": 1,
+      "phrase": 1,
+      "role": "phrase_end",
+      "time_seconds": 11.428571,
+      "end_seconds": 12.142857
+    },
+    {
+      "beat": 18,
+      "midi": 66,
+      "duration_beats": 0.5,
+      "phrase": 2,
+      "role": "tap",
+      "time_seconds": 12.857143,
+      "end_seconds": 13.214286
+    },
+    {
+      "beat": 18.5,
+      "midi": 69,
+      "duration_beats": 0.5,
+      "phrase": 2,
+      "role": "tap",
+      "time_seconds": 13.214286,
+      "end_seconds": 13.571429
+    },
+    {
+      "beat": 19,
+      "midi": 73,
+      "duration_beats": 0.5,
+      "phrase": 2,
+      "role": "tap",
+      "time_seconds": 13.571429,
+      "end_seconds": 13.928571
+    },
+    {
+      "beat": 19.5,
+      "midi": 76,
+      "duration_beats": 0.5,
+      "phrase": 2,
+      "role": "tap",
+      "time_seconds": 13.928571,
+      "end_seconds": 14.285714
+    },
+    {
+      "beat": 20,
+      "midi": 73,
+      "duration_beats": 2,
+      "phrase": 2,
+      "role": "hold",
+      "time_seconds": 14.285714,
+      "end_seconds": 15.714286
+    },
+    {
+      "beat": 22,
+      "midi": 71,
+      "duration_beats": 0.5,
+      "phrase": 2,
+      "role": "tap",
+      "time_seconds": 15.714286,
+      "end_seconds": 16.071429
+    },
+    {
+      "beat": 22.5,
+      "midi": 69,
+      "duration_beats": 0.5,
+      "phrase": 2,
+      "role": "tap",
+      "time_seconds": 16.071429,
+      "end_seconds": 16.428571
+    },
+    {
+      "beat": 23,
+      "midi": 66,
+      "duration_beats": 1,
+      "phrase": 2,
+      "role": "tap",
+      "time_seconds": 16.428571,
+      "end_seconds": 17.142857
+    },
+    {
+      "beat": 24,
+      "midi": 69,
+      "duration_beats": 1,
+      "phrase": 2,
+      "role": "phrase_end",
+      "time_seconds": 17.142857,
+      "end_seconds": 17.857143
+    },
+    {
+      "beat": 26,
+      "midi": 73,
+      "duration_beats": 0.5,
+      "phrase": 3,
+      "role": "tap",
+      "time_seconds": 18.571429,
+      "end_seconds": 18.928571
+    },
+    {
+      "beat": 26.5,
+      "midi": 76,
+      "duration_beats": 0.5,
+      "phrase": 3,
+      "role": "tap",
+      "time_seconds": 18.928571,
+      "end_seconds": 19.285714
+    },
+    {
+      "beat": 27,
+      "midi": 78,
+      "duration_beats": 1,
+      "phrase": 3,
+      "role": "tap",
+      "time_seconds": 19.285714,
+      "end_seconds": 20.0
+    },
+    {
+      "beat": 28,
+      "midi": 76,
+      "duration_beats": 2,
+      "phrase": 3,
+      "role": "hold",
+      "time_seconds": 20.0,
+      "end_seconds": 21.428571
+    },
+    {
+      "beat": 30,
+      "midi": 73,
+      "duration_beats": 0.5,
+      "phrase": 3,
+      "role": "tap",
+      "time_seconds": 21.428571,
+      "end_seconds": 21.785714
+    },
+    {
+      "beat": 30.5,
+      "midi": 71,
+      "duration_beats": 0.5,
+      "phrase": 3,
+      "role": "tap",
+      "time_seconds": 21.785714,
+      "end_seconds": 22.142857
+    },
+    {
+      "beat": 31,
+      "midi": 69,
+      "duration_beats": 1,
+      "phrase": 3,
+      "role": "tap",
+      "time_seconds": 22.142857,
+      "end_seconds": 22.857143
+    },
+    {
+      "beat": 32,
+      "midi": 73,
+      "duration_beats": 1,
+      "phrase": 3,
+      "role": "phrase_end",
+      "time_seconds": 22.857143,
+      "end_seconds": 23.571429
+    }
+  ],
+  "license_note": "Generated instrumental; not a traditional opera score. MIDI instrument timbre differs from rendered WAV."
+}

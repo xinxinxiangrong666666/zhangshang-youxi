@@ -1,0 +1,12 @@
+{
+  "browser": "Chromium/Playwright Linux",
+  "themeSwitches": 3,
+  "poses": 14,
+  "symbols": 20,
+  "fx": 12,
+  "musicMetadataLoads": 6,
+  "boundedEffectCleanup": true,
+  "smallViewportNoHorizontalOverflow": true,
+  "runtimeErrors": [],
+  "note": "Preview functionality only, not original game integration or real mobile acceptance."
+}

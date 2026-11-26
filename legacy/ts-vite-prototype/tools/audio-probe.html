@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>配乐离线渲染验证</title>
+<style>
+body{margin:0;background:#120c0a;color:#f2e6d2;font-family:"Noto Serif SC","SimSun",serif;padding:28px;line-height:1.7}
+h1{font-size:20px;color:#e8b04b;font-weight:600;letter-spacing:.1em}
+pre{background:#0a0706;border:1px solid rgba(232,176,75,.2);padding:14px;font-size:13px;white-space:pre-wrap;color:#cdbb9c}
+#wrap{margin-top:14px}
+iframe{border:1px solid #333;width:100%;height:260px}
+</style></head>
+<body>
+<h1>掌上有戏 · 配乐渲染验证</h1>
+<pre id="out">渲染中……</pre>
+<div id="wrap"></div>
+<script>
+const out = document.getElementById('out');
+const log = [];
+
+// 复刻 bgm.ts 的 buildBgmEvents
+const PENTA = [0,2,4,7,9,12,14,16,19,21];
+function buildBgmEvents(bpm, durationMs){
+  const beat = 60000/bpm, bar = beat*4, ev=[];
+  const bars = Math.ceil(durationMs/bar)+1;
+  for(let b=0;b<bars;b++){
+    const t0=b*bar;
+    if(b%4===0) ev.push({t:t0,hit:'gong',vel:.5});
+    for(let i=0;i<8;i++) ev.push({t:t0+(i*beat)/2, hit:'xiao', vel:i%2===0?.16:.09});
+    ev.push({t:t0,hit:'kick',vel:.42});
+    ev.push({t:t0+beat*2,hit:'kick',vel:.36});
+    ev.push({t:t0+beat,hit:'ban',vel:.3});
+    ev.push({t:t0+beat*3,hit:'ban',vel:.26});
+    ev.push({t:t0+beat*3.5,hit:'naobo',vel:.14});
+    const phrase=[0,2,4,3,5,4,2,1];
+    const deg=phrase[b%phrase.length];
+    ev.push({t:t0+beat*.5,hit:'pluck',semi:PENTA[deg%PENTA.length],vel:.2});
+    if(b%2===1) ev.push({t:t0+beat*2.5,hit:'pluck',semi:PENTA[(deg+2)%PENTA.length],vel:.14});
+  }
+  for(let b=0;b<bars;b+=8) ev.push({t:b*bar,hit:'drone',semi:0,vel:.1});
+  return ev.sort((a,c)=>a.t-c.t);
+}
+
+const BPM = 96, DUR = 12000;
+
+async function render(){
+  const SR=44100, SEC=DUR/1000;
+  const ctx=new OfflineAudioContext(2, SR*SEC, SR);
+  const master=ctx.createGain(); master.gain.value=.55; master.connect(ctx.destination);
+
+  const noise=ctx.createBuffer(1,Math.floor(SR*.5),SR);
+  const d=noise.getChannelData(0);
+  let seed=12345;
+  for(let i=0;i<d.length;i++){ seed=(seed*1103515245+12345)&0x7fffffff; d[i]=(seed/0x7fffffff)*2-1; }
+
+  const HZ=s=>146.83*Math.pow(2,s/12);
+
+  function tone(at,f,dur,type,vol,slideTo){
+    const o=ctx.createOscillator(), g=ctx.createGain();
+    o.type=type; o.frequency.setValueAtTime(f,at);
+    if(slideTo) o.frequency.exponentialRampToValueAtTime(slideTo,at+dur);
+    g.gain.setValueAtTime(vol,at);
+    g.gain.exponentialRampToValueAtTime(.0008,at+dur);
+    o.connect(g); g.connect(master); o.start(at); o.stop(at+dur+.02);
+  }
+  function noised(at,dur,f,q,vol,filter){
+    const s=ctx.createBufferSource(); s.buffer=noise;
+    const bq=ctx.createBiquadFilter(); bq.type=filter; bq.frequency.value=f; bq.Q.value=q;
+    const g=ctx.createGain(); g.gain.setValueAtTime(vol,at); g.gain.exponentialRampToValueAtTime(.0008,at+dur);
+    s.connect(bq); bq.connect(g); g.connect(master); s.start(at); s.stop(at+dur+.02);
+  }
+  function pluck(at,f,vol){
+    const o=ctx.createOscillator(), o2=ctx.createOscillator(), g=ctx.createGain(), g2=ctx.createGain();
+    o.type='triangle'; o.frequency.value=f;
+    o2.type='sine'; o2.frequency.value=f*2; g2.gain.value=.22;
+    g.gain.setValueAtTime(vol,at); g.gain.exponentialRampToValueAtTime(.0008,at+.55);
+    o.connect(g); o2.connect(g2); g2.connect(g); g.connect(master);
+    o.start(at); o2.start(at); o.stop(at+.6); o2.stop(at+.6);
+  }
+
+  const ev=buildBgmEvents(BPM,DUR);
+  const T0=0.1;
+  for(const e of ev){
+    const at=T0+e.t/1000;
+    if(at>SEC) continue;
+    switch(e.hit){
+      case 'kick': tone(at,62,.16,'sine',e.vel*.9,38); break;
+      case 'ban': noised(at,.07,1100,1.4,e.vel*1.2,'bandpass'); break;
+      case 'xiao': for(const fr of [1720,2340,3080]) tone(at,fr,.12,'sine',e.vel*.5); break;
+      case 'naobo': noised(at,.1,4200,.8,e.vel*1.6,'highpass'); break;
+      case 'gong':
+        tone(at,176,1.5,'sine',e.vel*.5,150);
+        tone(at,268,1.1,'sine',e.vel*.28,232);
+        tone(at,421,.7,'triangle',e.vel*.16,380);
+        break;
+      case 'pluck': pluck(at,HZ(e.semi),e.vel*.7); break;
+      case 'drone':
+        for(const m of [1,1.5]){
+          const o=ctx.createOscillator(), g=ctx.createGain();
+          o.type='sine'; o.frequency.value=HZ(0)/2*m;
+          g.gain.setValueAtTime(.0001,at);
+          g.gain.linearRampToValueAtTime(e.vel*(m===1?1:.4),at+.6);
+          g.gain.linearRampToValueAtTime(.0001,at+7.2);
+          o.connect(g); g.connect(master); o.start(at); o.stop(at+7.3);
+        }
+        break;
+    }
+  }
+
+  const buf=await ctx.startRendering();
+
+  // ---- 测量 ----
+  const ch=buf.getChannelData(0);
+  let peak=0,sum=0,sumSq=0;
+  for(let i=0;i<ch.length;i++){ const v=Math.abs(ch[i]); if(v>peak)peak=v; sum+=v; sumSq+=ch[i]*ch[i]; }
+  const rms=Math.sqrt(sumSq/ch.length);
+
+  let onsets=0, above=false;
+  for(let i=0;i<ch.length;i++){ const v=Math.abs(ch[i])>0.06; if(v&&!above)onsets++; above=v; }
+
+  // 起音间隔（粗略节拍验证）
+  const firstOn=[]; let prev=false;
+  for(let i=0;i<ch.length;i++){
+    const v=Math.abs(ch[i])>.08;
+    if(v&&!prev) firstOn.push(i/SR);
+    prev=v;
+  }
+  const gaps=[];
+  for(let i=1;i<firstOn.length;i++){ const g=firstOn[i]-firstOn[i-1]; if(g>.05&&g<1.2) gaps.push(g); }
+  const avgGap = gaps.length? gaps.reduce((a,b)=>a+b,0)/gaps.length : 0;
+
+  const expectBeat = 60/BPM;
+  const expectHalf = expectBeat/2;
+
+  log.push(`事件总数：${ev.length}`);
+  log.push(`峰值 peak：${peak.toFixed(3)}    RMS：${rms.toFixed(4)}`);
+  log.push(`起音数 onsets：${onsets}`);
+  log.push(`平均起音间隔：${(avgGap*1000).toFixed(0)} ms   （八分音符网格理论值 ${(expectHalf*1000).toFixed(0)} ms）`);
+  log.push('');
+  log.push(peak>0.05 ? '✅ 有真实能量（不是静音）' : '❌ 空白');
+  log.push(peak<0.99 ? '✅ 未削波' : '❌ 削波');
+  log.push(Math.abs(avgGap-expectHalf)<0.05 ? '✅ 起音落在八分音符网格上' : `⚠️ 间隔偏差 ${((avgGap-expectHalf)*1000).toFixed(0)}ms`);
+
+  // ---- 导出 WAV ----
+  const wav = encodeWav(buf);
+  const blob = new Blob([wav],{type:'audio/wav'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = 'bgm_96bpm_test.wav'; a.textContent = '下载这段渲染音频（12 秒）';
+  a.style.display='block'; a.style.marginTop='10px'; a.style.color='#e8b04b';
+  document.getElementById('wrap').appendChild(a);
+
+  const au=document.createElement('audio');
+  au.controls=true; au.src=url;
+  au.style.width='100%'; au.style.marginTop='12px';
+  document.getElementById('wrap').appendChild(au);
+
+  out.textContent = log.join('\n');
+}
+function encodeWav(buf){
+  const ch=buf.numberOfChannels, sr=buf.sampleRate, len=buf.length;
+  const data=new ArrayBuffer(44+len*ch*2);
+  const v=new DataView(data);
+  const ws=(o,s)=>{for(let i=0;i<s.length;i++)v.setUint8(o+i,s.charCodeAt(i))};
+  ws(0,'RIFF'); v.setUint32(4,36+len*ch*2,true); ws(8,'WAVE');
+  ws(12,'fmt '); v.setUint32(16,16,true); v.setUint16(20,1,true); v.setUint16(22,ch,true);
+  v.setUint32(24,sr,true); v.setUint32(28,sr*ch*2,true); v.setUint16(32,ch*2,true); v.setUint16(34,16,true);
+  ws(36,'data'); v.setUint32(40,len*ch*2,true);
+  const chs=[]; for(let c=0;c<ch;c++) chs.push(buf.getChannelData(c));
+  let off=44;
+  for(let i=0;i<len;i++) for(let c=0;c<ch;c++){
+    let s=Math.max(-1,Math.min(1,chs[c][i]));
+    v.setInt16(off, s<0? s*0x8000 : s*0x7fff, true); off+=2;
+  }
+  return v;
+}
+render().catch(e=>{ out.textContent='失败：'+e.message; console.error(e); });
+</script>
+</body></html>

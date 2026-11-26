@@ -1,0 +1,1 @@
+import http from 'node:http';import fs from 'node:fs';const data=fs.readFileSync(new URL('./dist/index.html',import.meta.url));http.createServer((req,res)=>{res.setHeader('Content-Type','text/html; charset=utf-8');res.end(data);}).listen(8080,'0.0.0.0',()=>console.log('Game server: http://localhost:8080 (LAN accessible)'));

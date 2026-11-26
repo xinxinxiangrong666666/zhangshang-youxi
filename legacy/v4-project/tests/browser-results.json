@@ -1,0 +1,130 @@
+[
+  {
+    "name": "layout 320x568",
+    "result": true
+  },
+  {
+    "name": "layout 375x667",
+    "result": true
+  },
+  {
+    "name": "layout 390x844",
+    "result": true
+  },
+  {
+    "name": "layout 430x932",
+    "result": true
+  },
+  {
+    "name": "layout 768x1024",
+    "result": true
+  },
+  {
+    "name": "layout 1280x720",
+    "result": true
+  },
+  {
+    "name": "36 full chart engine runs",
+    "result": true
+  },
+  {
+    "name": "hold early",
+    "result": "miss"
+  },
+  {
+    "name": "hold exact",
+    "result": "perfect"
+  },
+  {
+    "name": "hold never",
+    "result": "miss"
+  },
+  {
+    "name": "hold cancel",
+    "result": "miss"
+  },
+  {
+    "name": "touch duplicate protection",
+    "result": true
+  },
+  {
+    "name": "two finger chord",
+    "result": true
+  },
+  {
+    "name": "animation states",
+    "result": true
+  },
+  {
+    "name": "manual focus skill",
+    "result": true
+  },
+  {
+    "name": "story UI truth",
+    "result": {
+      "ending": "truth",
+      "nodes": 111,
+      "build": 1750
+    }
+  },
+  {
+    "name": "scorecard PNG download",
+    "result": true
+  },
+  {
+    "name": "ticket roundtrip",
+    "result": true
+  },
+  {
+    "name": "replay exact score/build including focus",
+    "result": true
+  },
+  {
+    "name": "story UI partner",
+    "result": {
+      "ending": "partner",
+      "nodes": 115,
+      "build": 7000
+    }
+  },
+  {
+    "name": "story UI solo",
+    "result": {
+      "ending": "solo",
+      "nodes": 123,
+      "build": 3600
+    }
+  },
+  {
+    "name": "story UI yield",
+    "result": {
+      "ending": "side",
+      "nodes": 111,
+      "build": 2500
+    }
+  },
+  {
+    "name": "audio clock pause/resume",
+    "result": true
+  },
+  {
+    "name": "settings persistence",
+    "result": true
+  },
+  {
+    "name": "corrupt storage recovery",
+    "result": true
+  },
+  {
+    "name": "storage denied startup",
+    "result": true
+  },
+  {
+    "name": "QA hooks absent in normal entry",
+    "result": true
+  },
+  {
+    "name": "runtime errors",
+    "result": []
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "zhangshang-youxi-music-stage",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "掌上有戏音乐舞台版，七首本地BGM与四档节奏谱面",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "node --test tests/core.test.mjs",
+    "package": "node scripts/package-release.mjs"
+  }
+}

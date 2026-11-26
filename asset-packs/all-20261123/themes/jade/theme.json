@@ -1,0 +1,12 @@
+{
+  "id": "jade",
+  "name": "玉色牡丹",
+  "hue": 0.43,
+  "stage": [
+    1.02,
+    1.0,
+    0.96
+  ],
+  "palette_derivative": false,
+  "notes": "Three coordinated palette collections, not three independently drawn casts or locations."
+}

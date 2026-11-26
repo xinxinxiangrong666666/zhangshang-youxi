@@ -1,0 +1,16 @@
+import asyncio,json,os,statistics,traceback
+from pathlib import Path
+from playwright.async_api import async_playwright
+R=Path(__file__).resolve().parents[1];reports=[]
+async def main():
+ async with async_playwright() as pw:
+  b=await pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_EXECUTABLE','/opt/pw-browsers/chromium-1228/chrome-linux64/chrome' if Path('/opt/pw-browsers/chromium-1228/chrome-linux64/chrome').exists() else pw.chromium.executable_path),args=['--autoplay-policy=no-user-gesture-required'])
+  p=await b.new_page(viewport={'width':320,'height':568},has_touch=True);errors=[];p.on('pageerror',lambda e:errors.append(str(e)));await p.goto((R/'dist/index.html').as_uri()+'?qa=1');await p.wait_for_function('__qa.phase==="home"')
+  await p.click('[data-a=story]');await p.click('[data-choice=take]');await p.click('[data-a=next]');await p.click('[data-a=demo]');await p.wait_for_timeout(1200);await p.click('[data-a=skip]');await p.wait_for_timeout(700);assert await p.evaluate('__qa.phase')=='tutorial';reports.append({'name':'skip during memory demo','pass':True});await p.click('[data-a=go]')
+  await p.evaluate('__qa.home()');await p.click('[data-a=stage]');await p.wait_for_function('__qa.phase==="playing"');await p.wait_for_function("__qa.seg.notes.some(n=>n.kind==='hold'&&n.head===null&&Math.abs(n.t-__qa.time)<.035)",timeout=10000);await p.evaluate("()=>{let n=__qa.seg.notes.find(n=>n.kind==='hold'&&n.head===null&&Math.abs(n.t-__qa.time)<.06);__qa.press(n.lane,77)}");assert await p.evaluate('__qa.seg.notes.some(n=>n.holding)');await p.click('#pause');await p.click('[data-a=resume]');await p.wait_for_function('__qa.phase==="playing"');await p.evaluate("()=>{let n=__qa.seg.notes.find(n=>n.holding);__qa.press(n.lane,78)}");assert await p.evaluate('__qa.seg.notes.some(n=>n.holding&&n.pointer===78)');reports.append({'name':'paused hold regrab','pass':True})
+  await p.evaluate('__qa.home()');await p.click('[data-a=stage]');await p.wait_for_function('__qa.phase==="playing"');cdp=await p.context.new_cdp_session(p);await cdp.send('Emulation.setCPUThrottlingRate',{'rate':4});await p.wait_for_timeout(5500);f=(await p.evaluate('__qa.frames'))[-120:];reports.append({'name':'4x CPU throttle observation','medianFrameMs':round(statistics.median(f),2),'p95FrameMs':round(sorted(f)[int(len(f)*.95)],2)});await cdp.send('Emulation.setCPUThrottlingRate',{'rate':1})
+  await p.evaluate("Object.defineProperty(document,'hidden',{configurable:true,get:()=>true});document.dispatchEvent(new Event('visibilitychange'))");assert await p.evaluate('__qa.phase')=='paused';reports.append({'name':'visibility-change auto pause','pass':True})
+  await p.evaluate('__qa.home()');await p.click('[data-a=settings]');assert await p.evaluate('document.documentElement.scrollWidth')<=320;await p.evaluate('__qa.home()');await p.click('[data-a=story]');assert await p.evaluate('document.documentElement.scrollWidth')<=320;reports.append({'name':'small-phone secondary screens no overflow','pass':True})
+  assert not errors;reports.append({'name':'runtime errors','errors':errors});await b.close()
+ (R/'tests/robustness-results.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2));print(reports)
+asyncio.run(main())

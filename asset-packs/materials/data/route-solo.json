@@ -1,0 +1,94 @@
+{
+  "name": "独挑一折",
+  "task": "在主舞台练双指落点，完成个人亮相。",
+  "scene": "stage",
+  "ending": "solo",
+  "focus": "single_spot",
+  "difference": "chord",
+  "version": "1.0",
+  "audio": "audio/practice/p09.wav",
+  "durationMs": 4444,
+  "notes": [
+    {
+      "id": "p09-0",
+      "lane": 0,
+      "kind": "tap",
+      "atMs": 1111,
+      "endMs": 1111,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-1",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 1389,
+      "endMs": 1389,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-2",
+      "lane": 3,
+      "kind": "chord",
+      "atMs": 1389,
+      "endMs": 1389,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-3",
+      "lane": 2,
+      "kind": "hold",
+      "atMs": 1667,
+      "endMs": 2778,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-4",
+      "lane": 1,
+      "kind": "tap",
+      "atMs": 2222,
+      "endMs": 2222,
+      "phrase": "p09"
+    },
+    {
+      "id": "p09-5",
+      "lane": 3,
+      "kind": "phrase",
+      "atMs": 3333,
+      "endMs": 3333,
+      "phrase": "p09"
+    }
+  ],
+  "cues": [
+    {
+      "atMs": 933,
+      "event": "prepare"
+    },
+    {
+      "atMs": 1667,
+      "event": "open"
+    },
+    {
+      "atMs": 1861,
+      "event": "hold"
+    },
+    {
+      "atMs": 2622,
+      "event": "pre_release"
+    },
+    {
+      "atMs": 2778,
+      "event": "release"
+    },
+    {
+      "atMs": 3333,
+      "event": "finale"
+    }
+  ],
+  "stageLayers": [
+    "background",
+    "actors",
+    "foreground",
+    "ui"
+  ],
+  "art": "visual/solo.webp"
+}

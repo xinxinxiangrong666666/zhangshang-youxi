@@ -1,0 +1,15 @@
+{
+  "newImageArt": [
+    "visual/source/wings.png",
+    "visual/source/desk.png",
+    "visual/source/solo.png",
+    "visual/source/duet.png",
+    "visual/source/truth.png",
+    "visual/source/side.png"
+  ],
+  "source": "Microsoft Copilot generated artwork (new and earlier conversation assets); synthetic original instrument audio",
+  "dressing": "New composite assembled from prior art and drawn layer shapes, not a third newly generated background",
+  "motion": "Same-source mesh-like pixel deformation and manual endpoint poses, not professional skeletal/cloth simulation",
+  "portraits": "NPC base portraits with phase/cue timing, not separate new character-expression sheets",
+  "review": "Cultural fidelity and usage terms need independent review before publishing."
+}

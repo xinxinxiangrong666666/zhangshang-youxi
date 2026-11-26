@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tap",
+    "name": "普通点击",
+    "class": "zsym zsym-tap",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "heavy",
+    "name": "重拍",
+    "class": "zsym zsym-heavy",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "hold",
+    "name": "长按",
+    "class": "zsym zsym-hold",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "release",
+    "name": "收势",
+    "class": "zsym zsym-release",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "cheng",
+    "name": "成势",
+    "class": "zsym zsym-cheng",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "mark",
+    "name": "印记",
+    "class": "zsym zsym-mark",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "focus",
+    "name": "定场",
+    "class": "zsym zsym-focus",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "rest",
+    "name": "留白",
+    "class": "zsym zsym-rest",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "beat",
+    "name": "节拍点",
+    "class": "zsym zsym-beat",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "note",
+    "name": "八分音符",
+    "class": "zsym zsym-note",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "quarter",
+    "name": "四分音符",
+    "class": "zsym zsym-quarter",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "beamed",
+    "name": "连梁八分音符",
+    "class": "zsym zsym-beamed",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "double",
+    "name": "连梁十六分音符",
+    "class": "zsym zsym-double",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "sharp",
+    "name": "升号",
+    "class": "zsym zsym-sharp",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "flat",
+    "name": "降号",
+    "class": "zsym zsym-flat",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "natural",
+    "name": "还原号",
+    "class": "zsym zsym-natural",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "repeat",
+    "name": "重复",
+    "class": "zsym zsym-repeat",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "clef",
+    "name": "G谱号兼容提示",
+    "class": "zsym zsym-clef",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "fermata",
+    "name": "延长记号",
+    "class": "zsym zsym-fermata",
+    "type": "DOM/CSS + system glyph"
+  },
+  {
+    "id": "clap",
+    "name": "喝彩",
+    "class": "zsym zsym-clap",
+    "type": "DOM/CSS + system glyph"
+  }
+]

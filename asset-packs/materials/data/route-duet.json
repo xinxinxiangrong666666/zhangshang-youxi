@@ -1,0 +1,74 @@
+{
+  "name": "并肩谢幕",
+  "task": "先听师姐提示，再接右侧应答。",
+  "scene": "stage",
+  "ending": "duet",
+  "focus": "split_spot",
+  "difference": "npc_cue",
+  "version": "1.0",
+  "audio": "audio/practice/p10.wav",
+  "durationMs": 4444,
+  "notes": [
+    {
+      "id": "p10-1",
+      "lane": 2,
+      "kind": "tap",
+      "atMs": 1389,
+      "endMs": 1389,
+      "phrase": "p10"
+    },
+    {
+      "id": "p10-2",
+      "lane": 3,
+      "kind": "hold",
+      "atMs": 1667,
+      "endMs": 2778,
+      "phrase": "p10"
+    },
+    {
+      "id": "p10-3",
+      "lane": 2,
+      "kind": "phrase",
+      "atMs": 3333,
+      "endMs": 3333,
+      "phrase": "p10"
+    }
+  ],
+  "cues": [
+    {
+      "atMs": 933,
+      "event": "prepare"
+    },
+    {
+      "atMs": 1111,
+      "event": "npc"
+    },
+    {
+      "atMs": 1667,
+      "event": "open"
+    },
+    {
+      "atMs": 1861,
+      "event": "hold"
+    },
+    {
+      "atMs": 2622,
+      "event": "pre_release"
+    },
+    {
+      "atMs": 2778,
+      "event": "release"
+    },
+    {
+      "atMs": 3333,
+      "event": "finale"
+    }
+  ],
+  "stageLayers": [
+    "background",
+    "actors",
+    "foreground",
+    "ui"
+  ],
+  "art": "visual/duet.webp"
+}

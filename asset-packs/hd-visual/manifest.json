@@ -1,0 +1,506 @@
+[
+  {
+    "id": "water_sleeves",
+    "name": "绣纹水袖",
+    "group": "props",
+    "png": "props/water_sleeves.png",
+    "webp": "props/water_sleeves.webp",
+    "width": 468,
+    "height": 496,
+    "native_content_px": [
+      444,
+      472
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/props-original.png",
+    "source_cell": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "png_sha256": "6222baf91515229f6f41b492cf3b5430f79b72db61e4c80b8aaf17b55d7b1023",
+    "webp_sha256": "a62461a6f41d072f454d99ead968e87db8b25a740d406b3333df45861fa57f42"
+  },
+  {
+    "id": "stage_gong",
+    "name": "戏台铜锣",
+    "group": "props",
+    "png": "props/stage_gong.png",
+    "webp": "props/stage_gong.webp",
+    "width": 459,
+    "height": 516,
+    "native_content_px": [
+      435,
+      492
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/props-original.png",
+    "source_cell": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "png_sha256": "2f60588836088bc930bbfd2643e536b11869efa358c2c0dd33eab5198a1d556e",
+    "webp_sha256": "7aec2ff3ef98bde058aa35e2e4b688b0a86c911c26a6ce1a42be9c2c7ddf22b9"
+  },
+  {
+    "id": "plum_knot",
+    "name": "梅枝盘扣",
+    "group": "props",
+    "png": "props/plum_knot.png",
+    "webp": "props/plum_knot.webp",
+    "width": 489,
+    "height": 508,
+    "native_content_px": [
+      465,
+      484
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/props-original.png",
+    "source_cell": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "png_sha256": "c5c12b576d14882450cdd028096de284e5eecc292fa58dbf9bf66105291224b9",
+    "webp_sha256": "e2f8631fceeeb9c2659a75982a8d8d88d16259c1b2df0465eb32e8c0302e78e0"
+  },
+  {
+    "id": "opera_headdress",
+    "name": "戏曲头面",
+    "group": "props",
+    "png": "props/opera_headdress.png",
+    "webp": "props/opera_headdress.webp",
+    "width": 444,
+    "height": 512,
+    "native_content_px": [
+      420,
+      488
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/props-original.png",
+    "source_cell": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "png_sha256": "f02217c7b905b016185804c8ac0d7b2f0efedfadcd6a394083d404e6ed3dede5",
+    "webp_sha256": "bf3ddbf7f2f1eb99f3e210842821f58e547526e72272af1083ea216ff1160b04"
+  },
+  {
+    "id": "blank_playbill",
+    "name": "空白戏单",
+    "group": "props",
+    "png": "props/blank_playbill.png",
+    "webp": "props/blank_playbill.webp",
+    "width": 443,
+    "height": 509,
+    "native_content_px": [
+      419,
+      485
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/props-original.png",
+    "source_cell": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "png_sha256": "4883c5747ea3dbbe995448daf30fe9a1f7a15daacbbc8aa21907ac8d59e4a895",
+    "webp_sha256": "b1e1d111c51b94de08bcd55b678f816f781a9907fdb66092817f476ace7348b4"
+  },
+  {
+    "id": "backstage_lantern",
+    "name": "后台提灯",
+    "group": "props",
+    "png": "props/backstage_lantern.png",
+    "webp": "props/backstage_lantern.webp",
+    "width": 389,
+    "height": 520,
+    "native_content_px": [
+      365,
+      496
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/props-original.png",
+    "source_cell": [
+      1024,
+      512,
+      1536,
+      1024
+    ],
+    "png_sha256": "e22fe18203db4073e31324df3c9be00e78ac8214815644ed4bed082ca2c746b4",
+    "webp_sha256": "c2b2481b52c751819c7c5d46e6dc786d11a9b7beb3b916d66fe9ceb666ca7a75"
+  },
+  {
+    "id": "stage_clapper",
+    "name": "木拍板",
+    "group": "ornaments",
+    "png": "ornaments/stage_clapper.png",
+    "webp": "ornaments/stage_clapper.webp",
+    "width": 444,
+    "height": 475,
+    "native_content_px": [
+      420,
+      451
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/ornaments-original.png",
+    "source_cell": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "png_sha256": "c6e71c03774c25e9ec0dd1b9bfe761c78de7fbd4c26492ff0f2ec9ba9e6b71c9",
+    "webp_sha256": "1e2ae43a0cd27cea63003b9d9eca6fcdef987f66313832f20d44af93a8aaeee8"
+  },
+  {
+    "id": "rosin_and_bow",
+    "name": "松香盒与琴弓",
+    "group": "ornaments",
+    "png": "ornaments/rosin_and_bow.png",
+    "webp": "ornaments/rosin_and_bow.webp",
+    "width": 485,
+    "height": 440,
+    "native_content_px": [
+      461,
+      416
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/ornaments-original.png",
+    "source_cell": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "png_sha256": "3fc6255877161d24bc4867df12846fa598a275093805e5709454ceb0f48e9279",
+    "webp_sha256": "72272b356d0e43f53aa4ad39a90649599c8567812140efd324f99febc1dc6390"
+  },
+  {
+    "id": "jade_peony",
+    "name": "玉色牡丹胸针",
+    "group": "ornaments",
+    "png": "ornaments/jade_peony.png",
+    "webp": "ornaments/jade_peony.webp",
+    "width": 471,
+    "height": 482,
+    "native_content_px": [
+      447,
+      458
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/ornaments-original.png",
+    "source_cell": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "png_sha256": "901ef99063690a9dd8d1e0aa345421e90dbb0375a89028d66ea7d09914b61579",
+    "webp_sha256": "8825a6b0334e52d61bdbd6bd49d66f34a230d739aa45efb3ef3bfbb557d15200"
+  },
+  {
+    "id": "plum_fan",
+    "name": "梅花折扇",
+    "group": "ornaments",
+    "png": "ornaments/plum_fan.png",
+    "webp": "ornaments/plum_fan.webp",
+    "width": 505,
+    "height": 479,
+    "native_content_px": [
+      481,
+      455
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/ornaments-original.png",
+    "source_cell": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "png_sha256": "57e29dc91251deca4b0b1e64f502576ee98b78ac9a233defecf41aa92c74e1ad",
+    "webp_sha256": "47b133849e1a4b18a212f797589760c3fd1f75a9bc5a85fc8dbf2548742b441a"
+  },
+  {
+    "id": "embroidery_kit",
+    "name": "针线与绣垫",
+    "group": "ornaments",
+    "png": "ornaments/embroidery_kit.png",
+    "webp": "ornaments/embroidery_kit.webp",
+    "width": 510,
+    "height": 412,
+    "native_content_px": [
+      486,
+      388
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/ornaments-original.png",
+    "source_cell": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "png_sha256": "dc83626867d2062b6e908ed3516c79d90561f2da0665f7bf80d7fc7438e58a6b",
+    "webp_sha256": "4351f5f6dbdf64249df0381c8fcef15761bd9e4f097ea48349e14b65400f5941"
+  },
+  {
+    "id": "curtain_tie",
+    "name": "朱砂幕帘束带",
+    "group": "ornaments",
+    "png": "ornaments/curtain_tie.png",
+    "webp": "ornaments/curtain_tie.webp",
+    "width": 410,
+    "height": 502,
+    "native_content_px": [
+      386,
+      478
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/ornaments-original.png",
+    "source_cell": [
+      1024,
+      512,
+      1536,
+      1024
+    ],
+    "png_sha256": "782c59eaefaf864c1e47be484f9d84a263194006a947fc64005e6ee8b314befd",
+    "webp_sha256": "344bd29f1cc4c244fe28d83a989ed05d9c4cc779d77938704d671f4d30d590dc"
+  },
+  {
+    "id": "impact_ring",
+    "name": "金色命中环",
+    "group": "vfx",
+    "png": "vfx/impact_ring.png",
+    "webp": "vfx/impact_ring.webp",
+    "width": 500,
+    "height": 254,
+    "native_content_px": [
+      476,
+      230
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/vfx-original.png",
+    "source_cell": [
+      0,
+      0,
+      512,
+      450
+    ],
+    "png_sha256": "b1393aea14995c86b655970654606aed20a29cdfb2b6024db0283b051ca15896",
+    "webp_sha256": "c4e691234d88e4d7e6da101a7ea586fb6bd3e5df1176a650b013b2a1f9dae18f"
+  },
+  {
+    "id": "silk_arc",
+    "name": "青玉水袖弧",
+    "group": "vfx",
+    "png": "vfx/silk_arc.png",
+    "webp": "vfx/silk_arc.webp",
+    "width": 431,
+    "height": 390,
+    "native_content_px": [
+      407,
+      366
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/vfx-original.png",
+    "source_cell": [
+      512,
+      0,
+      1024,
+      450
+    ],
+    "png_sha256": "39e68d33454eab6b3039068818a689621e2b9b50165a7675102c6de8d62a0634",
+    "webp_sha256": "afeea37d16d76a9c67e324cbb77958cb82244b21346345e52b4560bb5ccfb698"
+  },
+  {
+    "id": "plum_burst",
+    "name": "朱砂梅瓣迸发",
+    "group": "vfx",
+    "png": "vfx/plum_burst.png",
+    "webp": "vfx/plum_burst.webp",
+    "width": 517,
+    "height": 428,
+    "native_content_px": [
+      493,
+      404
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/vfx-original.png",
+    "source_cell": [
+      1024,
+      0,
+      1536,
+      450
+    ],
+    "png_sha256": "ffccdd27616f14a7245ffbff841c3c0ffa66aa620950ebb378f2f3b56c1ba566",
+    "webp_sha256": "f0bf75732b869e1591414f08de87395f7787d423e9e4be943f68ae1be5894961"
+  },
+  {
+    "id": "gong_ripples",
+    "name": "锣声波纹",
+    "group": "vfx",
+    "png": "vfx/gong_ripples.png",
+    "webp": "vfx/gong_ripples.webp",
+    "width": 523,
+    "height": 487,
+    "native_content_px": [
+      499,
+      463
+    ],
+    "pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/vfx-original.png",
+    "source_cell": [
+      0,
+      450,
+      512,
+      1024
+    ],
+    "png_sha256": "4f7379ea3a07560843e0053cfda9fd8e30d8adb44047752ad206a57010030c78",
+    "webp_sha256": "85773a9d8c3bfefa9a957f7cc89ce6d650a931e34c7b98ed19830518be960882"
+  },
+  {
+    "id": "jade_updraft",
+    "name": "青玉升流",
+    "group": "vfx",
+    "png": "vfx/jade_updraft.png",
+    "webp": "vfx/jade_updraft.webp",
+    "width": 338,
+    "height": 516,
+    "native_content_px": [
+      314,
+      492
+    ],
+    "pivot": [
+      0.5,
+      0.94
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/vfx-original.png",
+    "source_cell": [
+      512,
+      450,
+      1024,
+      1024
+    ],
+    "png_sha256": "1e08be2fb82fe112b56851ec39fb2166f55bec2c4fc17c49eea6e36cd5ef6851",
+    "webp_sha256": "e8085dad92ee2306f10288060735bf66b17fde1ad036bc8da683382c9d3a88c8"
+  },
+  {
+    "id": "stage_spotlight",
+    "name": "金色舞台聚光",
+    "group": "vfx",
+    "png": "vfx/stage_spotlight.png",
+    "webp": "vfx/stage_spotlight.webp",
+    "width": 426,
+    "height": 525,
+    "native_content_px": [
+      402,
+      501
+    ],
+    "pivot": [
+      0.5,
+      0.94
+    ],
+    "alpha": true,
+    "source": "Microsoft Copilot generated atlas",
+    "source_atlas": "atlases/vfx-original.png",
+    "source_cell": [
+      1024,
+      450,
+      1536,
+      1024
+    ],
+    "png_sha256": "2436d1892fd01ad48e91675ef1d7053006aa690fa6fd47656fa30df1558d2f0b",
+    "webp_sha256": "f7f071130dbdefece1bc11f1eb16f1f7bc4b4e73db19990298acbdc1c85622dd"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "version": "visual-v2",
+  "method": "layered DOM transforms, mirrored arm, two interchangeable sleeve cloth textures",
+  "space": "rig local CSS pixels, 220x252",
+  "anchors": {
+    "feet": [
+      110,
+      251
+    ],
+    "shoulderLeft": [
+      65,
+      115
+    ],
+    "shoulderRight": [
+      153,
+      115
+    ],
+    "wristBeforeTransform": [
+      58,
+      68
+    ],
+    "clothPivot": [
+      8,
+      12
+    ],
+    "fx": [
+      110,
+      126
+    ]
+  },
+  "anchorCaveat": "Designed for this prototype; not tracked joints or a mesh rig.",
+  "states": [
+    "idle",
+    "prepare",
+    "open",
+    "hold",
+    "pre_release",
+    "release",
+    "early",
+    "recover",
+    "finale",
+    "heavy",
+    "left_tap",
+    "right_tap"
+  ],
+  "loopOnly": [
+    "hold"
+  ],
+  "transitions": {
+    "wait": "prepare",
+    "holdStart": "open",
+    "holdContinue": "hold",
+    "tailApproach": "pre_release",
+    "releaseOnTime": "release",
+    "releaseEarly": "early",
+    "releaseLateOrMiss": "recover",
+    "phraseComplete": "finale"
+  },
+  "css": "ui/kit.css",
+  "demo": "index.html",
+  "clock": "performance.now in silent preview, use your existing audio timebase in game"
+}

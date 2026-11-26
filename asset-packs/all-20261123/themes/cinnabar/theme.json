@@ -1,0 +1,12 @@
+{
+  "id": "cinnabar",
+  "name": "朱砂夜宴",
+  "hue": 0.985,
+  "stage": [
+    1.05,
+    0.82,
+    0.73
+  ],
+  "palette_derivative": true,
+  "notes": "Three coordinated palette collections, not three independently drawn casts or locations."
+}

@@ -1,0 +1,75 @@
+{
+  "priority": [
+    "input",
+    "lane",
+    "stage",
+    "audio"
+  ],
+  "defaultMode": "normal",
+  "events": {
+    "tap": {
+      "sound": "audio/tap.wav",
+      "gain": 0.28,
+      "ms": 155,
+      "texture": "ui/tap.webp",
+      "reduced": "static local shape and text",
+      "motion": "left_tap"
+    },
+    "heavy": {
+      "sound": "audio/heavy.wav",
+      "gain": 0.38,
+      "ms": 240,
+      "texture": "ui/heavy.webp",
+      "reduced": "static local shape and text",
+      "motion": "heavy"
+    },
+    "chord": {
+      "sound": "audio/chord.wav",
+      "gain": 0.33,
+      "ms": 220,
+      "texture": "ui/chord.webp",
+      "reduced": "static local shape and text",
+      "motion": "open"
+    },
+    "hold": {
+      "sound": "audio/hold.wav",
+      "gain": 0.26,
+      "ms": 220,
+      "texture": "ui/hold.webp",
+      "reduced": "static local shape and text",
+      "motion": "hold"
+    },
+    "release": {
+      "sound": "audio/release.wav",
+      "gain": 0.31,
+      "ms": 300,
+      "texture": "ui/hold.webp",
+      "reduced": "static local shape and text",
+      "motion": "release"
+    },
+    "phrase": {
+      "sound": "audio/phrase.wav",
+      "gain": 0.38,
+      "ms": 570,
+      "texture": "ui/phrase.webp",
+      "reduced": "static local shape and text",
+      "motion": "finale"
+    },
+    "miss": {
+      "sound": "audio/miss.wav",
+      "gain": 0.15,
+      "ms": 190,
+      "texture": "ui/tap.webp",
+      "reduced": "static local shape and text",
+      "motion": "recover"
+    },
+    "rescue": {
+      "sound": "audio/rescue.wav",
+      "gain": 0.24,
+      "ms": 290,
+      "texture": "ui/light.webp",
+      "reduced": "static local shape and text",
+      "motion": "recover"
+    }
+  }
+}

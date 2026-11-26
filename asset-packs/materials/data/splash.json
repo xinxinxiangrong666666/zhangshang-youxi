@@ -1,0 +1,21 @@
+{
+  "firstPaint": "release/first-paint.webp",
+  "stage": "visual/stage.webp",
+  "actor": "actors/finish.webp",
+  "leftCurtain": "visual/wings_foreground.png",
+  "rightCurtain": "visual/curtain_right.png",
+  "spotlight": "ui/light.webp",
+  "title": "掌上有戏",
+  "timeoutMs": 4000,
+  "visualDurationMs": 2500,
+  "status": [
+    "static",
+    "loading",
+    "skipped-and-loading",
+    "ready",
+    "static-ready",
+    "failed",
+    "retry"
+  ],
+  "source": "ui/preview.js"
+}

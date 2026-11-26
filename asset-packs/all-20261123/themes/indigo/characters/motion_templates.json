@@ -1,0 +1,85 @@
+{
+  "theme": "indigo",
+  "type": "suggested key-pose sequencing; not rendered animation",
+  "clips": {
+    "idle": {
+      "frames": [
+        8
+      ],
+      "loop": false
+    },
+    "prepare": {
+      "frames": [
+        8,
+        9
+      ],
+      "times_ms": [
+        0,
+        240
+      ]
+    },
+    "open_sleeve": {
+      "frames": [
+        9,
+        10
+      ],
+      "times_ms": [
+        0,
+        260
+      ]
+    },
+    "hold_sleeve": {
+      "frames": [
+        11
+      ],
+      "loop": false,
+      "note": "Hold this key pose, optionally add subtle transform. Not a cloth simulation."
+    },
+    "close_sleeve": {
+      "frames": [
+        11,
+        12
+      ],
+      "times_ms": [
+        0,
+        300
+      ]
+    },
+    "finale": {
+      "frames": [
+        12,
+        3
+      ],
+      "times_ms": [
+        0,
+        280
+      ]
+    },
+    "bow": {
+      "frames": [
+        3,
+        13
+      ],
+      "times_ms": [
+        0,
+        350
+      ]
+    },
+    "recover": {
+      "frames": [
+        12,
+        8
+      ],
+      "times_ms": [
+        0,
+        250
+      ]
+    }
+  },
+  "crossfade_ms": 100,
+  "pivot": [
+    0.5,
+    0.9635416666666666
+  ],
+  "note": "Timing is a design suggestion, must be aligned to the actual song and checked in game."
+}

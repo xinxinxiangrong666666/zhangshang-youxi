@@ -1,0 +1,12 @@
+{
+  "checks": 2772,
+  "chartVariants": 18,
+  "validStoryPaths": 195,
+  "endings": [
+    "partner",
+    "solo",
+    "side",
+    "truth"
+  ],
+  "offerCases": 600
+}
