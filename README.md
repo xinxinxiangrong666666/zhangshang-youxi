@@ -8,7 +8,14 @@
 
 图灵方舟 Vibe Coding 戏剧交互创新赛 ｜ 赛题一：戏剧主题游戏 · 这次由你决定结局
 
-[![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-%E7%82%B9%E6%AD%A4%E5%BC%80%E6%BC%94-e8c67d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xinxinxiangrong666666.github.io/zhangshang-youxi/)
+### 🏆 三等奖　·　🎖 最佳人气奖
+
+🏅 **戏剧季 · AI 黑客松（2026）** ｜ Vibe Coding 戏剧交互创新赛 ｜ 赛题 1：戏剧主题游戏 · 这次由你决定结局
+决赛 2026-11-29 深圳福田 · 6 件入围作品 · 初赛社区投票 **42 票 / 第 1 名**
+
+[![三等奖](https://img.shields.io/badge/%E4%B8%89%E7%AD%89%E5%A5%96-%E5%86%B3%E8%B5%9B-8c291f?style=for-the-badge&logo=award&logoColor=white)](#-%E8%8E%B7%E5%A5%96%E8%AE%B0%E5%BD%95)
+[![最佳人气奖](https://img.shields.io/badge/%E6%9C%80%E4%BD%B3%E4%BA%BA%E6%B0%94%E5%A5%96-42%20%E7%A5%A8%20%C2%B7%20%E7%AC%AC%201%20%E5%90%8D-e8c67d?style=for-the-badge&logo=heart&logoColor=white)](#-%E8%8E%B7%E5%A5%96%E8%AE%B0%E5%BD%95)
+[![在线体验](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-%E7%82%B9%E6%AD%A4%E5%BC%80%E6%BC%94-3b9386?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xinxinxiangrong666666.github.io/zhangshang-youxi/)
 [![单文件版](https://img.shields.io/badge/%E5%8D%95%E6%96%87%E4%BB%B6%E7%A6%BB%E7%BA%BF%E7%89%88-index.html-a8372d?style=for-the-badge&logo=html5&logoColor=white)](game-v5/dist/index.html)
 [![Tests](https://img.shields.io/badge/tests-112%20passed-3b9386?style=for-the-badge)](#-%E8%B4%A8%E9%87%8F%E4%B8%8E%E9%AA%8C%E6%94%B6)
 [![Charts](https://img.shields.io/badge/charts-24%20%E8%B0%B1%20%C2%B7%205293%20%E8%8A%82%E7%82%B9-8c291f?style=for-the-badge)](#-%E5%85%AD%E6%9B%B2%E5%9B%9B%E6%A1%A3%E7%9A%84%E8%B0%B1%E9%9D%A2)
@@ -16,6 +23,23 @@
 <img src="screenshots/01-home.png" width="24%" alt="首页" /> <img src="screenshots/02-library.png" width="24%" alt="选曲" /> <img src="screenshots/03-playing.png" width="24%" alt="演出" /> <img src="screenshots/09-ending.png" width="24%" alt="谢幕" />
 
 </div>
+
+---
+
+## 🏆 获奖记录
+
+| 奖项 | 赛事 | 说明 |
+|---|---|---|
+| **三等奖** | 戏剧季 · AI 黑客松 —— Vibe Coding 戏剧交互创新赛<br>赛题 1：戏剧主题游戏 · 这次由你决定结局 | 决赛路演（2026-11-29 · 深圳福田车公庙联泰大厦）<br>6 件作品入围决赛，评委纯人工评审 |
+| **最佳人气奖** | 同上 | 初赛社区投票 **42 票，全场第一**（第二名 25 票） |
+
+**赛事规模**：28 人报名 / 14 位参赛者 / **6 件作品提交** / 决赛 3 队现场路演
+
+**赛道**：图灵方舟 [turingark.mxgent.cn](https://turingark.mxgent.cn/#/contest/77) ｜ 赛题方向：Vibe Coding 戏剧交互创新赛 ｜ 赛题 1 戏剧主题游戏：这次由你决定结局
+
+**参赛身份**：个人参赛（队名「掌上有戏」，队长 Vincent）
+
+> 决赛评分维度（平台口径）：交互设计 30% ｜ 技术能力 25% ｜ 产品能力 20% ｜ 汇报能力 15% ｜ 资源使用 10%
 
 ---
 
@@ -280,6 +304,8 @@ python -B tests/probe_focus.py dist/index.html      # 定场按钮几何与亮�
 
 **那一袖，是我打出来的。**
 
-<sub>图灵方舟 Vibe Coding 戏剧交互创新赛 · 赛题一 · 掌上有戏：最后一张戏单 · 5.1.0 · 规则版本 `zsyx4-bgm1`</sub>
+<sub>🏆 三等奖 · 🎖 最佳人气奖 ｜ 戏剧季 · AI 黑客松 2026 · Vibe Coding 戏剧交互创新赛 · 赛题一</sub>
+
+<sub>掌上有戏：最后一张戏单 · 5.1.0 · 规则版本 `zsyx4-bgm1` · 2026-11</sub>
 
 </div>
